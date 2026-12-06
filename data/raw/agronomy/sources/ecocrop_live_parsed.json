@@ -1,0 +1,1375 @@
+{
+  "ecocrop_GRD_2199.html": [
+    [
+      "Description"
+    ],
+    [
+      "Life form",
+      "herb",
+      "Physiology",
+      ""
+    ],
+    [
+      "Habit",
+      "prostrate/procumbent/semi-erect",
+      "Category",
+      "pulses (grain legumes), vegetables, materials, medicinals & aromatic"
+    ],
+    [
+      "Life span",
+      "annual",
+      "Plant attributes",
+      "grown on large scale"
+    ],
+    [
+      "Ecology"
+    ],
+    [
+      "",
+      "Optimal",
+      "Absolute",
+      "",
+      "Optimal",
+      "Absolute"
+    ],
+    [
+      "",
+      "Min",
+      "Max",
+      "Min",
+      "Max",
+      "Soil depth",
+      "medium (50-150 cm)",
+      "medium (50-150 cm)"
+    ],
+    [
+      "Temperat. requir.",
+      "22",
+      "32",
+      "10",
+      "45",
+      "Soil texture",
+      "medium",
+      "heavy, medium, light, organic"
+    ],
+    [
+      "Rainfall (annual)",
+      "600",
+      "1500",
+      "400",
+      "4000",
+      "Soil fertility",
+      "high",
+      "moderate"
+    ],
+    [
+      "Latitude",
+      "-",
+      "-",
+      "40",
+      "45",
+      "Soil Al. tox",
+      "",
+      ""
+    ],
+    [
+      "Altitude",
+      "---",
+      "---",
+      "-",
+      "1650",
+      "Soil salinity",
+      "low (<4 dS/m)",
+      "low (<4 dS/m)"
+    ],
+    [
+      "Soil PH",
+      "5.5",
+      "6.5",
+      "4.5",
+      "8.5",
+      "Soil drainage",
+      "well (dry spells)",
+      "well (dry spells)"
+    ],
+    [
+      "Light intensity",
+      "very bright",
+      "very bright",
+      "very bright",
+      "clear skies",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Climate zone",
+      "tropical wet & dry (Aw), steppe or semiarid (Bs), subtropical humid (Cf)",
+      "Photoperiod",
+      "short day (<12 hours), neutral day (12-14 hours), long day (>14 hours)"
+    ],
+    [
+      "Killing temp. during rest",
+      "no input",
+      "Killing temp. early growth",
+      "no input"
+    ],
+    [
+      "Abiotic toler.",
+      "",
+      "Abiotic suscept.",
+      "hail, wind"
+    ],
+    [
+      "Introduction risks.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Cultivation"
+    ],
+    [
+      "",
+      "Min",
+      "Max"
+    ],
+    [
+      "Product. system",
+      "large scale/commercial",
+      "Crop cycle",
+      "90",
+      "150"
+    ],
+    [
+      "Cropping system",
+      "Subsystem",
+      "Companion species",
+      "Level of mechanization",
+      "Labour intensity"
+    ],
+    [
+      "(at most All5102550100)"
+    ],
+    [
+      "Uses"
+    ],
+    [
+      "Main use",
+      "Detailed use",
+      "Used part"
+    ],
+    [
+      "material",
+      "lipids/oil & fats",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "protein",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "minerals",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "vitamins",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "minerals",
+      "leaves"
+    ],
+    [
+      "medicinal",
+      "blood system applications",
+      "seeds"
+    ],
+    [
+      "animal food (feed)",
+      "vitamins",
+      "entire plant"
+    ],
+    [
+      "animal food (feed)",
+      "minerals",
+      "entire plant"
+    ],
+    [
+      "animal food (feed)",
+      "protein",
+      "seeds"
+    ],
+    [
+      "animal food (feed)",
+      "vitamins",
+      "seeds"
+    ],
+    [
+      "environmental",
+      "agroforestry",
+      "entire plant"
+    ],
+    [
+      "fuels",
+      "petroleum substitutes/alcohol",
+      "seeds"
+    ]
+  ],
+  "ecocrop_GRM_2150.html": [
+    [
+      "Description"
+    ],
+    [
+      "Life form",
+      "herb, vine, sub-shrub",
+      "Physiology",
+      "multi stem, C3 photosynthesis"
+    ],
+    [
+      "Habit",
+      "prostrate/procumbent/semi-erect, climber/scrambler/scadent",
+      "Category",
+      "pulses (grain legumes), forage/pasture, cover crop, environmental"
+    ],
+    [
+      "Life span",
+      "perennial",
+      "Plant attributes",
+      ""
+    ],
+    [
+      "Ecology"
+    ],
+    [
+      "",
+      "Optimal",
+      "Absolute",
+      "",
+      "Optimal",
+      "Absolute"
+    ],
+    [
+      "",
+      "Min",
+      "Max",
+      "Min",
+      "Max",
+      "Soil depth",
+      "medium (50-150 cm)",
+      "shallow (20-50 cm)"
+    ],
+    [
+      "Temperat. requir.",
+      "21",
+      "36",
+      "8",
+      "40",
+      "Soil texture",
+      "medium, organic",
+      "heavy, medium, light"
+    ],
+    [
+      "Rainfall (annual)",
+      "650",
+      "900",
+      "500",
+      "1250",
+      "Soil fertility",
+      "moderate",
+      "low"
+    ],
+    [
+      "Latitude",
+      "-",
+      "-",
+      "-",
+      "-",
+      "Soil Al. tox",
+      "",
+      ""
+    ],
+    [
+      "Altitude",
+      "---",
+      "---",
+      "-",
+      "2000",
+      "Soil salinity",
+      "low (<4 dS/m)",
+      "medium (4-10 dS/m)"
+    ],
+    [
+      "Soil PH",
+      "5.5",
+      "6.2",
+      "4.3",
+      "8.3",
+      "Soil drainage",
+      "well (dry spells)",
+      "well (dry spells), excessive (dry/moderately dry)"
+    ],
+    [
+      "Light intensity",
+      "very bright",
+      "very bright",
+      "very bright",
+      "cloudy skies",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Climate zone",
+      "tropical wet & dry (Aw), subtropical humid (Cf)",
+      "Photoperiod",
+      "short day (<12 hours), neutral day (12-14 hours)"
+    ],
+    [
+      "Killing temp. during rest",
+      "no input",
+      "Killing temp. early growth",
+      "no input"
+    ],
+    [
+      "Abiotic toler.",
+      "",
+      "Abiotic suscept.",
+      ""
+    ],
+    [
+      "Introduction risks.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Cultivation"
+    ],
+    [
+      "",
+      "Min",
+      "Max"
+    ],
+    [
+      "Product. system",
+      "",
+      "Crop cycle",
+      "50",
+      "120"
+    ],
+    [
+      "Cropping system",
+      "Subsystem",
+      "Companion species",
+      "Level of mechanization",
+      "Labour intensity"
+    ],
+    [
+      "(at most All5102550100)"
+    ],
+    [
+      "Uses"
+    ],
+    [
+      "Main use",
+      "Detailed use",
+      "Used part"
+    ],
+    [
+      "food & beverage",
+      "starch",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "vitamins",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "minerals",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "vitamins",
+      "fruits"
+    ],
+    [
+      "food & beverage",
+      "minerals",
+      "fruits"
+    ],
+    [
+      "animal food (feed)",
+      "vitamins",
+      "entire plant"
+    ],
+    [
+      "animal food (feed)",
+      "minerals",
+      "entire plant"
+    ],
+    [
+      "environmental",
+      "manure/fertilizer",
+      "entire plant"
+    ],
+    [
+      "environmental",
+      "soil improvers",
+      "entire plant"
+    ],
+    [
+      "environmental",
+      "cover crop",
+      "entire plant"
+    ]
+  ],
+  "ecocrop_MZE_2175.html": [
+    [
+      "Description"
+    ],
+    [
+      "Life form",
+      "",
+      "Physiology",
+      ""
+    ],
+    [
+      "Habit",
+      "",
+      "Category",
+      ""
+    ],
+    [
+      "Life span",
+      "",
+      "Plant attributes",
+      ""
+    ],
+    [
+      "Ecology"
+    ],
+    [
+      "",
+      "Optimal",
+      "Absolute",
+      "",
+      "Optimal",
+      "Absolute"
+    ],
+    [
+      "",
+      "Min",
+      "Max",
+      "Min",
+      "Max",
+      "Soil depth",
+      "medium (50-150 cm)",
+      "shallow (20-50 cm)"
+    ],
+    [
+      "Temperat. requir.",
+      "18",
+      "33",
+      "10",
+      "47",
+      "Soil texture",
+      "",
+      ""
+    ],
+    [
+      "Rainfall (annual)",
+      "600",
+      "1200",
+      "400",
+      "1800",
+      "Soil fertility",
+      "high",
+      "low"
+    ],
+    [
+      "Latitude",
+      "-",
+      "-",
+      "40",
+      "48",
+      "Soil Al. tox",
+      "",
+      ""
+    ],
+    [
+      "Altitude",
+      "---",
+      "---",
+      "-",
+      "4000",
+      "Soil salinity",
+      "low (<4 dS/m)",
+      "medium (4-10 dS/m)"
+    ],
+    [
+      "Soil PH",
+      "5",
+      "7",
+      "4.5",
+      "8.5",
+      "Soil drainage",
+      "",
+      ""
+    ],
+    [
+      "Light intensity",
+      "very bright",
+      "very bright",
+      "clear skies",
+      "very bright",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Climate zone",
+      "",
+      "Photoperiod",
+      ""
+    ],
+    [
+      "Killing temp. during rest",
+      "no input",
+      "Killing temp. early growth",
+      "no input"
+    ],
+    [
+      "Abiotic toler.",
+      "",
+      "Abiotic suscept.",
+      ""
+    ],
+    [
+      "Introduction risks.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Cultivation"
+    ],
+    [
+      "",
+      "Min",
+      "Max"
+    ],
+    [
+      "Product. system",
+      "",
+      "Crop cycle",
+      "65",
+      "365"
+    ],
+    [
+      "Cropping system",
+      "Subsystem",
+      "Companion species",
+      "Level of mechanization",
+      "Labour intensity"
+    ],
+    [
+      "",
+      "ratoon cropping",
+      "legumes",
+      "",
+      ""
+    ],
+    [
+      "",
+      "inter-cropping",
+      "peanuts, okra, pumpkins, melons",
+      "",
+      ""
+    ],
+    [
+      "",
+      "alley cropping",
+      "grain legumes (Vigna unguiculata), soybeans (Glycine max), Acacia auriculiformis, Cajanus cajan",
+      "",
+      ""
+    ],
+    [
+      "",
+      "normadism",
+      "coconut, mango, mung bean, oil-palm, young rubber trees",
+      "",
+      ""
+    ],
+    [
+      "(at most All5102550100)"
+    ],
+    [
+      "Uses"
+    ],
+    [
+      "Main use",
+      "Detailed use",
+      "Used part"
+    ],
+    [
+      "food & beverage",
+      "vitamins",
+      "fruits"
+    ],
+    [
+      "food & beverage",
+      "starch",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "protein",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "lipids",
+      "seeds"
+    ],
+    [
+      "animal food (feed)",
+      "minerals",
+      "entire plant"
+    ],
+    [
+      "animal food (feed)",
+      "vitamins",
+      "entire plant"
+    ],
+    [
+      "material",
+      "lipids/oil & fats",
+      "seeds"
+    ],
+    [
+      "medicinal",
+      "skin applications",
+      "seeds"
+    ],
+    [
+      "fuels",
+      "petroleum substitutes/alcohol",
+      "seeds"
+    ],
+    [
+      "fuels",
+      "alcohol",
+      "seeds"
+    ]
+  ],
+  "ecocrop_SES_1937.html": [
+    [
+      "Description"
+    ],
+    [
+      "Life form",
+      "herb",
+      "Physiology",
+      ""
+    ],
+    [
+      "Habit",
+      "erect",
+      "Category",
+      "forage/pasture, materials"
+    ],
+    [
+      "Life span",
+      "annual",
+      "Plant attributes",
+      "grown on large scale"
+    ],
+    [
+      "Ecology"
+    ],
+    [
+      "",
+      "Optimal",
+      "Absolute",
+      "",
+      "Optimal",
+      "Absolute"
+    ],
+    [
+      "",
+      "Min",
+      "Max",
+      "Min",
+      "Max",
+      "Soil depth",
+      "deep (>>150 cm)",
+      "medium (50-150 cm)"
+    ],
+    [
+      "Temperat. requir.",
+      "20",
+      "30",
+      "10",
+      "40",
+      "Soil texture",
+      "medium",
+      "heavy, medium, light"
+    ],
+    [
+      "Rainfall (annual)",
+      "500",
+      "1000",
+      "300",
+      "1500",
+      "Soil fertility",
+      "moderate",
+      "low"
+    ],
+    [
+      "Latitude",
+      "-",
+      "-",
+      "25",
+      "40",
+      "Soil Al. tox",
+      "",
+      ""
+    ],
+    [
+      "Altitude",
+      "---",
+      "---",
+      "-",
+      "1500",
+      "Soil salinity",
+      "low (<4 dS/m)",
+      "low (<4 dS/m)"
+    ],
+    [
+      "Soil PH",
+      "5.5",
+      "7.5",
+      "4.5",
+      "8",
+      "Soil drainage",
+      "well (dry spells)",
+      "well (dry spells), excessive (dry/moderately dry)"
+    ],
+    [
+      "Light intensity",
+      "very bright",
+      "very bright",
+      "very bright",
+      "clear skies",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Climate zone",
+      "tropical wet & dry (Aw), steppe or semiarid (Bs), subtropical humid (Cf), subtropical dry summer (Cs), subtropical dry winter (Cw)",
+      "Photoperiod",
+      "short day (<12 hours), neutral day (12-14 hours), long day (>14 hours)"
+    ],
+    [
+      "Killing temp. during rest",
+      "no input",
+      "Killing temp. early growth",
+      "no input"
+    ],
+    [
+      "Abiotic toler.",
+      "",
+      "Abiotic suscept.",
+      ""
+    ],
+    [
+      "Introduction risks.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Cultivation"
+    ],
+    [
+      "",
+      "Min",
+      "Max"
+    ],
+    [
+      "Product. system",
+      "small scale (manual), large scale/commercial",
+      "Crop cycle",
+      "40",
+      "180"
+    ],
+    [
+      "Cropping system",
+      "Subsystem",
+      "Companion species",
+      "Level of mechanization",
+      "Labour intensity"
+    ],
+    [
+      "",
+      "inter-cropping",
+      "sorghum, millet, maize, pigeon peas, finger millet",
+      "low",
+      "medium"
+    ],
+    [
+      "",
+      "ley cropping",
+      "",
+      "high",
+      "low"
+    ],
+    [
+      "(at most All5102550100)"
+    ],
+    [
+      "Uses"
+    ],
+    [
+      "Main use",
+      "Detailed use",
+      "Used part"
+    ],
+    [
+      "fuels",
+      "charcoal",
+      "bark"
+    ],
+    [
+      "fuels",
+      "non-wood fuel",
+      "bark"
+    ],
+    [
+      "material",
+      "lipids/oil & fats",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "vitamins",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "minerals",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "vitamins",
+      "leaves"
+    ],
+    [
+      "animal food (feed)",
+      "vitamins",
+      "seeds"
+    ],
+    [
+      "animal food (feed)",
+      "minerals",
+      "seeds"
+    ]
+  ],
+  "ecocrop_SOY_1150.html": [
+    [
+      "Description"
+    ],
+    [
+      "Life form",
+      "herb",
+      "Physiology",
+      ""
+    ],
+    [
+      "Habit",
+      "erect",
+      "Category",
+      "pulses (grain legumes)"
+    ],
+    [
+      "Life span",
+      "annual",
+      "Plant attributes",
+      "grown on large scale"
+    ],
+    [
+      "Ecology"
+    ],
+    [
+      "",
+      "Optimal",
+      "Absolute",
+      "",
+      "Optimal",
+      "Absolute"
+    ],
+    [
+      "",
+      "Min",
+      "Max",
+      "Min",
+      "Max",
+      "Soil depth",
+      "medium (50-150 cm)",
+      "shallow (20-50 cm)"
+    ],
+    [
+      "Temperat. requir.",
+      "20",
+      "33",
+      "10",
+      "38",
+      "Soil texture",
+      "medium, organic",
+      "heavy, medium, light"
+    ],
+    [
+      "Rainfall (annual)",
+      "600",
+      "1500",
+      "450",
+      "1800",
+      "Soil fertility",
+      "high",
+      "low"
+    ],
+    [
+      "Latitude",
+      "-",
+      "-",
+      "47",
+      "52",
+      "Soil Al. tox",
+      "",
+      ""
+    ],
+    [
+      "Altitude",
+      "---",
+      "---",
+      "-",
+      "3000",
+      "Soil salinity",
+      "low (<4 dS/m)",
+      "medium (4-10 dS/m)"
+    ],
+    [
+      "Soil PH",
+      "5.5",
+      "6.5",
+      "4.5",
+      "8.4",
+      "Soil drainage",
+      "well (dry spells)",
+      "poorly (saturated >50% of year), well (dry spells), excessive (dry/moderately dry)"
+    ],
+    [
+      "Light intensity",
+      "very bright",
+      "very bright",
+      "very bright",
+      "clear skies",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Climate zone",
+      "tropical wet & dry (Aw), steppe or semiarid (Bs), subtropical dry summer (Cs)",
+      "Photoperiod",
+      "short day (<12 hours)"
+    ],
+    [
+      "Killing temp. during rest",
+      "no input",
+      "Killing temp. early growth",
+      "no input"
+    ],
+    [
+      "Abiotic toler.",
+      "",
+      "Abiotic suscept.",
+      ""
+    ],
+    [
+      "Introduction risks.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Cultivation"
+    ],
+    [
+      "",
+      "Min",
+      "Max"
+    ],
+    [
+      "Product. system",
+      "",
+      "Crop cycle",
+      "75",
+      "180"
+    ],
+    [
+      "Cropping system",
+      "Subsystem",
+      "Companion species",
+      "Level of mechanization",
+      "Labour intensity"
+    ],
+    [
+      "(at most All5102550100)"
+    ],
+    [
+      "Uses"
+    ],
+    [
+      "Main use",
+      "Detailed use",
+      "Used part"
+    ],
+    [
+      "food & beverage",
+      "protein",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "vitamins",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "minerals",
+      "seeds"
+    ],
+    [
+      "food & beverage",
+      "protein",
+      "fruits"
+    ],
+    [
+      "food & beverage",
+      "vitamins",
+      "fruits"
+    ],
+    [
+      "food & beverage",
+      "minerals",
+      "fruits"
+    ],
+    [
+      "food & beverage",
+      "vitamins",
+      "seedlings"
+    ],
+    [
+      "food & beverage",
+      "minerals",
+      "seedlings"
+    ],
+    [
+      "food & beverage",
+      "vitamins",
+      "leaves"
+    ],
+    [
+      "food & beverage",
+      "minerals",
+      "leaves"
+    ],
+    [
+      "food additive",
+      "condiment/seasoning",
+      "fruits"
+    ],
+    [
+      "food additive",
+      "stabiliser",
+      "seeds"
+    ],
+    [
+      "animal food (feed)",
+      "vitamins",
+      "fruits"
+    ],
+    [
+      "animal food (feed)",
+      "minerals",
+      "fruits"
+    ],
+    [
+      "animal food (feed)",
+      "protein",
+      "fruits"
+    ],
+    [
+      "animal food (feed)",
+      "vitamins",
+      "entire plant"
+    ],
+    [
+      "animal food (feed)",
+      "minerals",
+      "entire plant"
+    ],
+    [
+      "animal food (feed)",
+      "protein",
+      "entire plant"
+    ],
+    [
+      "material",
+      "lipids/oil & fats",
+      "seeds"
+    ],
+    [
+      "material",
+      "cosmetics & perfumery",
+      "seeds"
+    ],
+    [
+      "material",
+      "fibres",
+      "entire plant"
+    ],
+    [
+      "environmental",
+      "soil improvers",
+      "entire plant"
+    ],
+    [
+      "environmental",
+      "agroforestry",
+      "entire plant"
+    ],
+    [
+      "fuels",
+      "petroleum substitutes/alcohol",
+      "seeds"
+    ]
+  ],
+  "ecocrop_SPO_1265.html": [
+    [
+      "Description"
+    ],
+    [
+      "Life form",
+      "",
+      "Physiology",
+      ""
+    ],
+    [
+      "Habit",
+      "",
+      "Category",
+      ""
+    ],
+    [
+      "Life span",
+      "",
+      "Plant attributes",
+      ""
+    ],
+    [
+      "Ecology"
+    ],
+    [
+      "",
+      "Optimal",
+      "Absolute",
+      "",
+      "Optimal",
+      "Absolute"
+    ],
+    [
+      "",
+      "Min",
+      "Max",
+      "Min",
+      "Max",
+      "Soil depth",
+      "medium (50-150 cm)",
+      "shallow (20-50 cm)"
+    ],
+    [
+      "Temperat. requir.",
+      "18",
+      "28",
+      "10",
+      "38",
+      "Soil texture",
+      "",
+      ""
+    ],
+    [
+      "Rainfall (annual)",
+      "750",
+      "2000",
+      "350",
+      "5000",
+      "Soil fertility",
+      "high",
+      "low"
+    ],
+    [
+      "Latitude",
+      "-",
+      "-",
+      "32",
+      "40",
+      "Soil Al. tox",
+      "",
+      ""
+    ],
+    [
+      "Altitude",
+      "---",
+      "---",
+      "-",
+      "2800",
+      "Soil salinity",
+      "low (<4 dS/m)",
+      "low (<4 dS/m)"
+    ],
+    [
+      "Soil PH",
+      "5",
+      "7",
+      "4",
+      "8.7",
+      "Soil drainage",
+      "",
+      ""
+    ],
+    [
+      "Light intensity",
+      "very bright",
+      "very bright",
+      "very bright",
+      "clear skies",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Climate zone",
+      "",
+      "Photoperiod",
+      ""
+    ],
+    [
+      "Killing temp. during rest",
+      "1",
+      "Killing temp. early growth",
+      "5"
+    ],
+    [
+      "Abiotic toler.",
+      "",
+      "Abiotic suscept.",
+      ""
+    ],
+    [
+      "Introduction risks.",
+      "",
+      "",
+      ""
+    ],
+    [
+      "Cultivation"
+    ],
+    [
+      "",
+      "Min",
+      "Max"
+    ],
+    [
+      "Product. system",
+      "",
+      "Crop cycle",
+      "80",
+      "170"
+    ],
+    [
+      "Cropping system",
+      "Subsystem",
+      "Companion species",
+      "Level of mechanization",
+      "Labour intensity"
+    ],
+    [
+      "(at most All5102550100)"
+    ],
+    [
+      "Uses"
+    ],
+    [
+      "Main use",
+      "Detailed use",
+      "Used part"
+    ],
+    [
+      "food & beverage",
+      "starch",
+      "roots"
+    ],
+    [
+      "food & beverage",
+      "vitamins",
+      "roots"
+    ],
+    [
+      "food & beverage",
+      "minerals",
+      "roots"
+    ],
+    [
+      "food & beverage",
+      "vitamins",
+      "leaves"
+    ],
+    [
+      "food & beverage",
+      "minerals",
+      "leaves"
+    ],
+    [
+      "animal food (feed)",
+      "vitamins",
+      "entire plant"
+    ],
+    [
+      "animal food (feed)",
+      "minerals",
+      "entire plant"
+    ],
+    [
+      "fuels",
+      "alcohol",
+      "roots"
+    ],
+    [
+      "fuels",
+      "petroleum substitutes/alcohol",
+      "roots"
+    ]
+  ]
+}

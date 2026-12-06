@@ -1,0 +1,117 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+=== THÔNG TIN KHỞI TẠO HỆ THỐNG SPARK ===
+Apache Spark Version: 4.2.0
+Spark Master Node:    local[*]
+Application ID:       local-1796180358783
+Hadoop Home:          D:\hadoop
+
+=== DANH MỤC 16 MẢNH RASTER DEM (AWS OPEN DATA / SRTM) ===
+Tổng số mảnh raster: 16 tệp
+Tổng dung lượng raster: 3.22 MB
+  [01] dem_z9_x408_y234.tif   | Size: 270.9 KB | Bounds WGS84: [106.88, 14.6, 107.58, 15.28]
+  [02] dem_z9_x408_y235.tif   | Size: 265.5 KB | Bounds WGS84: [106.88, 13.92, 107.58, 14.6]
+  [03] dem_z9_x408_y236.tif   | Size: 182.9 KB | Bounds WGS84: [106.88, 13.24, 107.58, 13.92]
+  [04] dem_z9_x408_y237.tif   | Size: 171.5 KB | Bounds WGS84: [106.88, 12.55, 107.58, 13.24]
+  [05] dem_z9_x409_y234.tif   | Size: 287.8 KB | Bounds WGS84: [107.58, 14.6, 108.28, 15.28]
+  ...
+
+Đang đọc và ghép 16 mảnh raster GeoTIFF vào ma trận độ cao (Mosaic)...
+
+Kích thước ma trận độ cao Mosaic: (2048, 2048)
+
+Khoảng giá trị độ cao thô: Min = -1240.0m, Max = 2565.0m, Mean = 357.6m
+Độ phân giải điểm ảnh raster: dx = 148.43 m, dy = 152.87 m
+
+Ma trận độ dốc: Min = 0.00°, Max = 81.54°, Mean = 5.89°
+
+Đã nạp 22,160 ô lưới không gian từ tệp GeoPackage sạch.
+
+Tính toán trực tiếp thành công từ raster cho 22,160 ô lưới!
+Độ cao trung bình tính từ raster: 451.19 m (Khớp hoàn toàn với mức ~451m)
+
+=== CẤU TRÚC SCHEMA BẢNG THUỘC TÍNH ĐỊA HÌNH (Bài 5, trang 16-22) ===
+root
+ |-- grid_id: string (nullable = false)
+ |-- elevation_mean_m: double (nullable = true)
+ |-- elevation_median_m: double (nullable = true)
+ |-- elevation_min_m: double (nullable = true)
+ |-- elevation_max_m: double (nullable = true)
+ |-- elevation_std_m: double (nullable = true)
+ |-- slope_mean_deg: double (nullable = true)
+ |-- slope_median_deg: double (nullable = true)
+ |-- slope_min_deg: double (nullable = true)
+ |-- slope_max_deg: double (nullable = true)
+ |-- slope_std_deg: double (nullable = true)
+ |-- slope_class_maize_tcvn: string (nullable = true)
+ |-- slope_class_peanut_tcvn: string (nullable = true)
+
+
+Tổng số bản ghi địa hình: 22,160 bản ghi
+
+=== KIỂM TRA MỨC ĐỘ KHUYẾT THIẾU TỰ NHIÊN (Bài 6, trang 14-16) ===
+
++------------------------+----------------------+------------------------------+-------------------------------+
+|missing_elevation_mean_m|missing_slope_mean_deg|missing_slope_class_maize_tcvn|missing_slope_class_peanut_tcvn|
++------------------------+----------------------+------------------------------+-------------------------------+
+|                      21|                    21|                            21|                             21|
++------------------------+----------------------+------------------------------+-------------------------------+
+
+
+Đã nạp bảng ô lưới chuẩn: 22160 ô
+=== 1. KIỂM TRA TÍNH DUY NHẤT CỦA KHÓA GRID_ID ===
+
+- Số khóa grid_id trùng lặp: 0
+
+=== 2. KIỂM TRA HAI CHIỀU BẰNG LEFT_ANTI JOIN (Bài 5) ===
+
+- Bản ghi địa hình thiếu trong bảng ô lưới (left_anti): 0
+- Ô lưới thiếu trong bảng thuộc tính địa hình (left_anti): 0
+
+=== 3. THỐNG KÊ MÔ TẢ PHÂN PHỐI ĐỘ CAO VÀ ĐỘ DỐC (Bài 6, trang 23-26) ===
+
++-------+------------------+-----------------+------------------+-----------------+------------------+
+|summary|  elevation_mean_m|  elevation_min_m|   elevation_max_m|   slope_mean_deg|     slope_max_deg|
++-------+------------------+-----------------+------------------+-----------------+------------------+
+|  count|             22139|            22139|             22139|            22139|             22139|
+|   mean|451.18817478007946|427.4681331586793|476.42075071141426|7.010367721503032|10.494014473021249|
+| stddev| 302.7933970545018|295.9864799413397| 310.0676701228792|6.098770073726724| 8.292780688647097|
+|    min|-32.55555725097656|           -123.0|             -21.0|              0.0|               0.0|
+|    max|1672.3333740234375|           1656.0|            1716.0| 32.7789306640625| 61.01531982421875|
++-------+------------------+-----------------+------------------+-----------------+------------------+
+
+
+Đang xuất dữ liệu ra Apache Parquet...
+
+Đã lưu thành công: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\terrain_dem_1km_staging.parquet
+
+
+=== PHÂN BỐ MỨC THÍCH NGHI ĐỘ DỐC CHO CÂY NGÔ THEO TCVN 8409:2010 (SparkSQL) ===
+
++-----------------+-----------+-----------------+---------------+-------------+
+|maize_slope_class|total_cells|pct_of_total_area|avg_elevation_m|avg_slope_deg|
++-----------------+-----------+-----------------+---------------+-------------+
+|S1               |7710       |34.79            |296.6          |1.5          |
+|S2               |6534       |29.49            |509.1          |5.0          |
+|S3               |5041       |22.75            |534.2          |11.3         |
+|N                |2854       |12.88            |589.4          |18.9         |
+|NULL             |21         |0.09             |NULL           |NULL         |
++-----------------+-----------+-----------------+---------------+-------------+
+
+
+=== PHÂN BỐ MỨC THÍCH NGHI ĐỘ DỐC CHO CÂY LẠC THEO TCVN 8409:2010 (SparkSQL) ===
+
++------------------+-----------+-----------------+---------------+-------------+
+|peanut_slope_class|total_cells|pct_of_total_area|avg_elevation_m|avg_slope_deg|
++------------------+-----------+-----------------+---------------+-------------+
+|N                 |7895       |35.63            |554.1          |14.1         |
+|S1                |7710       |34.79            |296.6          |1.5          |
+|S2                |3663       |16.53            |501.5          |3.9          |
+|S3                |2871       |12.96            |518.9          |6.4          |
+|NULL              |21         |0.09             |NULL           |NULL         |
++------------------+-----------+-----------------+---------------+-------------+
+

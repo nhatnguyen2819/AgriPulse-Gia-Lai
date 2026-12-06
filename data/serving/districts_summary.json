@@ -1,0 +1,282 @@
+[
+  {
+    "province_name": "Bình Định",
+    "district_name": "An Lão",
+    "total_cells": 727,
+    "avg_suitability_score": 88.7,
+    "avg_expected_yield_kgha": 1674.4,
+    "avg_net_profit_million_ha": -8.96,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 11
+  },
+  {
+    "province_name": "Bình Định",
+    "district_name": "An Nhơn",
+    "total_cells": 244,
+    "avg_suitability_score": 91.3,
+    "avg_expected_yield_kgha": 4682.4,
+    "avg_net_profit_million_ha": 8.07,
+    "top_recommended_crop": "Luân canh Ngô - Lạc",
+    "top_sowing_month": 9
+  },
+  {
+    "province_name": "Bình Định",
+    "district_name": "Hoài Nhơn",
+    "total_cells": 448,
+    "avg_suitability_score": 89.0,
+    "avg_expected_yield_kgha": 3230.2,
+    "avg_net_profit_million_ha": -0.59,
+    "top_recommended_crop": "Luân canh Ngô - Lạc",
+    "top_sowing_month": 11
+  },
+  {
+    "province_name": "Bình Định",
+    "district_name": "Hoài Ân",
+    "total_cells": 760,
+    "avg_suitability_score": 90.5,
+    "avg_expected_yield_kgha": 4025.1,
+    "avg_net_profit_million_ha": 5.52,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 11
+  },
+  {
+    "province_name": "Bình Định",
+    "district_name": "Phù Cát",
+    "total_cells": 703,
+    "avg_suitability_score": 89.4,
+    "avg_expected_yield_kgha": 4116.9,
+    "avg_net_profit_million_ha": 5.49,
+    "top_recommended_crop": "Luân canh Ngô - Lạc",
+    "top_sowing_month": 11
+  },
+  {
+    "province_name": "Bình Định",
+    "district_name": "Phù Mỹ",
+    "total_cells": 581,
+    "avg_suitability_score": 89.1,
+    "avg_expected_yield_kgha": 3847.3,
+    "avg_net_profit_million_ha": 3.25,
+    "top_recommended_crop": "Luân canh Ngô - Lạc",
+    "top_sowing_month": 11
+  },
+  {
+    "province_name": "Bình Định",
+    "district_name": "Qui Nhơn",
+    "total_cells": 351,
+    "avg_suitability_score": 86.2,
+    "avg_expected_yield_kgha": 3885.5,
+    "avg_net_profit_million_ha": 5.01,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 9
+  },
+  {
+    "province_name": "Bình Định",
+    "district_name": "Tuy Phước",
+    "total_cells": 217,
+    "avg_suitability_score": 88.0,
+    "avg_expected_yield_kgha": 4652.2,
+    "avg_net_profit_million_ha": 8.43,
+    "top_recommended_crop": "Luân canh Ngô - Lạc",
+    "top_sowing_month": 9
+  },
+  {
+    "province_name": "Bình Định",
+    "district_name": "Tây Sơn",
+    "total_cells": 693,
+    "avg_suitability_score": 90.9,
+    "avg_expected_yield_kgha": 3961.9,
+    "avg_net_profit_million_ha": 4.7,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 9
+  },
+  {
+    "province_name": "Bình Định",
+    "district_name": "Vân Canh",
+    "total_cells": 829,
+    "avg_suitability_score": 90.0,
+    "avg_expected_yield_kgha": 3126.6,
+    "avg_net_profit_million_ha": 0.43,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 9
+  },
+  {
+    "province_name": "Bình Định",
+    "district_name": "Vĩnh Thạnh",
+    "total_cells": 715,
+    "avg_suitability_score": 88.9,
+    "avg_expected_yield_kgha": 3880.7,
+    "avg_net_profit_million_ha": 5.64,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 11
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "An Khê",
+    "total_cells": 203,
+    "avg_suitability_score": 95.0,
+    "avg_expected_yield_kgha": 7007.2,
+    "avg_net_profit_million_ha": 25.31,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 11
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Ayun Pa",
+    "total_cells": 303,
+    "avg_suitability_score": 92.9,
+    "avg_expected_yield_kgha": 4542.8,
+    "avg_net_profit_million_ha": 9.12,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 9
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Chư Prông",
+    "total_cells": 1745,
+    "avg_suitability_score": 94.0,
+    "avg_expected_yield_kgha": 5283.5,
+    "avg_net_profit_million_ha": 12.76,
+    "top_recommended_crop": "Luân canh Ngô - Lạc",
+    "top_sowing_month": 5
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Chư Păh",
+    "total_cells": 1033,
+    "avg_suitability_score": 95.1,
+    "avg_expected_yield_kgha": 2445.8,
+    "avg_net_profit_million_ha": -3.95,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 5
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Chư Pưh",
+    "total_cells": 744,
+    "avg_suitability_score": 93.1,
+    "avg_expected_yield_kgha": 6082.9,
+    "avg_net_profit_million_ha": 18.68,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 5
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Chư Sê",
+    "total_cells": 648,
+    "avg_suitability_score": 96.8,
+    "avg_expected_yield_kgha": 5909.1,
+    "avg_net_profit_million_ha": 17.94,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 5
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Ia Grai",
+    "total_cells": 1155,
+    "avg_suitability_score": 97.8,
+    "avg_expected_yield_kgha": 4285.3,
+    "avg_net_profit_million_ha": 7.29,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 5
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Ia Pa",
+    "total_cells": 876,
+    "avg_suitability_score": 94.0,
+    "avg_expected_yield_kgha": 5932.7,
+    "avg_net_profit_million_ha": 18.05,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 9
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "KBang",
+    "total_cells": 1884,
+    "avg_suitability_score": 90.8,
+    "avg_expected_yield_kgha": 2831.2,
+    "avg_net_profit_million_ha": -1.43,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 11
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Krông Pa",
+    "total_cells": 1706,
+    "avg_suitability_score": 93.1,
+    "avg_expected_yield_kgha": 4293.9,
+    "avg_net_profit_million_ha": 7.11,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 9
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Kông Chro",
+    "total_cells": 1455,
+    "avg_suitability_score": 93.9,
+    "avg_expected_yield_kgha": 6015.7,
+    "avg_net_profit_million_ha": 19.21,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 9
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Mang Yang",
+    "total_cells": 1125,
+    "avg_suitability_score": 93.5,
+    "avg_expected_yield_kgha": 4018.5,
+    "avg_net_profit_million_ha": 6.19,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 9
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Phú Thiện",
+    "total_cells": 512,
+    "avg_suitability_score": 94.9,
+    "avg_expected_yield_kgha": 6336.7,
+    "avg_net_profit_million_ha": 20.3,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 9
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Pleiku",
+    "total_cells": 265,
+    "avg_suitability_score": 99.0,
+    "avg_expected_yield_kgha": 3005.1,
+    "avg_net_profit_million_ha": -0.47,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 5
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Đăk Pơ",
+    "total_cells": 502,
+    "avg_suitability_score": 93.8,
+    "avg_expected_yield_kgha": 6042.2,
+    "avg_net_profit_million_ha": 19.42,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 9
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Đăk Đoa",
+    "total_cells": 991,
+    "avg_suitability_score": 94.7,
+    "avg_expected_yield_kgha": 2670.5,
+    "avg_net_profit_million_ha": -2.58,
+    "top_recommended_crop": "Ngô lấy hạt",
+    "top_sowing_month": 11
+  },
+  {
+    "province_name": "Gia Lai",
+    "district_name": "Đức Cơ",
+    "total_cells": 745,
+    "avg_suitability_score": 97.4,
+    "avg_expected_yield_kgha": 5590.0,
+    "avg_net_profit_million_ha": 14.82,
+    "top_recommended_crop": "Luân canh Ngô - Lạc",
+    "top_sowing_month": 5
+  }
+]

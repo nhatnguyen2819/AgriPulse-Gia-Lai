@@ -1,0 +1,21 @@
+{
+  "file_name": "infrastructure_features_1km.csv",
+  "record_count": 22160,
+  "size_bytes": 2561563,
+  "sha256": "cba47a8ba6b305858fb31f06c51be2e29a51c12e7f68aa2335c0d370fba99ae1",
+  "coordinate_system": "EPSG:32649 (UTM Zone 49N)",
+  "attributes": [
+    "grid_id",
+    "cell_x_m",
+    "cell_y_m",
+    "centroid_lon",
+    "centroid_lat",
+    "dist_to_national_highway_km",
+    "dist_to_provincial_road_km",
+    "dist_to_major_water_body_km",
+    "dist_to_quynhon_seaport_km",
+    "dist_to_pleiku_hub_km",
+    "logistics_accessibility_score",
+    "irrigation_proximity_class"
+  ]
+}

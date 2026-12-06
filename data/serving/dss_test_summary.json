@@ -1,0 +1,83 @@
+[
+  {
+    "test_case": "TC01_DatChua",
+    "input_condition": "pH = 4.2",
+    "dss_status": "OK",
+    "fao_class": "N",
+    "suitability_score": 39.0,
+    "explanation": "Độ chua/kiềm đất khắc nghiệt (pH 4.20)",
+    "passed": true
+  },
+  {
+    "test_case": "TC02_DiaHinhDoc",
+    "input_condition": "slope = 28.5°",
+    "dss_status": "OK",
+    "fao_class": "N",
+    "suitability_score": 0.0,
+    "explanation": "Độ dốc cực đoan (28.5° > 25°), vượt ngưỡng an toàn TCVN 8409:2010",
+    "passed": true
+  },
+  {
+    "test_case": "TC03_ThieuDuLieuDat",
+    "input_condition": "soil_ph = None",
+    "dss_status": "INSUFFICIENT_DATA",
+    "fao_class": "Không đủ dữ liệu",
+    "suitability_score": null,
+    "explanation": "Không đủ dữ liệu để đánh giá",
+    "passed": true
+  },
+  {
+    "test_case": "TC04_KhongNuocTuoi",
+    "input_condition": "Tháng 12, irrigation=False",
+    "dss_status": "OK",
+    "fao_class": "S2",
+    "suitability_score": 77.9,
+    "explanation": "s_clim=55.0",
+    "passed": true
+  },
+  {
+    "test_case": "TC05_MuaLonGieoTrong",
+    "input_condition": "forecast_7d = 185mm",
+    "dss_status": "OK",
+    "fao_class": "S2",
+    "suitability_score": 79.1,
+    "explanation": "Cảnh báo mưa lớn ngắn hạn 7 ngày tới (185.0 mm): hạt lạc giàu dầu rất dễ bị thối nếu đất bí ngập sau gieo, nên chờ tạnh ",
+    "passed": true
+  },
+  {
+    "test_case": "TC06_DuBaoHetHan",
+    "input_condition": "age = 126h (>24h)",
+    "dss_status": "OK",
+    "fao_class": "S1",
+    "suitability_score": 95.9,
+    "explanation": "Dữ liệu dự báo Open-Meteo đã cũ (126.0 giờ > 24 giờ). Đánh giá mùa vụ dựa trên khí hậu lịch sử dài hạn; không dùng dữ li",
+    "passed": true
+  },
+  {
+    "test_case": "TC07_NgoaiPhamViGiaLai",
+    "input_condition": "lat=21.03, lon=105.85 (Hà Nội)",
+    "dss_status": "OUT_OF_BOUNDS",
+    "fao_class": "N/A",
+    "suitability_score": null,
+    "explanation": "Vị trí yêu cầu nằm ngoài phạm vi không gian tỉnh Gia Lai (bao gồm địa bàn Gia Lai & Bình Định cũ, 22.160 ô lưới 1km).",
+    "passed": true
+  },
+  {
+    "test_case": "TC08a_MatNuoc",
+    "input_condition": "elevation=-6.0m",
+    "dss_status": "RESTRICTED_LAND_USE",
+    "fao_class": "N",
+    "suitability_score": 0.0,
+    "explanation": "Không khuyến nghị canh tác (Mặt nước / Sông hồ / Hải đảo)",
+    "passed": true
+  },
+  {
+    "test_case": "TC08b_ChuaXacDinhSuDungDat",
+    "input_condition": "land_use=unknown",
+    "dss_status": "OK",
+    "fao_class": "S1",
+    "suitability_score": 95.9,
+    "explanation": "CHÚ Ý QUAN TRỌNG: Hệ thống chưa tích hợp bản đồ hiện trạng sử dụng đất/đất rừng chi tiết cấp thửa. Kết quả dưới đây chỉ ",
+    "passed": true
+  }
+]

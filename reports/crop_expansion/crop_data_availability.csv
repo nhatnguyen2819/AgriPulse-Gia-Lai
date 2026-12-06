@@ -1,0 +1,7 @@
+﻿crop_id,crop_name_en,crop_name_vi,scientific_name,gaez_v5_layers_count,gaez_staging_rows,gaez_nodata_rows,requirements_param_rows,calendar_season_rows,rotation_rule_mentions,nso_national_year_rows,nso_provincial_area_rows,nso_provincial_yield_rows,nso_provincial_prod_rows,nso_district_official_rows,overall_collection_status
+MZE,Maize,Ngô,Zea mays,6,44320,96,14,4,4,11,23,22,22,0,COMPLETE_ALL_LAYERS
+GRD,Groundnut,Lạc,Arachis hypogaea,6,44320,96,15,4,4,11,15,0,14,0,COMPLETE_ALL_LAYERS
+GRM,Mung bean,Đậu xanh,Vigna radiata,6,44320,96,9,3,3,0,0,0,0,0,NO_OFFICIAL_PROVINCIAL_NSO_GAP_PRESERVED_NULL
+SES,Sesame,Mè,Sesamum indicum,6,44320,96,10,2,2,0,0,0,0,0,NO_OFFICIAL_PROVINCIAL_NSO_GAP_PRESERVED_NULL
+SPO,Sweet potato,Khoai lang,Ipomoea batatas,6,44320,96,9,3,2,11,23,0,22,0,COMPLETE_ALL_LAYERS
+SOY,Soybean,Đậu tương,Glycine max,6,44320,96,11,2,3,0,1,0,0,0,PARTIAL_OFFICIAL_NSO_GAP

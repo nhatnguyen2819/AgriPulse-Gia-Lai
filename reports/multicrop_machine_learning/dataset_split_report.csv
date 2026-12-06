@@ -1,0 +1,10 @@
+﻿split_strategy,fold,total_cells,eligible_cells,unique_source_pixels,unique_districts,pixel_overlap_with_other_folds,district_overlap_with_other_folds,gialai_elig_cells,binhdinh_elig_cells
+GroupSplit_SourcePixel_312,train,15597,15254,218,28,0,28,11068,4186
+GroupSplit_SourcePixel_312,val,3331,3264,47,27,0,27,2343,921
+GroupSplit_SourcePixel_312,test,3232,3183,47,23,0,23,2330,853
+SpatialBlock_District_28_Full,train,14969,14569,247,21,66,0,11468,3101
+SpatialBlock_District_28_Full,val,4055,4043,76,4,54,0,2575,1468
+SpatialBlock_District_28_Full,test,3136,3089,67,3,31,0,1698,1391
+SpatialBlock_District_Clean_NoPixelLeak,train,14969,14569,247,21,0,0,11468,3101
+SpatialBlock_District_Clean_NoPixelLeak,val,1767,1758,22,4,0,0,1169,589
+SpatialBlock_District_Clean_NoPixelLeak,test,2097,2070,36,3,0,0,1520,550

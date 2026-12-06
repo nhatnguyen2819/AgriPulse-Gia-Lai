@@ -1,0 +1,121 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+PySpark Version: 4.2.0
+Spark Context Master: local[*]
+HADOOP_HOME: D:\hadoop
+Python Executable: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+
+=== DANH SÁCH 13 TRẠM MERRA-2 THU THẬP ===
+                     cell_id   lat     lon
+NASA_MERRA2_12.7500_108.4380 12.75 108.438
+NASA_MERRA2_13.2500_107.8120 13.25 107.812
+NASA_MERRA2_13.2500_108.4380 13.25 108.438
+NASA_MERRA2_13.2500_109.0620 13.25 109.062
+NASA_MERRA2_13.7500_107.1880 13.75 107.188
+NASA_MERRA2_13.7500_107.8120 13.75 107.812
+NASA_MERRA2_13.7500_108.4380 13.75 108.438
+NASA_MERRA2_13.7500_109.0620 13.75 109.062
+NASA_MERRA2_14.2500_107.8120 14.25 107.812
+NASA_MERRA2_14.2500_108.4380 14.25 108.438
+NASA_MERRA2_14.2500_109.0620 14.25 109.062
+NASA_MERRA2_14.7500_108.4380 14.75 108.438
+NASA_MERRA2_14.7500_109.0620 14.75 109.062
+
+Kiểm tra phản hồi NASA đã thu thập: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\raw\nasa_power\test_NASA_MERRA2_12.7500_108.4380.json
+Header metadata: {'title': 'NASA/POWER Source Native Resolution Monthly and Annual', 'api': {'version': 'v2.10.1', 'name': 'POWER Monthly and Annual API'}, 'sources': ['MERRA2', 'SYN1DEG', 'POWER'], 'fill_value': -999.0, 'time_standard': 'LST', 'start': '20050101', 'end': '20251231'}
+Các biến: ['ALLSKY_SFC_SW_DWN', 'PRECTOTCORR', 'RH2M', 'T2M', 'T2M_MAX', 'T2M_MIN', 'WS10M']
+
+[1/13] NASA_MERRA2_12.7500_108.4380 đã tồn tại trong bộ nhớ đệm (50,961 bytes).
+[2/13] NASA_MERRA2_13.2500_107.8120 đã tồn tại trong bộ nhớ đệm (50,992 bytes).
+[3/13] NASA_MERRA2_13.2500_108.4380 đã tồn tại trong bộ nhớ đệm (50,972 bytes).
+[4/13] NASA_MERRA2_13.2500_109.0620 đã tồn tại trong bộ nhớ đệm (50,959 bytes).
+[5/13] NASA_MERRA2_13.7500_107.1880 đã tồn tại trong bộ nhớ đệm (50,955 bytes).
+[6/13] NASA_MERRA2_13.7500_107.8120 đã tồn tại trong bộ nhớ đệm (50,955 bytes).
+[7/13] NASA_MERRA2_13.7500_108.4380 đã tồn tại trong bộ nhớ đệm (50,977 bytes).
+[8/13] NASA_MERRA2_13.7500_109.0620 đã tồn tại trong bộ nhớ đệm (50,965 bytes).
+[9/13] NASA_MERRA2_14.2500_107.8120 đã tồn tại trong bộ nhớ đệm (50,967 bytes).
+[10/13] NASA_MERRA2_14.2500_108.4380 đã tồn tại trong bộ nhớ đệm (50,995 bytes).
+[11/13] NASA_MERRA2_14.2500_109.0620 đã tồn tại trong bộ nhớ đệm (50,993 bytes).
+[12/13] NASA_MERRA2_14.7500_108.4380 đã tồn tại trong bộ nhớ đệm (51,004 bytes).
+[13/13] NASA_MERRA2_14.7500_109.0620 đã tồn tại trong bộ nhớ đệm (51,001 bytes).
+
+Hoàn tất thu thập toàn bộ 13 điểm lưới khí tượng.
+
+Tổng số bản ghi trích xuất (loại bỏ tháng 13): 3,276 dòng
+
+=== SCHEMA SPARK DATAFRAME TÁI LẬP ===
+root
+ |-- climate_cell_id: string (nullable = false)
+ |-- year_month: integer (nullable = false)
+ |-- year: integer (nullable = false)
+ |-- month: integer (nullable = false)
+ |-- source_latitude: double (nullable = false)
+ |-- source_longitude: double (nullable = false)
+ |-- T2M: double (nullable = true)
+ |-- T2M_MAX: double (nullable = true)
+ |-- T2M_MIN: double (nullable = true)
+ |-- PRECTOTCORR: double (nullable = true)
+ |-- RH2M: double (nullable = true)
+ |-- WS10M: double (nullable = true)
+ |-- ALLSKY_SFC_SW_DWN: double (nullable = true)
+
+
+Count of rows: 3276
+
++--------------------+----------+----+-----+---------------+----------------+-----+-------+-------+-----------+-----+-----+-----------------+
+|     climate_cell_id|year_month|year|month|source_latitude|source_longitude|  T2M|T2M_MAX|T2M_MIN|PRECTOTCORR| RH2M|WS10M|ALLSKY_SFC_SW_DWN|
++--------------------+----------+----+-----+---------------+----------------+-----+-------+-------+-----------+-----+-----+-----------------+
+|NASA_MERRA2_12.75...|    200501|2005|    1|          12.75|         108.438|20.99|  34.17|  13.96|       0.07|76.44|  2.7|            17.81|
+|NASA_MERRA2_12.75...|    200502|2005|    2|          12.75|         108.438|24.16|  37.78|  16.53|       0.11|71.43| 2.55|            20.16|
+|NASA_MERRA2_12.75...|    200503|2005|    3|          12.75|         108.438|23.97|  37.23|  14.78|       1.56|72.59|  2.9|            20.68|
+|NASA_MERRA2_12.75...|    200504|2005|    4|          12.75|         108.438|26.97|   38.7|  19.07|       0.21|66.39|  2.5|            21.78|
+|NASA_MERRA2_12.75...|    200505|2005|    5|          12.75|         108.438|29.21|  40.16|   20.7|       0.56| 62.7| 1.59|            20.39|
++--------------------+----------+----+-----+---------------+----------------+-----+-------+-------+-----------+-----+-----+-----------------+
+only showing top 5 rows
+
+=== 1. KIỂM TRA SỐ LƯỢNG BẢN GHI TỔNG THỂ ===
+
+- Dữ liệu thu thập mới từ API: 3,276 bản ghi
+- Dữ liệu đối chứng ban đầu:    3,276 bản ghi
+
+=== 2. KIỂM TRA TÍNH DUY NHẤT CỦA CẶP KHÓA (climate_cell_id, year_month) ===
+
+- Số khóa trùng lặp trong tập thu thập mới: 0
+- Số khóa trùng lặp trong tập đối chứng cũ: 0
+
+=== 3. KIỂM TRA HAI CHIỀU BẰNG LEFT_ANTI JOIN  ===
+
+- Bản ghi trong tập đối chứng nhưng THIẾU trong tập mới (left_anti): 0
+
+- Bản ghi trong tập mới nhưng THIẾU trong tập đối chứng (left_anti): 0
+
+=== 4. ĐỐI CHIẾU SỐ HỌC TUYỆT ĐỐI TRÊN 7 BIẾN KHÍ HẬU  ===
+
++-----------------+------------------+----------------+--------------------+-------------+-----------------+---------------+
+|     max_diff_T2M|  max_diff_T2M_MAX|max_diff_T2M_MIN|max_diff_PRECTOTCORR|max_diff_RH2M|   max_diff_WS10M|max_diff_SW_DWN|
++-----------------+------------------+----------------+--------------------+-------------+-----------------+---------------+
+|4.710000000000001|11.779999999999998|            9.54|  14.869999999999997|        20.92|5.970000000000001|            0.0|
++-----------------+------------------+----------------+--------------------+-------------+-----------------+---------------+
+
+Sai lệch tối đa được tính trực tiếp ở bảng trên; không suy đoán nguyên nhân khác biệt phiên bản.
+
+=== 5. KIỂM TRA MÃ DỮ LIỆU THIẾU (-999.0) THEO CHUẨN NASA  ===
+
++-----------+---------------+---------------+-------------------+------------+-------------+-------------------------+
+|missing_T2M|missing_T2M_MAX|missing_T2M_MIN|missing_PRECTOTCORR|missing_RH2M|missing_WS10M|missing_ALLSKY_SFC_SW_DWN|
++-----------+---------------+---------------+-------------------+------------+-------------+-------------------------+
+|          0|              0|              0|                  0|           0|            0|                        0|
++-----------+---------------+---------------+-------------------+------------+-------------+-------------------------+
+
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\sql\pandas\conversion.py:298: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+Đã xuất CSV tái lập: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\raw\nasa_power\Climate_Data_NASA_POWER_Reconstructed.csv (320,176 bytes)
+
+Đã lưu Spark Parquet tối ưu: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\climate_nasa_power_staging.parquet
+SHA-256 tệp mới tạo: 025b4ccb74bcbfe90c820e916cec9f2c31b15d7f687c12ff509f1a78108bbdc9

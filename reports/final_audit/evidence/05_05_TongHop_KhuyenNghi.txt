@@ -1,0 +1,42 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+Đã nạp toàn bộ các lớp dữ liệu nền tảng cho Động cơ DSS.
+
+Bảng hợp nhất: 22,160 ô lưới
+
++---------------------------------------------+---------+---------+----------+-----------------------+
+|recommended_crop                             |so_o_luoi|ty_le_pct|diem_si_tb|loi_nhuan_tb_trieu_dong|
++---------------------------------------------+---------+---------+----------+-----------------------+
+|Ngô lấy hạt                                  |15575    |70.28    |94.2      |6.0                    |
+|Luân canh Ngô - Lạc                          |6283     |28.35    |92.4      |10.9                   |
+|Không khuyến nghị canh tác (Đất dốc/Mặt nước)|195      |0.88     |0.0       |0.0                    |
+|Lạc (Đậu phộng)                              |107      |0.48     |87.8      |16.4                   |
++---------------------------------------------+---------+---------+----------+-----------------------+
+
+
++---------------+---------------------------------------------+---------+----------+-----------------+------------------+
+|cluster_name   |recommended_crop                             |so_o_luoi|diem_si_tb|nang_suat_tb_kgha|loi_nhuan_trieu_ha|
++---------------+---------------------------------------------+---------+----------+-----------------+------------------+
+|Cụm sinh thái 0|Ngô lấy hạt                                  |8108     |92.0      |3132.0           |0.4               |
+|Cụm sinh thái 0|Không khuyến nghị canh tác (Đất dốc/Mặt nước)|156      |0.0       |0.0              |0.0               |
+|Cụm sinh thái 0|Luân canh Ngô - Lạc                          |40       |83.5      |2153.0           |-9.0              |
+|Cụm sinh thái 1|Luân canh Ngô - Lạc                          |2215     |94.0      |5586.0           |13.3              |
+|Cụm sinh thái 1|Ngô lấy hạt                                  |2113     |98.9      |4680.0           |10.4              |
+|Cụm sinh thái 1|Lạc (Đậu phộng)                              |107      |87.8      |1929.0           |16.4              |
+|Cụm sinh thái 1|Không khuyến nghị canh tác (Đất dốc/Mặt nước)|1        |0.0       |0.0              |0.0               |
+|Cụm sinh thái 2|Ngô lấy hạt                                  |5240     |95.7      |5069.0           |12.9              |
+|Cụm sinh thái 2|Luân canh Ngô - Lạc                          |3683     |92.3      |5108.0           |10.2              |
+|Cụm sinh thái 2|Không khuyến nghị canh tác (Đất dốc/Mặt nước)|1        |0.0       |0.0              |0.0               |
+|Cụm sinh thái 3|Luân canh Ngô - Lạc                          |345      |84.8      |4314.0           |5.0               |
+|Cụm sinh thái 3|Ngô lấy hạt                                  |114      |89.1      |3452.0           |2.4               |
+|Cụm sinh thái 3|Không khuyến nghị canh tác (Đất dốc/Mặt nước)|37       |0.0       |0.0              |0.0               |
++---------------+---------------------------------------------+---------+----------+-----------------+------------------+
+
+
+1. Đã xuất bản recommendations.parquet: 22,160 bản ghi
+
+2. Đã xuất bản crop_suitability.parquet

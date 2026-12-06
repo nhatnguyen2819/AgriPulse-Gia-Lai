@@ -1,0 +1,39 @@
+{
+  "pages": {
+    "gis_workspace": {
+      "loaded_ms": 3662.5,
+      "has_22160_kpi": true,
+      "leaflet_present": true,
+      "canvas_layers": 1
+    },
+    "calendar_climate": {
+      "loaded_ok": true,
+      "svg_count": 18
+    },
+    "bigdata_ml": {
+      "loaded_ok": true,
+      "svg_count": 29
+    },
+    "admin": {
+      "logged_in_ok": true
+    }
+  },
+  "gis_workspace": {
+    "coordinate_lookup_ok": true,
+    "out_of_bounds_handled": true,
+    "polygon_draw_analyzed": true
+  },
+  "mobile_responsive": {
+    "gis_mobile": {
+      "horizontal_overflow": false,
+      "menu_btn_visible": true
+    },
+    "bigdata_mobile": {
+      "horizontal_overflow": false,
+      "menu_btn_visible": true
+    }
+  },
+  "console_errors": [],
+  "page_errors": [],
+  "api_failures": []
+}

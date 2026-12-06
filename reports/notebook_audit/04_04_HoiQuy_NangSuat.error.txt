@@ -1,0 +1,82 @@
+An error occurred while executing the following cell:
+------------------
+# 3. Huấn luyện mô hình hồi quy Ngô (Linear Regression vs Random Forest)
+eval_rmse = RegressionEvaluator(labelCol="maize_potential_yield_kgha", predictionCol="prediction", metricName="rmse")
+eval_mae = RegressionEvaluator(labelCol="maize_potential_yield_kgha", predictionCol="prediction", metricName="mae")
+eval_r2 = RegressionEvaluator(labelCol="maize_potential_yield_kgha", predictionCol="prediction", metricName="r2")
+
+# Linear Regression
+lr_maize = LinearRegression(featuresCol="features", labelCol="maize_potential_yield_kgha", maxIter=50, regParam=0.1, elasticNetParam=0.2)
+lr_model_maize = lr_maize.fit(train_df)
+pred_test_lr = lr_model_maize.transform(test_df)
+
+# Random Forest
+rf_maize = RandomForestRegressor(featuresCol="features", labelCol="maize_potential_yield_kgha", numTrees=50, maxDepth=8, seed=42)
+rf_model_maize = rf_maize.fit(train_df)
+pred_test_rf = rf_model_maize.transform(test_df)
+
+print(f"Linear Regression R2       : {eval_r2.evaluate(pred_test_lr):.4f} | RMSE: {eval_rmse.evaluate(pred_test_lr):,.1f} kg/ha")
+print(f"Random Forest Regressor R2 : {eval_r2.evaluate(pred_test_rf):.4f} | RMSE: {eval_rmse.evaluate(pred_test_rf):,.1f} kg/ha")
+------------------
+
+
+[31m---------------------------------------------------------------------------[39m
+[31mSparkRuntimeException[39m                     Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[3][39m[32m, line 8[39m
+[32m      4[39m eval_r2 = RegressionEvaluator(labelCol=[33m"maize_potential_yield_kgha"[39m, predictionCol=[33m"prediction"[39m, metricName=[33m"r2"[39m)
+[32m      5[39m 
+[32m      6[39m [38;5;66;03m# Linear Regression[39;00m
+[32m      7[39m lr_maize = LinearRegression(featuresCol=[33m"features"[39m, labelCol=[33m"maize_potential_yield_kgha"[39m, maxIter=[32m50[39m, regParam=[32m0.1[39m, elasticNetParam=[32m0.2[39m)
+[32m----> [39m[32m8[39m lr_model_maize = lr_maize.fit(train_df)
+[32m      9[39m pred_test_lr = lr_model_maize.transform(test_df)
+[32m     10[39m 
+[32m     11[39m [38;5;66;03m# Random Forest[39;00m
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\ml\base.py:201[39m, in [36mEstimator.fit[39m[34m(self, dataset, params)[39m
+[32m    199[39m         [38;5;28;01mreturn[39;00m [38;5;28mself[39m.copy(params)._fit(dataset)
+[32m    200[39m     [38;5;28;01melse[39;00m:
+[32m--> [39m[32m201[39m         [38;5;28;01mreturn[39;00m [30;43mself[39;49m[30;43m.[39;49m[30;43m_fit[39;49m[30;43m([39;49m[30;43mdataset[39;49m[30;43m)[39;49m
+[32m    202[39m [38;5;28;01melse[39;00m:
+[32m    203[39m     [38;5;28;01mraise[39;00m [38;5;167;01mTypeError[39;00m(
+[32m    204[39m         [33m"[39m[33mParams must be either a param map or a list/tuple of param maps, [39m[33m"[39m
+[32m    205[39m         [33m"[39m[33mbut got [39m[38;5;132;01m%s[39;00m[33m.[39m[33m"[39m % [38;5;28mtype[39m(params)
+[32m    206[39m     )
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\ml\util.py:210[39m, in [36mtry_remote_fit.<locals>.wrapped[39m[34m(self, dataset)[39m
+[32m    208[39m     [38;5;28;01mreturn[39;00m [38;5;28mself[39m._copyValues(model)
+[32m    209[39m [38;5;28;01melse[39;00m:
+[32m--> [39m[32m210[39m     [38;5;28;01mreturn[39;00m [30;43mf[39;49m[30;43m([39;49m[30;43mself[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mdataset[39;49m[30;43m)[39;49m
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\ml\wrapper.py:416[39m, in [36mJavaEstimator._fit[39m[34m(self, dataset)[39m
+[32m    414[39m [38;5;129m@try_remote_fit[39m
+[32m    415[39m [38;5;28;01mdef[39;00m[38;5;250m [39m[34m_fit[39m([38;5;28mself[39m, dataset: DataFrame) -> JM:
+[32m--> [39m[32m416[39m     java_model = [30;43mself[39;49m[30;43m.[39;49m[30;43m_fit_java[39;49m[30;43m([39;49m[30;43mdataset[39;49m[30;43m)[39;49m
+[32m    417[39m     model = [38;5;28mself[39m._create_model(java_model)
+[32m    418[39m     [38;5;28;01mreturn[39;00m [38;5;28mself[39m._copyValues(model)
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\ml\wrapper.py:412[39m, in [36mJavaEstimator._fit_java[39m[34m(self, dataset)[39m
+[32m    409[39m [38;5;28;01massert[39;00m [38;5;28mself[39m._java_obj [38;5;129;01mis[39;00m [38;5;129;01mnot[39;00m [38;5;28;01mNone[39;00m
+[32m    411[39m [38;5;28mself[39m._transfer_params_to_java()
+[32m--> [39m[32m412[39m [38;5;28;01mreturn[39;00m [30;43mself[39;49m[30;43m.[39;49m[30;43m_java_obj[39;49m[30;43m.[39;49m[30;43mfit[39;49m[30;43m([39;49m[30;43mdataset[39;49m[30;43m.[39;49m[30;43m_jdf[39;49m[30;43m)[39;49m
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\java_gateway.py:1362[39m, in [36mJavaMember.__call__[39m[34m(self, *args)[39m
+[32m   1356[39m command = proto.CALL_COMMAND_NAME +\
+[32m   1357[39m     [38;5;28mself[39m.command_header +\
+[32m   1358[39m     args_command +\
+[32m   1359[39m     proto.END_COMMAND_PART
+[32m   1361[39m answer = [38;5;28mself[39m.gateway_client.send_command(command)
+[32m-> [39m[32m1362[39m return_value = [30;43mget_return_value[39;49m[30;43m([39;49m
+[32m   1363[39m [30;43m    [39;49m[30;43manswer[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mgateway_client[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mtarget_id[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mname[39;49m[30;43m)[39;49m
+[32m   1365[39m [38;5;28;01mfor[39;00m temp_arg [38;5;129;01min[39;00m temp_args:
+[32m   1366[39m     [38;5;28;01mif[39;00m [38;5;28mhasattr[39m(temp_arg, [33m"[39m[33m_detach[39m[33m"[39m):
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\errors\exceptions\captured.py:257[39m, in [36mcapture_sql_exception.<locals>.deco[39m[34m(*a, **kw)[39m
+[32m    253[39m converted = convert_exception(e.java_exception)
+[32m    254[39m [38;5;28;01mif[39;00m [38;5;129;01mnot[39;00m [38;5;28misinstance[39m(converted, UnknownException):
+[32m    255[39m     [38;5;66;03m# Hide where the exception came from that shows a non-Pythonic[39;00m
+[32m    256[39m     [38;5;66;03m# JVM exception message.[39;00m
+[32m--> [39m[32m257[39m     [38;5;28;01mraise[39;00m converted [38;5;28;01mfrom[39;00m[38;5;250m [39m[38;5;28;01mNone[39;00m
+[32m    258[39m [38;5;28;01melse[39;00m:
+[32m    259[39m     [38;5;28;01mraise[39;00m
+
+[31mSparkRuntimeException[39m: [USER_RAISED_EXCEPTION] Labels MUST NOT be Null or NaN SQLSTATE: P0001

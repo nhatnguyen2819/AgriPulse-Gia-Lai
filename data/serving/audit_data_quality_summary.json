@@ -1,0 +1,33 @@
+{
+  "notebooks_prior_count": 29,
+  "notebooks_total_code_cells": 193,
+  "notebooks_errors": 0,
+  "gold_cells": 22160,
+  "elev_imputed_cells": 21,
+  "soil_imputed_cells": 496,
+  "ph_winsorized_cells": 16,
+  "ph_raw_range": [
+    5.2,
+    6.7
+  ],
+  "ph_clean_range": [
+    5.2,
+    6.6
+  ],
+  "avg_climate_source_distance_km": 23.16,
+  "max_climate_source_distance_km": 43.61,
+  "reliability_score_range": [
+    0.8,
+    1.0
+  ],
+  "reliability_score_mean": 0.9954,
+  "water_or_neg_elev_cells": 38,
+  "gaez_nodata_water_cells": 48,
+  "steep_slope_gt25_cells": 157,
+  "gaez_version_verified": "FAO/IIASA GAEZ v5 (AgERA5 2001-2020 baseline)",
+  "important_caveats": [
+    "Dữ liệu nội suy/lấp thiếu (is_soil_imputed, is_elev_imputed) KHÔNG phải quan trắc thực địa.",
+    "data_reliability_score phản ánh độ đầy đủ và khoảng cách tới lưới khí tượng, KHÔNG phải xác suất dự báo chính xác.",
+    "Chưa có lớp bản đồ hiện trạng sử dụng đất (đất rừng/mặt nước chi tiết cấp thửa)."
+  ]
+}

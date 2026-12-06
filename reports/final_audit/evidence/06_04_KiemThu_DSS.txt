@@ -1,0 +1,17 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+Đã nạp 22,160 ô lưới thực tế để kiểm thử DSS.
+
+                 test_case                input_condition          dss_status        fao_class  passed
+              TC01_DatChua                       pH = 4.2                  OK                N    True
+           TC02_DiaHinhDoc                  slope = 28.5°                  OK                N    True
+       TC03_ThieuDuLieuDat                 soil_ph = None   INSUFFICIENT_DATA Không đủ dữ liệu    True
+        TC04_KhongNuocTuoi     Tháng 12, irrigation=False                  OK               S1    True
+      TC05_MuaLonGieoTrong            forecast_7d = 185mm                  OK               S2    True
+          TC06_DuBaoHetHan              age = 126h (>24h)                  OK               S1    True
+    TC07_NgoaiPhamViGiaLai lat=21.03, lon=105.85 (Hà Nội)       OUT_OF_BOUNDS              N/A    True
+             TC08a_MatNuoc                elevation=-6.0m RESTRICTED_LAND_USE                N    True
+TC08b_ChuaXacDinhSuDungDat               land_use=unknown                  OK               S1    True
+
+TỔNG KẾT: ĐÃ ĐẠT 9/9 CA KIỂM THỬ BIÊN DSS.

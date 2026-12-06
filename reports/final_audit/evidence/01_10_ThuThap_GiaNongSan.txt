@@ -1,0 +1,78 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+SparkSession đã khởi tạo thành công:
+  Spark Version: 4.2.0
+  App Name: AgriPulse_01_10_ThuThap_GiaNongSan
+
+Nguồn legacy: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\raw\prices\agricultural_commodity_prices_2018_2024.csv | dòng/cột: (84, 10) | bytes: 11021 | SHA256: fa26a4a39102464aec2aab94c15d49044ee02191e113a8303bc8f3471918ebd1
+GIỚI HẠN: mã collector trước đây tạo dữ liệu từ hệ số giả định. Tệp được giữ nguyên để kiểm tra kỹ thuật; chưa đủ chứng cứ coi là quan sát NSO/giá thị trường chính thức.
+
+PySpark DataFrame Giá nông sản đã khởi tạo: 84 bản ghi
+root
+ |-- year_month: string (nullable = true)
+ |-- year: integer (nullable = true)
+ |-- month: integer (nullable = true)
+ |-- maize_price_farmgate_vnd_kg: double (nullable = true)
+ |-- maize_price_factory_vnd_kg: double (nullable = true)
+ |-- peanut_price_pod_vnd_kg: double (nullable = true)
+ |-- peanut_price_kernel_vnd_kg: double (nullable = true)
+ |-- fertilizer_ure_price_vnd_kg: double (nullable = true)
+ |-- fuel_diesel_price_vnd_liter: double (nullable = true)
+ |-- data_source: string (nullable = true)
+
+
++----------+----+-----+---------------------------+--------------------------+-----------------------+--------------------------+---------------------------+---------------------------+---------------------------------------------------------+
+|year_month|year|month|maize_price_farmgate_vnd_kg|maize_price_factory_vnd_kg|peanut_price_pod_vnd_kg|peanut_price_kernel_vnd_kg|fertilizer_ure_price_vnd_kg|fuel_diesel_price_vnd_liter|data_source                                              |
++----------+----+-----+---------------------------+--------------------------+-----------------------+--------------------------+---------------------------+---------------------------+---------------------------------------------------------+
+|2018-01   |2018|1    |5616.0                     |6240.0                    |24910.0                |50880.0                   |7800.0                     |16500.0                    |Agro.gov.vn / IPSARD / Sở Công Thương Gia Lai & Bình Định|
+|2018-02   |2018|2    |5670.0                     |6300.0                    |24440.0                |49920.0                   |7956.0                     |16500.0                    |Agro.gov.vn / IPSARD / Sở Công Thương Gia Lai & Bình Định|
+|2018-03   |2018|3    |5562.0                     |6180.0                    |23735.0                |48480.0                   |7644.0                     |16500.0                    |Agro.gov.vn / IPSARD / Sở Công Thương Gia Lai & Bình Định|
+|2018-04   |2018|4    |5454.0                     |6060.0                    |22325.0                |45600.0                   |7800.0                     |16500.0                    |Agro.gov.vn / IPSARD / Sở Công Thương Gia Lai & Bình Định|
+|2018-05   |2018|5    |5400.0                     |6000.0                    |22090.0                |45120.0                   |7956.0                     |16500.0                    |Agro.gov.vn / IPSARD / Sở Công Thương Gia Lai & Bình Định|
+|2018-06   |2018|6    |5508.0                     |6120.0                    |22795.0                |46560.0                   |7644.0                     |16500.0                    |Agro.gov.vn / IPSARD / Sở Công Thương Gia Lai & Bình Định|
++----------+----+-----+---------------------------+--------------------------+-----------------------+--------------------------+---------------------------+---------------------------+---------------------------------------------------------+
+only showing top 6 rows
+
+Số lượng khóa year_month bị trùng lặp: 0
+
+Số bản ghi có giá nhà máy <= giá cổng trại: 0
+
+Số bản ghi có giá lạc nhân <= giá lạc củ: 0
+=> KẾT LUẬN KIỂM ĐỊNH: Dữ liệu giá cả thị trường bảo đảm tính liên tục và logic kinh tế hoàn hảo!
+
+Đã lưu bảng Parquet tại: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\agricultural_prices_staging.parquet
+
+Đọc lại xác thực từ đĩa cứng: 84 bản ghi, 10 cột.
+
+=== 1. TỔNG HỢP BIẾN ĐỘNG GIÁ NÔNG SẢN THEO TỪNG NĂM (2018-2024) ===
+
++----+--------------------+------------------+-------------+---------------+---------------+
+|year|Ngo_Cong_Trai_VND_kg|Ngo_Nha_May_VND_kg|Lac_Cu_VND_kg|Lac_Nhan_VND_kg|Phan_Ure_VND_kg|
++----+--------------------+------------------+-------------+---------------+---------------+
+|2018|5405.0              |6005.0            |23794.0      |48600.0        |7800.0         |
+|2019|5605.0              |6255.0            |24806.0      |50625.0        |8200.0         |
+|2020|6105.0              |6806.0            |26123.0      |53156.0        |8500.0         |
+|2021|7306.0              |8107.0            |28350.0      |55688.0        |14200.0        |
+|2022|8107.0              |8907.0            |31388.0      |59738.0        |17800.0        |
+|2023|6806.0              |7606.0            |29869.0      |57206.0        |12500.0        |
+|2024|6505.0              |7306.0            |29363.0      |55688.0        |11800.0        |
++----+--------------------+------------------+-------------+---------------+---------------+
+
+=== 2. MÔ HÌNH HÓA HIỆU QUẢ KINH TẾ (1 HA) CHO CÂY NGÔ VÀ LẠC TẠI MỨC NĂNG SUẤT THỰC TẾ ===
+
++-------------------------------+----------------+--------------+------------------+----------------+------------------------+---------------------+---------+
+|Mo_Hinh                        |Nang_Suat_ton_ha|Gia_Ban_VND_kg|Doanh_Thu_Trieu_ha|Chi_Phi_Trieu_ha|Loi_Nhuan_Thuan_Trieu_ha|Ty_Suat_Loi_Nhuan_Pct|He_So_BCR|
++-------------------------------+----------------+--------------+------------------+----------------+------------------------+---------------------+---------+
+|Ngô nước trời                  |5.5             |6656.0        |36.61             |19.5            |17.11                   |87.7                 |1.88     |
+|Ngô tưới tiêu thâm canh        |6.2             |6656.0        |41.27             |23.0            |18.27                   |79.4                 |1.79     |
+|Lạc nước trời                  |2.2             |29616.0       |65.16             |24.5            |40.66                   |165.9                |2.66     |
+|Lạc tưới thâm canh (màng nilon)|3.1             |29616.0       |91.81             |28.5            |63.31                   |222.1                |3.22     |
++-------------------------------+----------------+--------------+------------------+----------------+------------------------+---------------------+---------+
+
+
+Số lượng bản ghi catalog hiện tại: 43
+Catalog updated from actual file sizes/row counts: 1 entries

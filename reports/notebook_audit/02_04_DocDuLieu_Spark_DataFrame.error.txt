@@ -1,0 +1,173 @@
+An error occurred while executing the following cell:
+------------------
+# 2. Đọc các bảng dữ liệu Staging Parquet trực tiếp từ HDFS (Bài 5, Trang 12-22)
+hdfs_base = ("hdfs://localhost:9000/agripulse/staging".replace("hdfs://localhost:9000/agripulse", HDFS_ROOT))
+
+df_climate = spark.read.parquet(f"{hdfs_base}/climate_nasa_power_staging.parquet")
+df_soil = spark.read.parquet(f"{hdfs_base}/soilgrids_1km_staging.parquet")
+df_terrain = spark.read.parquet(f"{hdfs_base}/terrain_dem_1km_staging.parquet")
+df_gaez = spark.read.parquet(f"{hdfs_base}/gaez_1km_staging.parquet")
+
+print("=" * 80)
+print("KIỂM TRA CÁC TẬP DỮ LIỆU ĐỌC TỪ HDFS VÀO SPARK DATAFRAME:")
+print("=" * 80)
+print(f"1. df_climate : {df_climate.count():,d} dòng, {len(df_climate.columns)} cột")
+print(f"2. df_soil    : {df_soil.count():,d} dòng, {len(df_soil.columns)} cột")
+print(f"3. df_terrain : {df_terrain.count():,d} dòng, {len(df_terrain.columns)} cột")
+print(f"4. df_gaez    : {df_gaez.count():,d} dòng, {len(df_gaez.columns)} cột")
+print("-" * 80)
+print("LƯỢC ĐỒ df_climate (printSchema):")
+df_climate.printSchema()
+print("-" * 80)
+print("3 DÒNG DỮ LIỆU MẪU df_soil (show):")
+df_soil.select("grid_id", "phh2o_0_15cm_pH", "sand_0_15cm_pct", "clay_0_15cm_pct", "soc_0_15cm_g_kg", "usda_texture_0_15cm").show(3, truncate=False)
+
+------------------
+
+
+[31m---------------------------------------------------------------------------[39m
+[31mPy4JJavaError[39m                             Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[2][39m[32m, line 4[39m
+[32m      1[39m [38;5;66;03m# 2. Đọc các bảng dữ liệu Staging Parquet trực tiếp từ HDFS (Bài 5, Trang 12-22)[39;00m
+[32m      2[39m hdfs_base = ([33m"hdfs://localhost:9000/agripulse/staging"[39m.replace([33m"hdfs://localhost:9000/agripulse"[39m, HDFS_ROOT))
+[32m      3[39m 
+[32m----> [39m[32m4[39m df_climate = spark.read.parquet(f"{hdfs_base}/climate_nasa_power_staging.parquet")
+[32m      5[39m df_soil = spark.read.parquet(f"{hdfs_base}/soilgrids_1km_staging.parquet")
+[32m      6[39m df_terrain = spark.read.parquet(f"{hdfs_base}/terrain_dem_1km_staging.parquet")
+[32m      7[39m df_gaez = spark.read.parquet(f"{hdfs_base}/gaez_1km_staging.parquet")
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\sql\readwriter.py:696[39m, in [36mDataFrameReader.parquet[39m[34m(self, *paths, **options)[39m
+[32m    685[39m int96RebaseMode = options.get([33m"[39m[33mint96RebaseMode[39m[33m"[39m, [38;5;28;01mNone[39;00m)
+[32m    686[39m [38;5;28mself[39m._set_opts(
+[32m    687[39m     mergeSchema=mergeSchema,
+[32m    688[39m     pathGlobFilter=pathGlobFilter,
+[32m   (...)[39m[32m    693[39m     int96RebaseMode=int96RebaseMode,
+[32m    694[39m )
+[32m--> [39m[32m696[39m [38;5;28;01mreturn[39;00m [38;5;28mself[39m._df([30;43mself[39;49m[30;43m.[39;49m[30;43m_jreader[39;49m[30;43m.[39;49m[30;43mparquet[39;49m[30;43m([39;49m[30;43m_to_seq[39;49m[30;43m([39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43m_spark[39;49m[30;43m.[39;49m[30;43m_sc[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mpaths[39;49m[30;43m)[39;49m[30;43m)[39;49m)
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\java_gateway.py:1362[39m, in [36mJavaMember.__call__[39m[34m(self, *args)[39m
+[32m   1356[39m command = proto.CALL_COMMAND_NAME +\
+[32m   1357[39m     [38;5;28mself[39m.command_header +\
+[32m   1358[39m     args_command +\
+[32m   1359[39m     proto.END_COMMAND_PART
+[32m   1361[39m answer = [38;5;28mself[39m.gateway_client.send_command(command)
+[32m-> [39m[32m1362[39m return_value = [30;43mget_return_value[39;49m[30;43m([39;49m
+[32m   1363[39m [30;43m    [39;49m[30;43manswer[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mgateway_client[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mtarget_id[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mname[39;49m[30;43m)[39;49m
+[32m   1365[39m [38;5;28;01mfor[39;00m temp_arg [38;5;129;01min[39;00m temp_args:
+[32m   1366[39m     [38;5;28;01mif[39;00m [38;5;28mhasattr[39m(temp_arg, [33m"[39m[33m_detach[39m[33m"[39m):
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\errors\exceptions\captured.py:251[39m, in [36mcapture_sql_exception.<locals>.deco[39m[34m(*a, **kw)[39m
+[32m    248[39m [38;5;28;01mfrom[39;00m[38;5;250m [39m[34;01mpy4j[39;00m[34;01m.[39;00m[34;01mprotocol[39;00m[38;5;250m [39m[38;5;28;01mimport[39;00m Py4JJavaError
+[32m    250[39m [38;5;28;01mtry[39;00m:
+[32m--> [39m[32m251[39m     [38;5;28;01mreturn[39;00m [30;43mf[39;49m[30;43m([39;49m[30;43m*[39;49m[30;43ma[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43m*[39;49m[30;43m*[39;49m[30;43mkw[39;49m[30;43m)[39;49m
+[32m    252[39m [38;5;28;01mexcept[39;00m Py4JJavaError [38;5;28;01mas[39;00m e:
+[32m    253[39m     converted = convert_exception(e.java_exception)
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\protocol.py:327[39m, in [36mget_return_value[39m[34m(answer, gateway_client, target_id, name)[39m
+[32m    325[39m value = OUTPUT_CONVERTER[[38;5;28mtype[39m](answer[[32m2[39m:], gateway_client)
+[32m    326[39m [38;5;28;01mif[39;00m answer[[32m1[39m] == REFERENCE_TYPE:
+[32m--> [39m[32m327[39m     [38;5;28;01mraise[39;00m Py4JJavaError(
+[32m    328[39m         [33m"[39m[33mAn error occurred while calling [39m[38;5;132;01m{0}[39;00m[38;5;132;01m{1}[39;00m[38;5;132;01m{2}[39;00m[33m.[39m[38;5;130;01m\n[39;00m[33m"[39m.
+[32m    329[39m         [38;5;28mformat[39m(target_id, [33m"[39m[33m.[39m[33m"[39m, name), value)
+[32m    330[39m [38;5;28;01melse[39;00m:
+[32m    331[39m     [38;5;28;01mraise[39;00m Py4JError(
+[32m    332[39m         [33m"[39m[33mAn error occurred while calling [39m[38;5;132;01m{0}[39;00m[38;5;132;01m{1}[39;00m[38;5;132;01m{2}[39;00m[33m. Trace:[39m[38;5;130;01m\n[39;00m[38;5;132;01m{3}[39;00m[38;5;130;01m\n[39;00m[33m"[39m.
+[32m    333[39m         [38;5;28mformat[39m(target_id, [33m"[39m[33m.[39m[33m"[39m, name, value))
+
+[31mPy4JJavaError[39m: An error occurred while calling o37.parquet.
+: org.apache.hadoop.ipc.RpcException: RPC response has invalid length of -16777216
+	at org.apache.hadoop.ipc.Client$IpcStreams.readResponse(Client.java:1960)
+	at org.apache.hadoop.ipc.Client$Connection.receiveRpcResponse(Client.java:1251)
+	at org.apache.hadoop.ipc.Client$Connection.work(Client.java:1141)
+	at org.apache.hadoop.util.concurrent.SubjectInheritingThread.run(SubjectInheritingThread.java:209)
+	at ... run in separate thread using org.apache.spark.util.ThreadUtils ... ()
+	at org.apache.spark.sql.execution.datasources.DataSource$.checkAndGlobPathIfNecessary(DataSource.scala:840)
+	at org.apache.spark.sql.execution.datasources.DataSource.checkAndGlobPathIfNecessary(DataSource.scala:593)
+	at org.apache.spark.sql.execution.datasources.DataSource.resolveRelation(DataSource.scala:436)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.org$apache$spark$sql$catalyst$analysis$ResolveDataSource$$loadV1BatchSource(ResolveDataSource.scala:210)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.$anonfun$applyOrElse$2(ResolveDataSource.scala:62)
+	at scala.Option.getOrElse(Option.scala:201)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.applyOrElse(ResolveDataSource.scala:62)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource$$anonfun$apply$1.applyOrElse(ResolveDataSource.scala:46)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$3(AnalysisHelper.scala:139)
+	at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:107)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.$anonfun$resolveOperatorsUpWithPruning$1(AnalysisHelper.scala:139)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.allowInvokingTransformsInAnalyzer(AnalysisHelper.scala:416)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning(AnalysisHelper.scala:135)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUpWithPruning$(AnalysisHelper.scala:131)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUpWithPruning(LogicalPlan.scala:37)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUp(AnalysisHelper.scala:112)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.resolveOperatorsUp$(AnalysisHelper.scala:111)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.resolveOperatorsUp(LogicalPlan.scala:37)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.apply(ResolveDataSource.scala:46)
+	at org.apache.spark.sql.catalyst.analysis.ResolveDataSource.apply(ResolveDataSource.scala:44)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$2(RuleExecutor.scala:248)
+	at scala.collection.LinearSeqOps.foldLeft(LinearSeq.scala:183)
+	at scala.collection.LinearSeqOps.foldLeft$(LinearSeq.scala:179)
+	at scala.collection.immutable.List.foldLeft(List.scala:79)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1(RuleExecutor.scala:245)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$execute$1$adapted(RuleExecutor.scala:237)
+	at scala.collection.immutable.List.foreach(List.scala:323)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.execute(RuleExecutor.scala:237)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.super$execute(Analyzer.scala:438)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeSameContext$1(Analyzer.scala:438)
+	at org.apache.spark.sql.internal.SQLConf$.withExistingConf(SQLConf.scala:171)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:400)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.org$apache$spark$sql$catalyst$analysis$Analyzer$$executeSameContext(Analyzer.scala:438)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$execute$1(Analyzer.scala:433)
+	at org.apache.spark.sql.catalyst.analysis.AnalysisContext$.withNewAnalysisContext(Analyzer.scala:276)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:433)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.execute(Analyzer.scala:336)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.$anonfun$executeAndTrack$1(RuleExecutor.scala:207)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker$.withTracker(QueryPlanningTracker.scala:89)
+	at org.apache.spark.sql.catalyst.rules.RuleExecutor.executeAndTrack(RuleExecutor.scala:207)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.resolveInFixedPoint(HybridAnalyzer.scala:273)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.$anonfun$apply$1(HybridAnalyzer.scala:82)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.withTrackedAnalyzerBridgeState(HybridAnalyzer.scala:117)
+	at org.apache.spark.sql.catalyst.analysis.resolver.HybridAnalyzer.apply(HybridAnalyzer.scala:75)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runAnalysis$1(Analyzer.scala:368)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$2(Analyzer.scala:373)
+	at org.apache.spark.sql.internal.SQLConf$.withExistingConf(SQLConf.scala:171)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.runWithSessionConf(Analyzer.scala:400)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.$anonfun$executeAndCheck$1(Analyzer.scala:373)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper$.markInAnalyzer(AnalysisHelper.scala:423)
+	at org.apache.spark.sql.catalyst.analysis.Analyzer.executeAndCheck(Analyzer.scala:373)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$2(QueryExecution.scala:200)
+	at org.apache.spark.sql.catalyst.QueryPlanningTracker.measurePhase(QueryPlanningTracker.scala:148)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$3(QueryExecution.scala:410)
+	at org.apache.spark.sql.execution.QueryExecution.withQueryExecutionId(QueryExecution.scala:429)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$2(QueryExecution.scala:410)
+	at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:872)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$executePhase$1(QueryExecution.scala:409)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)
+	at org.apache.spark.sql.execution.QueryExecution.executePhase(QueryExecution.scala:408)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyAnalyzed$1(QueryExecution.scala:200)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1407)
+	at org.apache.spark.util.Utils$.getTryWithCallerStacktrace(Utils.scala:1457)
+	at org.apache.spark.util.LazyTry.get(LazyTry.scala:61)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:212)
+	at org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:632)
+	at org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:212)
+	at org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:151)
+	at org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$1(Dataset.scala:114)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)
+	at org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:112)
+	at org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:109)
+	at org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:58)
+	at org.apache.spark.sql.DataFrameReader.parquet(DataFrameReader.scala:457)
+	at org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:306)
+	at org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:58)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+

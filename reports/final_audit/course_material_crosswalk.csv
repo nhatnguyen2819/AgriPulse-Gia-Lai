@@ -1,0 +1,23 @@
+﻿file,term,pdf_pages
+Bai 4. Co ban ve Apache Spark.pdf,RDD,"35,42,43,44,45,46,47,49,50,52,53,54,56,58,60,61,62,63,64,65,69,70,71,73,74,77,87,88,89,90,91,92,94,98,99,100,102,103,104"
+Bai 4. Co ban ve Apache Spark.pdf,distinct,102
+Bai 4. Co ban ve Apache Spark.pdf,join,63
+Bai 5. SparkSQL.pdf,RDD,"3,4,5,17"
+Bai 5. SparkSQL.pdf,distinct,"25,36"
+Bai 5. SparkSQL.pdf,countDistinct,36
+Bai 5. SparkSQL.pdf,join,"47,48,49,50,53,54,60,70,71,76"
+Bài 6. Chuẩn bị dữ liệu.pdf,RDD,"12,39,40,41,43"
+Bài 6. Chuẩn bị dữ liệu.pdf,distinct,"4,6,7,8"
+Bài 6. Chuẩn bị dữ liệu.pdf,dropDuplicates,"4,6,7"
+Bài 6. Chuẩn bị dữ liệu.pdf,countDistinct,"4,8"
+Bài 6. Chuẩn bị dữ liệu.pdf,IQR,"16,18"
+Bài 6. Chuẩn bị dữ liệu.pdf,median,"10,15,21,28"
+Bài 6. Chuẩn bị dữ liệu.pdf,skewness,"21,27,32"
+Bài 6. Chuẩn bị dữ liệu.pdf,kurtosis,"31,32"
+Bài 6. Chuẩn bị dữ liệu.pdf,join,20
+Bài 7. Thư viện ML.pdf,RDD,7
+Bài 7. Thư viện ML.pdf,StandardScaler,"12,13"
+Bài 7. Thư viện ML.pdf,VectorAssembler,"11,18,39,60"
+Bài 7. Thư viện ML.pdf,KMeans,"14,45,46,47,49,50,51"
+Bài 7. Thư viện ML.pdf,PCA,"61,62,63,64,97"
+Bài 7. Thư viện ML.pdf,RandomForest,"14,42,43,44"

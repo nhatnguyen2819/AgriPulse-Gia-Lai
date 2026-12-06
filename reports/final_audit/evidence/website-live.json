@@ -1,0 +1,405 @@
+{
+  "base_url": "http://127.0.0.1:8010",
+  "api": [
+    {
+      "endpoint": "/api/health",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        2.6466999552212656,
+        1.8552999827079475,
+        2.2670000325888395,
+        3.0437999521382153,
+        1.9180999952368438
+      ],
+      "median_ms": 2.2670000325888395,
+      "min_ms": 1.8552999827079475,
+      "max_ms": 3.0437999521382153
+    },
+    {
+      "endpoint": "/api/summary",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        5.516899982467294,
+        4.081499995663762,
+        5.599400028586388,
+        4.692999995313585,
+        4.316699982155114
+      ],
+      "median_ms": 4.692999995313585,
+      "min_ms": 4.081499995663762,
+      "max_ms": 5.599400028586388
+    },
+    {
+      "endpoint": "/api/regions",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        2.575899998191744,
+        2.901799976825714,
+        2.5406000204384327,
+        1.963100046850741,
+        1.9666999578475952
+      ],
+      "median_ms": 2.5406000204384327,
+      "min_ms": 1.963100046850741,
+      "max_ms": 2.901799976825714
+    },
+    {
+      "endpoint": "/api/grid?stride=10",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        85.72939998703077,
+        87.10629999404773,
+        86.6686999797821,
+        95.29879997717217,
+        84.43260000785813
+      ],
+      "median_ms": 86.6686999797821,
+      "min_ms": 84.43260000785813,
+      "max_ms": 95.29879997717217
+    },
+    {
+      "endpoint": "/api/grid/GL1K_000001",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        2.8432999970391393,
+        2.447000006213784,
+        1.5665999962948263,
+        1.3040000339969993,
+        1.2618000037036836
+      ],
+      "median_ms": 1.5665999962948263,
+      "min_ms": 1.2618000037036836,
+      "max_ms": 2.8432999970391393
+    },
+    {
+      "endpoint": "/api/climate/GL1K_000001",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        39.42399995867163,
+        24.868400010745972,
+        23.98130000801757,
+        23.522999952547252,
+        23.251900041941553
+      ],
+      "median_ms": 23.98130000801757,
+      "min_ms": 23.251900041941553,
+      "max_ms": 39.42399995867163
+    },
+    {
+      "endpoint": "/api/calendar/GL1K_000001",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        6.50880002649501,
+        6.824999989476055,
+        5.378299974836409,
+        7.0306999841704965,
+        6.360200000926852
+      ],
+      "median_ms": 6.50880002649501,
+      "min_ms": 5.378299974836409,
+      "max_ms": 7.0306999841704965
+    },
+    {
+      "endpoint": "/api/suitability/GL1K_000001",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        1.8681999645195901,
+        1.3066999963484704,
+        1.229400048032403,
+        1.9289999618194997,
+        1.5708000282756984
+      ],
+      "median_ms": 1.5708000282756984,
+      "min_ms": 1.229400048032403,
+      "max_ms": 1.9289999618194997
+    },
+    {
+      "endpoint": "/api/clusters",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        24.25710001261905,
+        22.574100003112108,
+        26.312400004826486,
+        22.19299995340407,
+        23.183400044217706
+      ],
+      "median_ms": 23.183400044217706,
+      "min_ms": 22.19299995340407,
+      "max_ms": 26.312400004826486
+    },
+    {
+      "endpoint": "/api/data-quality",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        4.039300023578107,
+        2.5687000015750527,
+        2.297300030477345,
+        2.1296999766491354,
+        2.0186000037938356
+      ],
+      "median_ms": 2.297300030477345,
+      "min_ms": 2.0186000037938356,
+      "max_ms": 4.039300023578107
+    },
+    {
+      "endpoint": "/api/data-sources",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        1.8173999851569533,
+        1.6972000012174249,
+        2.5964999804273248,
+        1.7886999994516373,
+        1.637800014577806
+      ],
+      "median_ms": 1.7886999994516373,
+      "min_ms": 1.637800014577806,
+      "max_ms": 2.5964999804273248
+    },
+    {
+      "endpoint": "/api/map/monthly-summary",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        1.4269000384956598,
+        1.384599949233234,
+        1.3281000428833067,
+        1.201000006403774,
+        1.158100028987974
+      ],
+      "median_ms": 1.3281000428833067,
+      "min_ms": 1.158100028987974,
+      "max_ms": 1.4269000384956598
+    },
+    {
+      "endpoint": "/api/admin/status",
+      "status_codes": [
+        401,
+        401,
+        401,
+        401,
+        401
+      ],
+      "expected_status": 401,
+      "pass": true,
+      "runs_ms": [
+        1.4846999547444284,
+        1.3701000134460628,
+        1.7244000337086618,
+        1.943300012499094,
+        1.3154000043869019
+      ],
+      "median_ms": 1.4846999547444284,
+      "min_ms": 1.3154000043869019,
+      "max_ms": 1.943300012499094
+    },
+    {
+      "endpoint": "POST /api/recommendations",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        13.932900037616491,
+        13.394300010986626,
+        14.159399957861751,
+        16.606400022283196,
+        14.964399975724518
+      ],
+      "median_ms": 14.159399957861751,
+      "min_ms": 13.394300010986626,
+      "max_ms": 16.606400022283196
+    },
+    {
+      "endpoint": "POST /api/analyze-polygon",
+      "status_codes": [
+        200,
+        200,
+        200,
+        200,
+        200
+      ],
+      "expected_status": 200,
+      "pass": true,
+      "runs_ms": [
+        16.45620004273951,
+        14.38200002303347,
+        14.527000021189451,
+        13.660800002980977,
+        12.451999995391816
+      ],
+      "median_ms": 14.38200002303347,
+      "min_ms": 12.451999995391816,
+      "max_ms": 16.45620004273951
+    }
+  ],
+  "browser": [
+    {
+      "route": "/",
+      "http_status": 200,
+      "title": "AgriPulse Gia Lai — Hệ thống GIS & Hỗ trợ Quyết định Trồng trọt Đa nguồn",
+      "body_chars": 2943,
+      "svg_count": 16,
+      "canvas_count": 1,
+      "seconds": 2.7075690000201575,
+      "page_errors": [],
+      "console_errors": []
+    },
+    {
+      "route": "/map",
+      "http_status": 200,
+      "title": "AgriPulse Gia Lai — Hệ thống GIS & Hỗ trợ Quyết định Trồng trọt Đa nguồn",
+      "body_chars": 2943,
+      "svg_count": 16,
+      "canvas_count": 1,
+      "seconds": 2.2257246000226587,
+      "page_errors": [],
+      "console_errors": []
+    },
+    {
+      "route": "/calendar-climate",
+      "http_status": 200,
+      "title": "AgriPulse Gia Lai — Hệ thống GIS & Hỗ trợ Quyết định Trồng trọt Đa nguồn",
+      "body_chars": 4054,
+      "svg_count": 20,
+      "canvas_count": 0,
+      "seconds": 1.998730399995111,
+      "page_errors": [],
+      "console_errors": []
+    },
+    {
+      "route": "/bigdata",
+      "http_status": 200,
+      "title": "AgriPulse Gia Lai — Hệ thống GIS & Hỗ trợ Quyết định Trồng trọt Đa nguồn",
+      "body_chars": 10773,
+      "svg_count": 30,
+      "canvas_count": 0,
+      "seconds": 2.0064935999689624,
+      "page_errors": [],
+      "console_errors": []
+    },
+    {
+      "route": "/admin",
+      "http_status": 200,
+      "title": "AgriPulse Gia Lai — Hệ thống GIS & Hỗ trợ Quyết định Trồng trọt Đa nguồn",
+      "body_chars": 1036,
+      "svg_count": 8,
+      "canvas_count": 0,
+      "seconds": 1.8661730000167154,
+      "page_errors": [],
+      "console_errors": []
+    }
+  ],
+  "health": {
+    "status": "ok",
+    "service": "AgriPulse Gia Lai Backend",
+    "version": "1.0.0",
+    "serving_cells_loaded": 22160,
+    "forecast_status": "EXPIRED",
+    "forecast_last_updated_utc": "2026-11-24T23:11:27.013466+00:00",
+    "data_version": 2,
+    "spark_per_request": false
+  },
+  "interactive_dss_body_has_gl1k": true,
+  "admin_login_ok": true,
+  "mobile_overflow": false
+}

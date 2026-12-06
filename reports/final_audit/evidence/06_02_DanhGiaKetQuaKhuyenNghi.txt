@@ -1,0 +1,60 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+Tổng số kịch bản đánh giá (Ngô + Lạc): 531,840 (Kỳ vọng: 531,840)
+
+Số khóa (grid_id, crop_id, sowing_month) trùng lặp: 0
+Số khóa bị NULL: 0
+
+Số tổ hợp bị thiếu (left_anti join): 0
+
++-------+---------------------+------+
+|crop_id|fao_suitability_class| count|
++-------+---------------------+------+
+|  maize|                    N|  2340|
+|  maize|                   S1|119916|
+|  maize|                   S2|125348|
+|  maize|                   S3| 18316|
+| peanut|                    N| 34953|
+| peanut|                   S1| 51448|
+| peanut|                   S2|114718|
+| peanut|                   S3| 64801|
++-------+---------------------+------+
+
+
+Excluded rows with missing target: 1
+
+Random Split -> Train: 17,855 | Test: 4,304
+
+Spatial Block Split (Hold-out 6 huyện) -> Train: 18,461 | Test: 3,698
+
+
+[MAIZE - Xấp xỉ năng suất tiềm năng FAO GAEZ v5]
+  Random Split        -> R2: 0.6603 | RMSE: 1403.5 kg/ha
+  Spatial Block Split -> R2: 0.5298 | RMSE: 1443.6 kg/ha
+
+
+[PEANUT - Xấp xỉ năng suất tiềm năng FAO GAEZ v5]
+  Random Split        -> R2: 0.49 | RMSE: 472.2 kg/ha
+  Spatial Block Split -> R2: 0.442 | RMSE: 519.9 kg/ha
+
+Số dòng có soil_ph_clean < 5.0 (quy tắc bón vôi cũ): 0
+
+Các giá trị cost_per_ha_vnd trong bản Serving cũ: [0.0, 23000000.0, 26000000.0, 20000000.0]
+-> XÁC NHẬN: cost_per_ha_vnd là hằng số ước lượng (20/23/26 triệu đồng/ha), chưa có khảo sát chi phí thực địa độc lập -> LOẠI BỎ chức năng dự báo lợi nhuận khỏi phạm vi chính DSS.
+
+Phân bố 4 cụm sinh thái K-Means:
+
++----------+-----+
+|cluster_id|count|
++----------+-----+
+|         0| 8304|
+|         1| 4436|
+|         2| 8924|
+|         3|  496|
++----------+-----+
+
+Đã lưu ml_audit_summary.json.

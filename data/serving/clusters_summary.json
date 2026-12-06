@@ -1,0 +1,38 @@
+[
+  {
+    "cluster_name": "Cụm 0: Đồi núi cao Bazan",
+    "total_cells": 4994,
+    "avg_elevation_m": 833.0,
+    "avg_slope_deg": 9.7,
+    "avg_ph": 5.83,
+    "avg_suitability_score": 90.7,
+    "dominant_crop": "Ngô lấy hạt"
+  },
+  {
+    "cluster_name": "Cụm 1: Cao nguyên Bazan",
+    "total_cells": 12371,
+    "avg_elevation_m": 319.8,
+    "avg_slope_deg": 7.1,
+    "avg_ph": 5.82,
+    "avg_suitability_score": 93.0,
+    "dominant_crop": "Ngô lấy hạt"
+  },
+  {
+    "cluster_name": "Cụm 2: Bán sơn địa",
+    "total_cells": 4299,
+    "avg_elevation_m": 386.7,
+    "avg_slope_deg": 3.5,
+    "avg_ph": 5.8,
+    "avg_suitability_score": 95.9,
+    "dominant_crop": "Ngô lấy hạt"
+  },
+  {
+    "cluster_name": "Cụm 3: Duyên hải",
+    "total_cells": 496,
+    "avg_elevation_m": 442.1,
+    "avg_slope_deg": 6.9,
+    "avg_ph": 5.8,
+    "avg_suitability_score": 85.6,
+    "dominant_crop": "Ngô lấy hạt"
+  }
+]

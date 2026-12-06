@@ -1,0 +1,112 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+SparkSession đã khởi tạo thành công:
+  Spark Version: 4.2.0
+  App Name: AgriPulse_01_09_ThuThap_KhuyenNong
+
+Đã lưu thành công 12 tiêu chí yêu cầu sinh thái tại: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\raw\agronomy\crop_requirements.csv
+      crop_name                   parameter_name  s1_optimal_min  s1_optimal_max                                            n_unsuitable_rule
+0   Ngô lấy hạt      Nhiệt độ trung bình vụ (°C)            24.0            30.0                                           < 15.0 hoặc > 38.0
+1   Ngô lấy hạt    Lượng mưa tích lũy cả vụ (mm)           500.0           800.0              < 300.0 (hạn nặng) hoặc > 1400.0 (úng/sâu bệnh)
+2   Ngô lấy hạt              Độ dốc địa hình (°)             0.0             5.0               > 20.0 (nguy cơ xói mòn rửa trôi nghiêm trọng)
+3   Ngô lấy hạt             Độ chua đất pH (H2O)             5.8             7.0               < 4.5 (ngộ độc nhôm/sắt) hoặc > 8.0 (kiềm hóa)
+4   Ngô lấy hạt  Hàm lượng sét tầng canh tác (%)            18.0            35.0  < 8.0 (cát rời giữ nước kém) hoặc > 55.0 (bí chặt ngập úng)
+5   Ngô lấy hạt         Carbon hữu cơ SOC (g/kg)            18.0            50.0                      < 7.0 (đất bạc màu kiệt quệ dinh dưỡng)
+6    Lạc lấy củ      Nhiệt độ trung bình vụ (°C)            25.0            30.0       < 18.0 (hạt thối không nảy mầm) hoặc > 36.0 (thui hoa)
+7    Lạc lấy củ    Lượng mưa tích lũy cả vụ (mm)           400.0           650.0               < 250.0 hoặc > 1200.0 (úng thối củ và nấm mốc)
+8    Lạc lấy củ              Độ dốc địa hình (°)             0.0             3.0          > 15.0 (không thể thâm canh cơ giới hóa và vun gốc)
+9    Lạc lấy củ             Độ chua đất pH (H2O)             6.0             6.8          < 4.8 (thiếu Canxi gây thui quả, lép củ) hoặc > 7.8
+10   Lạc lấy củ  Hàm lượng cát tầng canh tác (%)            50.0            75.0         < 25.0 (đất sét nặng tia không đâm được) hoặc > 90.0
+11   Lạc lấy củ         Carbon hữu cơ SOC (g/kg)            15.0            40.0                             < 6.0 (đất cát trắng nghèo kiệt)
+
+Đã lưu thành công 8 lịch thời vụ tại: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\raw\agronomy\crop_calendar.csv
+             region_name    crop_name                        season_name  sowing_start_month  harvest_end_month                                                  water_regime
+0   Tây Nguyên (Gia Lai)  Ngô lấy hạt    Vụ Hè Thu (Vụ chính Tây Nguyên)                   4                  9                        Nước trời (Đón đầu mùa mưa tháng 5-10)
+1   Tây Nguyên (Gia Lai)  Ngô lấy hạt                 Vụ Thu Đông (Vụ 2)                   7                 12                        Nước trời kết hợp tưới bổ sung cuối vụ
+2   Tây Nguyên (Gia Lai)   Lạc lấy củ                       Vụ Đông Xuân                  12                  4  Tưới tiêu chủ động (vùng trũng Krông Pa, Ayun Pa, Phú Thiện)
+3   Tây Nguyên (Gia Lai)   Lạc lấy củ                          Vụ Hè Thu                   5                  9                       Nước trời kết hợp thoát nước chống ngập
+4  Duyên hải (Bình Định)   Lạc lấy củ  Vụ Đông Xuân (Vụ chính Duyên hải)                  12                  5                 Tưới thấm và tưới phun kết hợp màng phủ nilon
+5  Duyên hải (Bình Định)   Lạc lấy củ             Vụ Thu Đông (Vụ giống)                   8                 12                                    Nước trời kết hợp thoát lũ
+6  Duyên hải (Bình Định)  Ngô lấy hạt                       Vụ Đông Xuân                  12                  5         Tưới tiêu mặt ruộng (vùng phù sa Tây Sơn, Vĩnh Thạnh)
+7  Duyên hải (Bình Định)  Ngô lấy hạt                          Vụ Hè Thu                   4                  8                Tưới tiêu kết hợp né hạn gió Tây Nam (gió Lào)
+
+PySpark DataFrame Yêu cầu sinh thái: 12 bản ghi
+root
+ |-- crop_id: string (nullable = true)
+ |-- crop_name: string (nullable = true)
+ |-- parameter_group: string (nullable = true)
+ |-- parameter_name: string (nullable = true)
+ |-- unit: string (nullable = true)
+ |-- s1_optimal_min: double (nullable = true)
+ |-- s1_optimal_max: double (nullable = true)
+ |-- s2_moderate_min: double (nullable = true)
+ |-- s2_moderate_max: double (nullable = true)
+ |-- s3_marginal_min: double (nullable = true)
+ |-- s3_marginal_max: double (nullable = true)
+ |-- n_unsuitable_rule: string (nullable = true)
+ |-- critical_growth_phase: string (nullable = true)
+ |-- reference_source: string (nullable = true)
+
+
+PySpark DataFrame Khung Lịch thời vụ: 8 bản ghi
+root
+ |-- region_id: string (nullable = true)
+ |-- region_name: string (nullable = true)
+ |-- province_name: string (nullable = true)
+ |-- crop_id: string (nullable = true)
+ |-- crop_name: string (nullable = true)
+ |-- season_id: string (nullable = true)
+ |-- season_name: string (nullable = true)
+ |-- sowing_start_month: integer (nullable = true)
+ |-- sowing_end_month: integer (nullable = true)
+ |-- peak_sowing_month: integer (nullable = true)
+ |-- critical_flowering_month: integer (nullable = true)
+ |-- harvest_start_month: integer (nullable = true)
+ |-- harvest_end_month: integer (nullable = true)
+ |-- water_regime: string (nullable = true)
+ |-- typical_varieties: string (nullable = true)
+ |-- agronomy_notes: string (nullable = true)
+ |-- issuing_agency: string (nullable = true)
+
+
+Đã lưu thành công bảng Yêu cầu sinh thái: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\agronomy_requirements_staging.parquet
+Đã lưu thành công bảng Khung Lịch thời vụ: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\agronomy_calendar_staging.parquet
+
+=> XÁC THỰC THÀNH CÔNG: Cả hai bảng Parquet đã được lưu trữ toàn vẹn và đọc lại chuẩn xác!
+
+=== 1. SO SÁNH NGƯỠNG TỐI THÍCH (S1) GIỮA NGÔ VÀ LẠC ===
+
++-------------------+-------------------------------+------+----------------+----------------+
+|Nhom_Chi_Tieu      |Ten_Chi_Tieu                   |Don_Vi|Ngo_Toi_Thich_S1|Lac_Toi_Thich_S1|
++-------------------+-------------------------------+------+----------------+----------------+
+|climate_rainfall   |Lượng mưa tích lũy cả vụ (mm)  |mm    |500.0 - 800.0   |400.0 - 650.0   |
+|climate_temperature|Nhiệt độ trung bình vụ (°C)    |°C    |24.0 - 30.0     |25.0 - 30.0     |
+|soil_organic_carbon|Carbon hữu cơ SOC (g/kg)       |g/kg  |18.0 - 50.0     |15.0 - 40.0     |
+|soil_reaction      |Độ chua đất pH (H2O)           |pH    |5.8 - 7.0       |6.0 - 6.8       |
+|soil_texture       |Hàm lượng cát tầng canh tác (%)|%     |NULL            |50.0 - 75.0     |
+|soil_texture       |Hàm lượng sét tầng canh tác (%)|%     |18.0 - 35.0     |NULL            |
+|terrain_slope      |Độ dốc địa hình (°)            |độ (°)|0.0 - 5.0       |0.0 - 3.0       |
++-------------------+-------------------------------+------+----------------+----------------+
+
+=== 2. KHUNG THỜI VỤ VÀ GIAI ĐOẠN NHẠY CẢM THEO VÙNG SINH THÁI ===
+
++---------------------+-----------+---------------------------------+--------------+------------------+-------------------+------------------------------------------------------------+
+|Tieu_Vung            |Cay_Trong  |Vu_Gieo_Trong                    |Thoi_Gian_Gieo|Thoi_Diem_Nhay_Cam|Thoi_Gian_Thu_Hoach|Che_Do_Nuoc                                                 |
++---------------------+-----------+---------------------------------+--------------+------------------+-------------------+------------------------------------------------------------+
+|Duyên hải (Bình Định)|Lạc lấy củ |Vụ Thu Đông (Vụ giống)           |Tháng 8 - 9   |Tháng 10          |Tháng 11 - 12      |Nước trời kết hợp thoát lũ                                  |
+|Duyên hải (Bình Định)|Lạc lấy củ |Vụ Đông Xuân (Vụ chính Duyên hải)|Tháng 12 - 1  |Tháng 3           |Tháng 4 - 5        |Tưới thấm và tưới phun kết hợp màng phủ nilon               |
+|Duyên hải (Bình Định)|Ngô lấy hạt|Vụ Hè Thu                        |Tháng 4 - 5   |Tháng 6           |Tháng 7 - 8        |Tưới tiêu kết hợp né hạn gió Tây Nam (gió Lào)              |
+|Duyên hải (Bình Định)|Ngô lấy hạt|Vụ Đông Xuân                     |Tháng 12 - 1  |Tháng 2           |Tháng 4 - 5        |Tưới tiêu mặt ruộng (vùng phù sa Tây Sơn, Vĩnh Thạnh)       |
+|Tây Nguyên (Gia Lai) |Lạc lấy củ |Vụ Hè Thu                        |Tháng 5 - 6   |Tháng 7           |Tháng 8 - 9        |Nước trời kết hợp thoát nước chống ngập                     |
+|Tây Nguyên (Gia Lai) |Lạc lấy củ |Vụ Đông Xuân                     |Tháng 12 - 1  |Tháng 2           |Tháng 3 - 4        |Tưới tiêu chủ động (vùng trũng Krông Pa, Ayun Pa, Phú Thiện)|
+|Tây Nguyên (Gia Lai) |Ngô lấy hạt|Vụ Hè Thu (Vụ chính Tây Nguyên)  |Tháng 4 - 5   |Tháng 6           |Tháng 8 - 9        |Nước trời (Đón đầu mùa mưa tháng 5-10)                      |
+|Tây Nguyên (Gia Lai) |Ngô lấy hạt|Vụ Thu Đông (Vụ 2)               |Tháng 7 - 8   |Tháng 9           |Tháng 11 - 12      |Nước trời kết hợp tưới bổ sung cuối vụ                      |
++---------------------+-----------+---------------------------------+--------------+------------------+-------------------+------------------------------------------------------------+
+
+
+Số lượng bản ghi catalog hiện tại: 43
+Catalog updated from actual file sizes/row counts: 2 entries

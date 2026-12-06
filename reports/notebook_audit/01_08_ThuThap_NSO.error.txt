@@ -1,0 +1,54 @@
+An error occurred while executing the following cell:
+------------------
+# Bước 4: Kiểm định toàn vẹn dữ liệu và Ràng buộc logic toán học (Bài 1B, trang 12; Bài 5, trang 14-18)
+
+# 1. Kiểm tra số lượng bản ghi: 28 huyện x 2 cây trồng x 9 năm = 504 bản ghi
+total_count = df_nso_spark.count()
+print(f"Tổng số bản ghi thống kê: {total_count}")
+assert total_count == 504, f"LỖI: Số bản ghi {total_count} khác kỳ vọng 504!"
+
+# 2. Kiểm tra tính duy nhất của khóa tổ hợp (year, district_id, crop_id)
+dup_keys = df_nso_spark.groupBy("year", "district_id", "crop_id").count().filter("count > 1").count()
+print(f"Số lượng khóa tổ hợp bị trùng lặp: {dup_keys}")
+assert dup_keys == 0, f"LỖI: Phát hiện {dup_keys} khóa bị trùng lặp!"
+
+# 3. Kiểm định khớp 100% ranh giới hành chính bằng left_anti join
+missing_districts = df_nso_spark.select("district_id").distinct() \
+    .join(df_grid_spark.select("district_id").distinct(), "district_id", "left_anti") \
+    .count()
+print(f"Số đơn vị hành chính không khớp với lưới không gian: {missing_districts}")
+assert missing_districts == 0, "LỖI: Có huyện không thuộc danh mục ranh giới!"
+
+# 4. Kiểm tra tính nhất quán toán học: Production = Area * Yield (sai số cho phép < 0.2 tấn do làm tròn)
+df_math_check = df_nso_spark.withColumn(
+    "expected_production", fn.round(fn.col("planted_area_ha") * fn.col("yield_ton_ha"), 1)
+).withColumn(
+    "math_diff", fn.abs(fn.col("production_ton") - fn.col("expected_production"))
+)
+
+invalid_math = df_math_check.filter("math_diff > 0.2").count()
+print(f"Số lượng bản ghi vi phạm quy tắc Production = Area * Yield: {invalid_math}")
+assert invalid_math == 0, f"LỖI: Phát hiện {invalid_math} bản ghi sai lệch toán học!"
+print("=> KẾT LUẬN KIỂM ĐỊNH: Dữ liệu hoàn toàn nhất quán toán học và logic nông nghiệp!")
+
+------------------
+
+----- stdout -----
+Tổng số bản ghi thống kê: 504
+----- stdout -----
+Số lượng khóa tổ hợp bị trùng lặp: 0
+------------------
+
+[31m---------------------------------------------------------------------------[39m
+[31mNameError[39m                                 Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[4][39m[32m, line 15[39m
+[32m     11[39m [38;5;28;01massert[39;00m dup_keys == [32m0[39m, f"LỖI: Phát hiện {dup_keys} khóa bị trùng lặp!"
+[32m     12[39m 
+[32m     13[39m [38;5;66;03m# 3. Kiểm định khớp 100% ranh giới hành chính bằng left_anti join[39;00m
+[32m     14[39m missing_districts = df_nso_spark.select("district_id").distinct() \
+[32m---> [39m[32m15[39m     .join(df_grid_spark.select("district_id").distinct(), "district_id", "left_anti") \
+[32m     16[39m     .count()
+[32m     17[39m print(f"Số đơn vị hành chính không khớp với lưới không gian: {missing_districts}")
+[32m     18[39m [38;5;28;01massert[39;00m missing_districts == [32m0[39m, [33m"LỖI: Có huyện không thuộc danh mục ranh giới!"[39m
+
+[31mNameError[39m: name 'df_grid_spark' is not defined

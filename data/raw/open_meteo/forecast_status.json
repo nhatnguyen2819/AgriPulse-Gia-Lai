@@ -1,0 +1,180 @@
+{
+  "overall_status": "FRESH",
+  "data_version": 3,
+  "last_attempt_utc": "2026-12-04T16:24:16.204957+00:00",
+  "last_successful_update_utc": "2026-12-04T16:24:16.204957+00:00",
+  "total_stations": 28,
+  "updated_count": 28,
+  "failed_count": 0,
+  "note": "Cập nhật thành công toàn bộ 28 trạm.",
+  "stations": [
+    {
+      "station_id": "OM_BD_21_QuyNhon",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "3a55b89288966f2a064a36d2bbabbadf65f94d30c4fd3e7a1e9e8b347fd36f73"
+    },
+    {
+      "station_id": "OM_BD_22_AnNhon",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "9bef2e6d0e9653892c5887c353008e4721bf8aa45569848e123857d64b898dd5"
+    },
+    {
+      "station_id": "OM_BD_23_HoaiNhon",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "88638fb87451192789fdf4896ff90f420d6eb93f3ed04b2065c8c2770c659d07"
+    },
+    {
+      "station_id": "OM_BD_24_TaySon",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "307f51f8e1974ec77315f026443c8db315764cc8fbdac805a20fa0dde43b8328"
+    },
+    {
+      "station_id": "OM_BD_25_VanCanh",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "446bb6265b6cd5cfcfd60a0dad7a877988c81f7511bd5199240554b0c944bdff"
+    },
+    {
+      "station_id": "OM_BD_26_VinhThanh",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "dd2ee618d57f26e8b5d47c00f37f8e9ecf9afab8d70fffb2d19fd0a31c61643b"
+    },
+    {
+      "station_id": "OM_BD_27_PhuCat",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "8334e8a34b18da1c33b9d5f4d8b91492ff65dd7b8241e0a238732e1a0df1bc1f"
+    },
+    {
+      "station_id": "OM_BD_28_AnLao",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "b5e4e5d794408a77b92edf8124710f8cd975cbc46c88f5c4d93d336908b5674d"
+    },
+    {
+      "station_id": "OM_GL_01_Pleiku",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "79e640cc6ab597f2bf1fd1d5c595096ca9525d29a6cf7de7ae29f75ef0a62ded"
+    },
+    {
+      "station_id": "OM_GL_02_AnKhe",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "d78651811bea2e41283e23d1a3777565c9da90b032e633407eab0bd99398c7bc"
+    },
+    {
+      "station_id": "OM_GL_03_AyunPa",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "813ee19e96a6615a8d9142e15012e9c6afe6ff1bec32ee079130f5c84bda855d"
+    },
+    {
+      "station_id": "OM_GL_04_ChuSe",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "5d3872aa61398c45b64990ac0d4d3fe0f6bbba5cee74252f00b2069cd8f3c375"
+    },
+    {
+      "station_id": "OM_GL_05_ChuProng",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "421acf6223fce53ddf88c5f7c803af1cd96490120aaa6153491267c998538ebc"
+    },
+    {
+      "station_id": "OM_GL_06_ChuPuh",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "74b9b96f0450bbd8f7ee9dd80cdede69788df82a06b10dc6cc1a376bb519946c"
+    },
+    {
+      "station_id": "OM_GL_07_DakDoa",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "863db1607a79bc86181b3c8b3e5a542168227d0d661258f704ec0a53fd7475e3"
+    },
+    {
+      "station_id": "OM_GL_08_DakPo",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "87137f146f7eb39655711fe2595b52d3fd9dd24c639b3fcfb19e279f97be3423"
+    },
+    {
+      "station_id": "OM_GL_09_DucCo",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "ac289907eac6ffc24b2e8ec877892199e51ded3a0723b391ad9fd9fc9732e684"
+    },
+    {
+      "station_id": "OM_GL_10_IaGrai",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "44e31854988eb19c628ca5df97b0571cbcf39a63676236290c4c03d952a6df2b"
+    },
+    {
+      "station_id": "OM_GL_11_IaPa",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "7d3123f67d531c81e3a465165febfa42fcac94725f947184b56aefb9d1fe4f2c"
+    },
+    {
+      "station_id": "OM_GL_12_KBang",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "e150b9387d6dcdbc94c9cf65be59bb343614f96fb8d81b8090c149c6d658bd5a"
+    },
+    {
+      "station_id": "OM_GL_13_KongChro",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "5a992e37b48ac54f371b8e941b83bc497ac09b781fad4d9cd826933d7064b14b"
+    },
+    {
+      "station_id": "OM_GL_14_KrongPa",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "9af425790c2db9d861b3ffbfc08fce04df8c4b64a1e79c48ed6d37a3d7022532"
+    },
+    {
+      "station_id": "OM_GL_15_MangYang",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "e305210bd841fe8f5949a8e3d7ff1fba834bf24fd41d02817c22cc5d70ec5003"
+    },
+    {
+      "station_id": "OM_GL_16_PhuThien",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "50f7aea0ba603ce2c6b1fa8035cce118f02bcca41aef8583afbd4b9e1c84510d"
+    },
+    {
+      "station_id": "OM_GL_17_ChuPah",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "cafac36d505b946d55aa64013d158e7e288ed72da18cbabc2c08f8456ed8885a"
+    },
+    {
+      "station_id": "OM_GL_18_IaO",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "8d5eb3869a73b1d9f7a5e3f696765c591dc79aea18ec83e67f8e39b102091bbd"
+    },
+    {
+      "station_id": "OM_GL_19_KonPne",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "8f82c801315d614b8fbd2b4c9044a6c324d3bcf583acc4338b7aab443eb2125e"
+    },
+    {
+      "station_id": "OM_GL_20_IaHleo_Border",
+      "status": "OK",
+      "updated_at": "2026-12-04T16:24:16.204957+00:00",
+      "sha256": "2f2180d7fb4762d02293a6b8470513244d4f301f5455041f9b5313c497119ae2"
+    }
+  ]
+}

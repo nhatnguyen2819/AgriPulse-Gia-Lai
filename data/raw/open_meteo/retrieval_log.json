@@ -1,0 +1,506 @@
+[
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_01_Pleiku",
+    "file": "forecast_OM_GL_01_Pleiku.json",
+    "status": 200,
+    "size_bytes": 10171,
+    "sha256": "b707696b14a8dc16ef26ee84364245f43411aba47372d6900010881116b10085",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_02_AnKhe",
+    "file": "forecast_OM_GL_02_AnKhe.json",
+    "status": 200,
+    "size_bytes": 10160,
+    "sha256": "7965c62359b790f2dec850c52b5cdde4d5c4d3c7fac1816fc6c6e16bf26db196",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_03_AyunPa",
+    "file": "forecast_OM_GL_03_AyunPa.json",
+    "status": 200,
+    "size_bytes": 10063,
+    "sha256": "85d5d3fe6b6fd139dce66b11ebb880fc81aef12686f7480c84be784e1d8dac99",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_04_ChuSe",
+    "file": "forecast_OM_GL_04_ChuSe.json",
+    "status": 200,
+    "size_bytes": 10114,
+    "sha256": "5b0e2d04be378c8c079c26f9ed636f6f61290ab9b25d0702fa2ee0ad5b74a699",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_05_ChuProng",
+    "file": "forecast_OM_GL_05_ChuProng.json",
+    "status": 200,
+    "size_bytes": 10147,
+    "sha256": "987e9cdda12f4536c69d3d02d6ed3ab679beb2672023ec2cf68007967c054328",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_06_ChuPuh",
+    "file": "forecast_OM_GL_06_ChuPuh.json",
+    "status": 200,
+    "size_bytes": 10170,
+    "sha256": "79ba33bb8a959f52bd86871d8b8f0b6bdf9f817d1c36242066ed23c059f3bdb4",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_07_DakDoa",
+    "file": "forecast_OM_GL_07_DakDoa.json",
+    "status": 200,
+    "size_bytes": 10088,
+    "sha256": "f3bd6473486b58cb6e022fc19cabe4231bce11fc0eb9e077d1e14b97f0f4cdd1",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_08_DakPo",
+    "file": "forecast_OM_GL_08_DakPo.json",
+    "status": 200,
+    "size_bytes": 10131,
+    "sha256": "6c8fe413261be45abaa803710813ab25de83ae152aa1b748f78e6b4ecfdc2a19",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_09_DucCo",
+    "file": "forecast_OM_GL_09_DucCo.json",
+    "status": 200,
+    "size_bytes": 10045,
+    "sha256": "ba6a980d99dbf2e3fd65b50a3a94a8c7b8a23e60f83b036416b7d26f0a0c5964",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_10_IaGrai",
+    "file": "forecast_OM_GL_10_IaGrai.json",
+    "status": 200,
+    "size_bytes": 10132,
+    "sha256": "744dd577925d36c492bb242034898e64440fd4d48d7d6841248298d62655db85",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_11_IaPa",
+    "file": "forecast_OM_GL_11_IaPa.json",
+    "status": 200,
+    "size_bytes": 10091,
+    "sha256": "625e3e3c0d1556a4d6dce2f8000a725ee9dcaa928fa913188888d6d0312eb61e",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_12_KBang",
+    "file": "forecast_OM_GL_12_KBang.json",
+    "status": 200,
+    "size_bytes": 10107,
+    "sha256": "24bc3635909d2768d53f47bab637343f9b36dc136e8fa36b7d49b599e3482539",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_13_KongChro",
+    "file": "forecast_OM_GL_13_KongChro.json",
+    "status": 200,
+    "size_bytes": 10214,
+    "sha256": "c1a1344edf46a12be8e07d1468992c1aed01510e835e3da98f73cdb2f39cbf56",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_14_KrongPa",
+    "file": "forecast_OM_GL_14_KrongPa.json",
+    "status": 200,
+    "size_bytes": 10020,
+    "sha256": "3dea6c76a4cb6e916abf2f43f330d204c07f1e40ff12350988d4669a63cbae61",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_15_MangYang",
+    "file": "forecast_OM_GL_15_MangYang.json",
+    "status": 200,
+    "size_bytes": 10145,
+    "sha256": "c5aef5dbac7ab1078c733ad16504be0669bf5c71ac53f5cdb623132990272741",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_16_PhuThien",
+    "file": "forecast_OM_GL_16_PhuThien.json",
+    "status": 200,
+    "size_bytes": 10163,
+    "sha256": "4b6b4dfd07975b65d43798ed27b3bc86ccff15806c8fd1237cb5203e802a3f14",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_17_ChuPah",
+    "file": "forecast_OM_GL_17_ChuPah.json",
+    "status": 200,
+    "size_bytes": 10109,
+    "sha256": "58ffb2282ba312bbc55ad80e2e63eb2e9fdd60f6a956dae1c5b6a27bfb83efa8",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_18_IaO",
+    "file": "forecast_OM_GL_18_IaO.json",
+    "status": 200,
+    "size_bytes": 10019,
+    "sha256": "328dab199eb59fefb9e6fa8ff180c8f62758fd690a27dd3d7f62911a51fd784e",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_19_KonPne",
+    "file": "forecast_OM_GL_19_KonPne.json",
+    "status": 200,
+    "size_bytes": 10183,
+    "sha256": "f9e548d612b8903eca4e8d95ed6cf912cfeba74d00180ee74be7234b115bc7f4",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_GL_20_IaHleo_Border",
+    "file": "forecast_OM_GL_20_IaHleo_Border.json",
+    "status": 200,
+    "size_bytes": 10171,
+    "sha256": "0f5ee051f0619f95bb87a206a26a47a099bea0f67fc798d08c91e381f77dd6e8",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_BD_21_QuyNhon",
+    "file": "forecast_OM_BD_21_QuyNhon.json",
+    "status": 200,
+    "size_bytes": 10068,
+    "sha256": "4d4d71e6e09e5ea2ba2f2eeadb6bd39e89c0f8ad1b457eca192c3de3a466f4fb",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_BD_22_AnNhon",
+    "file": "forecast_OM_BD_22_AnNhon.json",
+    "status": 200,
+    "size_bytes": 10037,
+    "sha256": "8f22ced86bf4f71a6abfce6a4618b3e9dfd7050781917cf2cddae0f1c60386fa",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_BD_23_HoaiNhon",
+    "file": "forecast_OM_BD_23_HoaiNhon.json",
+    "status": 200,
+    "size_bytes": 10094,
+    "sha256": "486b7ec5c9c93e53f92466b7d6c8f4afdaa4ca1750c59c00ffbad536d819bdbe",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_BD_24_TaySon",
+    "file": "forecast_OM_BD_24_TaySon.json",
+    "status": 200,
+    "size_bytes": 10023,
+    "sha256": "845c0e76e02bc2b664a21a9502f20f01b32a2afb96c46f6faf54c352f68beb0c",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_BD_25_VanCanh",
+    "file": "forecast_OM_BD_25_VanCanh.json",
+    "status": 200,
+    "size_bytes": 10053,
+    "sha256": "2c5a06ff25f997a205fc6a5a4ce3b87b59371b6d3e1c007eec9359bffe15aaba",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_BD_26_VinhThanh",
+    "file": "forecast_OM_BD_26_VinhThanh.json",
+    "status": 200,
+    "size_bytes": 10038,
+    "sha256": "7723d9e55915853d631046a3f18e8b556b3b70ba9f9c76fcbb53f052503f237e",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_BD_27_PhuCat",
+    "file": "forecast_OM_BD_27_PhuCat.json",
+    "status": 200,
+    "size_bytes": 10108,
+    "sha256": "c965cea34f3d8b5a686b7d9a355b2b5bf18dd63645a95570bb5cc9e6d1aee877",
+    "source": "api"
+  },
+  {
+    "type": "forecast",
+    "station_id": "OM_BD_28_AnLao",
+    "file": "forecast_OM_BD_28_AnLao.json",
+    "status": 200,
+    "size_bytes": 10050,
+    "sha256": "9820e98956fbecc9e9d8a5b0949830495fc57000d67d9187191e725c07536b4a",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_01_Pleiku",
+    "file": "historical_OM_GL_01_Pleiku.json",
+    "status": 200,
+    "size_bytes": 994667,
+    "sha256": "5f91039f719b149636fb0f855fa6601a2cdd413531f925f685ff098317262c39",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_02_AnKhe",
+    "file": "historical_OM_GL_02_AnKhe.json",
+    "status": 200,
+    "size_bytes": 994259,
+    "sha256": "82d441cd9800f5c4072953008fe3757157a62014412cf1cea8292c470532e5b7",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_03_AyunPa",
+    "file": "historical_OM_GL_03_AyunPa.json",
+    "status": 200,
+    "size_bytes": 988564,
+    "sha256": "2d5ad665d2f6024645cefeb4a55902314c0f1a1b588bce41489db2897dc55037",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_04_ChuSe",
+    "file": "historical_OM_GL_04_ChuSe.json",
+    "status": 200,
+    "size_bytes": 990871,
+    "sha256": "044a1fee0c6449e97738a3ff745b165a0a4540275de68109665efcec0e2ff5f5",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_05_ChuProng",
+    "file": "historical_OM_GL_05_ChuProng.json",
+    "status": 200,
+    "size_bytes": 990498,
+    "sha256": "7d049e75f8707f180df06ed7734e5fc886b6068e10e45c569c0bd0289a9726e9",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_06_ChuPuh",
+    "file": "historical_OM_GL_06_ChuPuh.json",
+    "status": 200,
+    "size_bytes": 993847,
+    "sha256": "6a84bb1702a67ae22071478ae0c8a518d4d30fe0b35036ec77a452909b637ae1",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_07_DakDoa",
+    "file": "historical_OM_GL_07_DakDoa.json",
+    "status": 200,
+    "size_bytes": 990965,
+    "sha256": "892cb52a89af8dae96b742480c01562c9200de949a80fc450b20b810ce0a3922",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_08_DakPo",
+    "file": "historical_OM_GL_08_DakPo.json",
+    "status": 200,
+    "size_bytes": 991456,
+    "sha256": "caa005fcdcd68091392f43e1d6ddf5278513429bb3280a8022d68911f64ea219",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_09_DucCo",
+    "file": "historical_OM_GL_09_DucCo.json",
+    "status": 200,
+    "size_bytes": 987847,
+    "sha256": "3d09ef97ba6a80bbb05fd641d9058483e1a342a1042676ce67f98b769a604417",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_10_IaGrai",
+    "file": "historical_OM_GL_10_IaGrai.json",
+    "status": 200,
+    "size_bytes": 991461,
+    "sha256": "941ed1ccbb9c9e5f3da5b76baaef9313df1869d251bffba48c6e3f78183b50ad",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_11_IaPa",
+    "file": "historical_OM_GL_11_IaPa.json",
+    "status": 200,
+    "size_bytes": 990986,
+    "sha256": "159b65f0a08fa0fde60fe2ada42340a5aa0f8bf5f67c60dac497ef0e0c024380",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_12_KBang",
+    "file": "historical_OM_GL_12_KBang.json",
+    "status": 200,
+    "size_bytes": 988142,
+    "sha256": "11ddaa50f52aa61234c3b4dbdea8088e308b0c18062c7d07252645227e223500",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_13_KongChro",
+    "file": "historical_OM_GL_13_KongChro.json",
+    "status": 200,
+    "size_bytes": 996030,
+    "sha256": "5beb259fb2284f4636682ac614564a7a39354f2eb7a8972b3d0d74df7a583c59",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_14_KrongPa",
+    "file": "historical_OM_GL_14_KrongPa.json",
+    "status": 200,
+    "size_bytes": 985621,
+    "sha256": "6f8b3596148a9e19fb216e6f3037291fb064b2e68105a8a05026ad3b39ab29ba",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_15_MangYang",
+    "file": "historical_OM_GL_15_MangYang.json",
+    "status": 200,
+    "size_bytes": 992905,
+    "sha256": "1a51e0476648c739d4239fd6086776746ffe380c0be1d309078093f5d8dfcdb0",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_16_PhuThien",
+    "file": "historical_OM_GL_16_PhuThien.json",
+    "status": 200,
+    "size_bytes": 990915,
+    "sha256": "846eb122017df9d333676f886c2048063efb20d709a868298834b965d3526f0d",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_17_ChuPah",
+    "file": "historical_OM_GL_17_ChuPah.json",
+    "status": 200,
+    "size_bytes": 988166,
+    "sha256": "412114192a279ee633b0c26832a5a7f800b742df37c93bee28a71848b94490aa",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_18_IaO",
+    "file": "historical_OM_GL_18_IaO.json",
+    "status": 200,
+    "size_bytes": 985888,
+    "sha256": "b9274f7bcaae6e19bc8bc4a46cdb3bb27a092b30829fd73c4c715dc75e80b192",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_19_KonPne",
+    "file": "historical_OM_GL_19_KonPne.json",
+    "status": 200,
+    "size_bytes": 992684,
+    "sha256": "70f296e3189679126479018162db8721745dd46e582b115053fc49f649e53b9b",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_GL_20_IaHleo_Border",
+    "file": "historical_OM_GL_20_IaHleo_Border.json",
+    "status": 200,
+    "size_bytes": 993983,
+    "sha256": "3fe358944a1f8a943731e1c250f2a319294a283d5d37be16cb2f7779a24b9205",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_BD_21_QuyNhon",
+    "file": "historical_OM_BD_21_QuyNhon.json",
+    "status": 200,
+    "size_bytes": 989497,
+    "sha256": "5855eb5204a32946276afe7290d5c5cf59f952d74319804648767d8868c421db",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_BD_22_AnNhon",
+    "file": "historical_OM_BD_22_AnNhon.json",
+    "status": 200,
+    "size_bytes": 988038,
+    "sha256": "142b0d3f3278656514d89af7351556147f6054f745891dc2eb3319191b1723e4",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_BD_23_HoaiNhon",
+    "file": "historical_OM_BD_23_HoaiNhon.json",
+    "status": 200,
+    "size_bytes": 988955,
+    "sha256": "55c6ced7ae82e113d1739d8fc9926ab6387bb73b730fc54e1b4b8dd3b52a8191",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_BD_24_TaySon",
+    "file": "historical_OM_BD_24_TaySon.json",
+    "status": 200,
+    "size_bytes": 987099,
+    "sha256": "b77cc6687b28c1e19705338d098cca9cfdec1700bfc3d1f115b8ef77dbad2e2a",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_BD_25_VanCanh",
+    "file": "historical_OM_BD_25_VanCanh.json",
+    "status": 200,
+    "size_bytes": 988555,
+    "sha256": "c26922c0b20602cb0f4610cd58b0fcdd0792c94e7d8fb46be3a2382fb12fabf4",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_BD_26_VinhThanh",
+    "file": "historical_OM_BD_26_VinhThanh.json",
+    "status": 200,
+    "size_bytes": 987015,
+    "sha256": "14b04d324d7415954142a5a7b002f16c120bc40c7c57f31c728665ff0f104d87",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_BD_27_PhuCat",
+    "file": "historical_OM_BD_27_PhuCat.json",
+    "status": 200,
+    "size_bytes": 990565,
+    "sha256": "4bb80adf17cded14f27907f1ad1f7485e5e9086cbcd80cc6d0e71d1369368d5d",
+    "source": "api"
+  },
+  {
+    "type": "historical",
+    "station_id": "OM_BD_28_AnLao",
+    "file": "historical_OM_BD_28_AnLao.json",
+    "status": 200,
+    "size_bytes": 986234,
+    "sha256": "377790dc6b0c164f41169fcf926bdeae127958111c6530bca773300d291ae122",
+    "source": "api"
+  }
+]

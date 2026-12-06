@@ -1,0 +1,22 @@
+{
+  "file_name": "GiaLai_BinhDinh_Agri_Statistics_2015_2023.csv",
+  "record_count": 504,
+  "size_bytes": 68178,
+  "sha256": "134219b8db8a90640675117dfb4142f82a8f7f666550e020640dd0a75e399105",
+  "years": [
+    2015,
+    2016,
+    2017,
+    2018,
+    2019,
+    2020,
+    2021,
+    2022,
+    2023
+  ],
+  "districts_count": 28,
+  "crops": [
+    "maize",
+    "peanut"
+  ]
+}

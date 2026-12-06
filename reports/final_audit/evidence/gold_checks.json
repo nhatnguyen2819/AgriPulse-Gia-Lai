@@ -1,0 +1,12 @@
+{
+  "rows": 22160,
+  "columns": 47,
+  "ph_below_5": 0,
+  "ph_below_5_5": 1101,
+  "ph_value_changed": 77,
+  "ph_flag_true": 77,
+  "mean_climate_distance_km": 23.14336823104693,
+  "max_climate_distance_km": 43.59,
+  "elevation_imputed": 21,
+  "soil_imputed": 496
+}

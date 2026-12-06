@@ -1,0 +1,91 @@
+An error occurred while executing the following cell:
+------------------
+# 3. Xuất bản lưới Web tinh gọn (loại bỏ lợi nhuận chưa kiểm chứng, bổ sung cờ chất lượng & mặt nước)
+df_web = df_rec[[
+    "grid_id", "district_id", "district_name", "province_name",
+    "centroid_lon", "centroid_lat",
+    "elevation_m", "slope_deg", "soil_ph_clean", "soil_sand_pct", "soil_clay_pct", "soil_soc_g_kg",
+    "climate_cell_id", "climate_precip_annual_mm", "climate_temp_annual_mean_c",
+    "cluster_id", "cluster_name",
+    "best_month_maize", "score_maize", "fao_maize",
+    "best_month_peanut", "score_peanut", "fao_peanut",
+    "recommended_crop", "optimal_sowing_month", "season_name", "suitability_score", "fao_class",
+    "primary_limiting_factor", "soil_amendment_advice",
+    "pred_maize_rf_kgha", "pred_peanut_rf_kgha", "data_reliability_score"
+]].merge(
+    df_dq[["grid_id", "is_elev_imputed", "is_soil_imputed", "is_ph_winsorized"]],
+    on="grid_id", how="left"
+).merge(
+    df_gaez[["grid_id", "mze_suit_class_rainfed"]],
+    on="grid_id", how="left"
+)
+
+df_web["is_water_or_nodata"] = (df_web["elevation_m"] < 0) | (df_web["mze_suit_class_rainfed"].isna())
+df_web["land_use_verified"] = False
+
+# Làm tròn gọn nhẹ dung lượng phục vụ Web
+for col, dec in [("centroid_lon", 4), ("centroid_lat", 4), ("elevation_m", 1), ("slope_deg", 1),
+                 ("soil_ph_clean", 2), ("climate_precip_annual_mm", 0), ("climate_temp_annual_mean_c", 1),
+                 ("score_maize", 1), ("score_peanut", 1), ("suitability_score", 1),
+                 ("pred_maize_rf_kgha", 0), ("pred_peanut_rf_kgha", 0)]:
+    df_web[col] = df_web[col].round(dec)
+
+web_parquet = SERVING_DIR / "recommendations_web.parquet"
+df_web.drop(columns=["mze_suit_class_rainfed"]).to_parquet(web_parquet, index=False)
+
+# Xuất districts_summary_clean.json (không có profit chưa kiểm chứng)
+dist_clean = df_web.groupby(["province_name", "district_name"]).agg(
+    total_cells=("grid_id", "count"),
+    avg_score_maize=("score_maize", lambda x: round(float(x.mean()), 1)),
+    avg_score_peanut=("score_peanut", lambda x: round(float(x.mean()), 1)),
+    avg_suitability_score=("suitability_score", lambda x: round(float(x.mean()), 1)),
+    avg_elevation_m=("elevation_m", lambda x: round(float(x.mean()), 1)),
+    avg_ph=("soil_ph_clean", lambda x: round(float(x.mean()), 2)),
+    top_recommended_crop=("recommended_crop", lambda x: str(x.mode()[0]) if not x.empty else "N/A"),
+    top_sowing_month=("optimal_sowing_month", lambda x: int(x.mode()[0]) if not x.empty else 0),
+    water_or_nodata_cells=("is_water_or_nodata", "sum")
+).reset_index()
+
+with open(SERVING_DIR / "districts_summary_clean.json", "w", encoding="utf-8") as f:
+    json.dump(dist_clean.to_dict(orient="records"), f, ensure_ascii=False, indent=2)
+
+# Kiểm chứng đối soát tổng số ô lưới
+assert len(df_web) == 22160
+assert int(dist_clean["total_cells"].sum()) == 22160
+print(f"Đã xuất {web_parquet.name} ({web_parquet.stat().st_size/1024:.1f} KB) và districts_summary_clean.json (28 huyện, tổng 22.160 ô).")
+------------------
+
+
+[31m---------------------------------------------------------------------------[39m
+[31mKeyError[39m                                  Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[3][39m[32m, line 2[39m
+[32m      1[39m [38;5;66;03m# 3. Xuất bản lưới Web tinh gọn (loại bỏ lợi nhuận chưa kiểm chứng, bổ sung cờ chất lượng & mặt nước)[39;00m
+[32m----> [39m[32m2[39m df_web = df_rec[[
+[32m      3[39m     [33m"grid_id"[39m, [33m"district_id"[39m, [33m"district_name"[39m, [33m"province_name"[39m,
+[32m      4[39m     [33m"centroid_lon"[39m, [33m"centroid_lat"[39m,
+[32m      5[39m     [33m"elevation_m"[39m, [33m"slope_deg"[39m, [33m"soil_ph_clean"[39m, [33m"soil_sand_pct"[39m, [33m"soil_clay_pct"[39m, [33m"soil_soc_g_kg"[39m,
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\frame.py:4384[39m, in [36mDataFrame.__getitem__[39m[34m(self, key)[39m
+[32m   4380[39m                 indexer = [indexer]
+[32m   4381[39m         [38;5;28;01melse[39;00m:
+[32m   4382[39m             [38;5;28;01mif[39;00m is_iterator(key):
+[32m   4383[39m                 key = list(key)
+[32m-> [39m[32m4384[39m             indexer = self.columns._get_indexer_strict(key, [33m"columns"[39m)[[32m1[39m]
+[32m   4385[39m 
+[32m   4386[39m         [38;5;66;03m# take() does not accept boolean indexers[39;00m
+[32m   4387[39m         [38;5;28;01mif[39;00m getattr(indexer, [33m"dtype"[39m, [38;5;28;01mNone[39;00m) == bool:
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py:6302[39m, in [36mIndex._get_indexer_strict[39m[34m(self, key, axis_name)[39m
+[32m   6299[39m [38;5;28;01melse[39;00m:
+[32m   6300[39m     keyarr, indexer, new_indexer = [38;5;28mself[39m._reindex_non_unique(keyarr)
+[32m-> [39m[32m6302[39m [30;43mself[39;49m[30;43m.[39;49m[30;43m_raise_if_missing[39;49m[30;43m([39;49m[30;43mkeyarr[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mindexer[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43maxis_name[39;49m[30;43m)[39;49m
+[32m   6304[39m keyarr = [38;5;28mself[39m.take(indexer)
+[32m   6305[39m [38;5;28;01mif[39;00m [38;5;28misinstance[39m(key, Index):
+[32m   6306[39m     [38;5;66;03m# GH 42790 - Preserve name from an Index[39;00m
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\pandas\core\indexes\base.py:6355[39m, in [36mIndex._raise_if_missing[39m[34m(self, key, indexer, axis_name)[39m
+[32m   6352[39m     [38;5;28;01mraise[39;00m [38;5;167;01mKeyError[39;00m([33mf[39m[33m"[39m[33mNone of [[39m[38;5;132;01m{[39;00mkey[38;5;132;01m}[39;00m[33m] are in the [[39m[38;5;132;01m{[39;00maxis_name[38;5;132;01m}[39;00m[33m][39m[33m"[39m)
+[32m   6354[39m not_found = [38;5;28mlist[39m(ensure_index(key)[missing_mask.nonzero()[[32m0[39m]].unique())
+[32m-> [39m[32m6355[39m [38;5;28;01mraise[39;00m [38;5;167;01mKeyError[39;00m([33mf[39m[33m"[39m[38;5;132;01m{[39;00mnot_found[38;5;132;01m}[39;00m[33m not in index[39m[33m"[39m)
+
+[31mKeyError[39m: "['primary_limiting_factor'] not in index"

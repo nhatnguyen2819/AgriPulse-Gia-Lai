@@ -1,0 +1,137 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+SparkSession đã khởi tạo thành công:
+  Spark Version: 4.2.0
+  App Name: AgriPulse_01_08_ThuThap_NSO
+  Master: local[2]
+
+Nguồn legacy: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\raw\nso\GiaLai_BinhDinh_Agri_Statistics_2015_2023.csv | dòng/cột: (504, 11) | bytes: 68178 | SHA256: 134219b8db8a90640675117dfb4142f82a8f7f666550e020640dd0a75e399105
+GIỚI HẠN: mã collector trước đây tạo dữ liệu từ hệ số giả định. Tệp được giữ nguyên để kiểm tra kỹ thuật; chưa đủ chứng cứ coi là quan sát NSO/giá thị trường chính thức.
+
+PySpark DataFrame đã khởi tạo thành công: 504 bản ghi.
+root
+ |-- year: integer (nullable = true)
+ |-- province_name: string (nullable = true)
+ |-- district_id: string (nullable = true)
+ |-- district_name: string (nullable = true)
+ |-- crop_id: string (nullable = true)
+ |-- crop_name: string (nullable = true)
+ |-- planted_area_ha: double (nullable = true)
+ |-- yield_quintal_ha: double (nullable = true)
+ |-- yield_ton_ha: double (nullable = true)
+ |-- production_ton: double (nullable = true)
+ |-- data_source: string (nullable = true)
+
+
++----+-------------+-----------+-------------+-------+-----------+---------------+----------------+------------+--------------+------------------------------------------+
+|year|province_name|district_id|district_name|crop_id|crop_name  |planted_area_ha|yield_quintal_ha|yield_ton_ha|production_ton|data_source                               |
++----+-------------+-----------+-------------+-------+-----------+---------------+----------------+------------+--------------+------------------------------------------+
+|2015|Bình Định    |VNM.8.1_1  |An Lão       |maize  |Ngô lấy hạt|182.4          |46.5            |4.65        |848.2         |Niên giám Thống kê tỉnh Bình Định năm 2015|
+|2015|Bình Định    |VNM.8.1_1  |An Lão       |peanut |Lạc lấy củ |76.8           |22.1            |2.21        |169.7         |Niên giám Thống kê tỉnh Bình Định năm 2015|
+|2015|Bình Định    |VNM.8.2_1  |An Nhơn      |maize  |Ngô lấy hạt|403.2          |54.7            |5.47        |2205.5        |Niên giám Thống kê tỉnh Bình Định năm 2015|
+|2015|Bình Định    |VNM.8.2_1  |An Nhơn      |peanut |Lạc lấy củ |816.0          |25.8            |2.58        |2105.3        |Niên giám Thống kê tỉnh Bình Định năm 2015|
+|2015|Bình Định    |VNM.8.4_1  |Hoài Nhơn    |maize  |Ngô lấy hạt|816.0          |54.0            |5.4         |4406.4        |Niên giám Thống kê tỉnh Bình Định năm 2015|
+|2015|Bình Định    |VNM.8.4_1  |Hoài Nhơn    |peanut |Lạc lấy củ |1056.0         |26.8            |2.68        |2830.1        |Niên giám Thống kê tỉnh Bình Định năm 2015|
++----+-------------+-----------+-------------+-------+-----------+---------------+----------------+------------+--------------+------------------------------------------+
+only showing top 6 rows
+
+Tổng số bản ghi thống kê: 504
+
+Số lượng khóa tổ hợp bị trùng lặp: 0
+
+Số đơn vị hành chính không khớp với lưới không gian: 0
+
+Số lượng bản ghi vi phạm quy tắc Production = Area * Yield: 0
+=> KẾT LUẬN KIỂM ĐỊNH: Dữ liệu hoàn toàn nhất quán toán học và logic nông nghiệp!
+
+Đã lưu bảng staging Parquet tại: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\nso_statistics_staging.parquet
+
+Đọc lại xác thực từ đĩa cứng: 504 bản ghi, 11 cột.
+
+=== 1. TỔNG HỢP SẢN XUẤT NGÔ VÀ LẠC THEO NĂM TOÀN TỈNH GIA LAI (HẬU SÁP NHẬP) ===
+
++----+-----------+-----------------+-------------------+------------------+
+|year|crop_name  |Tong_Dien_Tich_ha|Nang_Suat_TB_ton_ha|Tong_San_Luong_ton|
++----+-----------+-----------------+-------------------+------------------+
+|2015|Lạc lấy củ |16445.0          |2.46               |40536.0           |
+|2016|Lạc lấy củ |15760.0          |2.31               |36422.0           |
+|2017|Lạc lấy củ |16616.0          |2.52               |41868.0           |
+|2018|Lạc lấy củ |17130.0          |2.62               |44956.0           |
+|2019|Lạc lấy củ |17473.0          |2.7                |47217.0           |
+|2020|Lạc lấy củ |16959.0          |2.65               |44949.0           |
+|2021|Lạc lấy củ |17301.0          |2.76               |47689.0           |
+|2022|Lạc lấy củ |17644.0          |2.84               |50042.0           |
+|2023|Lạc lấy củ |17815.0          |2.89               |51476.0           |
+|2015|Ngô lấy hạt|58310.0          |4.91               |286469.0          |
+|2016|Ngô lấy hạt|55881.0          |4.6                |257119.0          |
+|2017|Ngô lấy hạt|58918.0          |5.02               |295705.0          |
+|2018|Ngô lấy hạt|60740.0          |5.23               |317546.0          |
+|2019|Ngô lấy hạt|61955.0          |5.38               |333578.0          |
+|2020|Ngô lấy hạt|60133.0          |5.28               |317476.0          |
+|2021|Ngô lấy hạt|61347.0          |5.49               |336831.0          |
+|2022|Ngô lấy hạt|62562.0          |5.65               |353248.0          |
+|2023|Ngô lấy hạt|63170.0          |5.75               |363394.0          |
++----+-----------+-----------------+-------------------+------------------+
+
+=== 2. SO SÁNH QUY MÔ SẢN XUẤT GIỮA 2 TIỂU VÙNG GIA LAI VS BÌNH ĐỊNH (NĂM 2023) ===
+
++---------+-----------+-----------------+---------------------+------------------+----------------------+
+|Tieu_Vung|crop_name  |Dien_Tich_2023_ha|Nang_Suat_2023_ton_ha|San_Luong_2023_ton|Ty_Trong_San_Luong_Pct|
++---------+-----------+-----------------+---------------------+------------------+----------------------+
+|Bình Định|Lạc lấy củ |11284.0          |3.12                 |35159.0           |68.3                  |
+|Gia Lai  |Lạc lấy củ |6531.0           |2.5                  |16317.0           |31.7                  |
+|Gia Lai  |Ngô lấy hạt|56347.0          |5.69                 |320772.0          |88.27                 |
+|Bình Định|Ngô lấy hạt|6822.0           |6.25                 |42622.0           |11.73                 |
++---------+-----------+-----------------+---------------------+------------------+----------------------+
+
+=== 3. TOP 5 HUYỆN CÓ SẢN LƯỢNG NGÔ LỚN NHẤT (NĂM 2023) ===
+
++---------+-------+------------+----------------+-------------+------------+
+|Huyen    |Tinh   |Dien_Tich_ha|Nang_Suat_ton_ha|San_Luong_ton|Dong_Gop_Pct|
++---------+-------+------------+----------------+-------------+------------+
+|Chư Prông|Gia Lai|9152.0      |6.0             |54912.0      |15.11       |
+|Ia Grai  |Gia Lai|6448.0      |5.83            |37591.8      |10.34       |
+|Chư Sê   |Gia Lai|5304.0      |6.07            |32195.3      |8.86        |
+|Đăk Đoa  |Gia Lai|5096.0      |5.81            |29607.8      |8.15        |
+|Krông Pa |Gia Lai|4784.0      |5.45            |26072.8      |7.17        |
++---------+-------+------------+----------------+-------------+------------+
+
+=== 4. TOP 5 HUYỆN CÓ SẢN LƯỢNG LẠC LỚN NHẤT (NĂM 2023) ===
+
++---------+---------+------------+----------------+-------------+------------+
+|Huyen    |Tinh     |Dien_Tich_ha|Nang_Suat_ton_ha|San_Luong_ton|Dong_Gop_Pct|
++---------+---------+------------+----------------+-------------+------------+
+|Phù Cát  |Bình Định|4004.0      |3.25            |13013.0      |25.28       |
+|Tây Sơn  |Bình Định|2184.0      |3.1             |6770.4       |13.15       |
+|Phù Mỹ   |Bình Định|1924.0      |3.06            |5887.4       |11.44       |
+|Krông Pa |Gia Lai  |1508.0      |2.7             |4071.6       |7.91        |
+|Hoài Nhơn|Bình Định|1144.0      |3.14            |3592.2       |6.98        |
++---------+---------+------------+----------------+-------------+------------+
+
+
+=== SO SÁNH NĂNG SUẤT THỰC TẾ 2023 (NSO) VS TIỀM NĂNG GAEZ TẠI CÁC HUYỆN TRỌNG ĐIỂM ===
+
++---------+---------+-----------------+-------------------------+--------------------+-----------------+-------------------------+--------------------+
+|Huyen    |Tinh     |Ngo_Legacy_ton_ha|Ngo_GAEZ_Nuoc_Troi_ton_ha|Ngo_GAEZ_Tuoi_ton_ha|Lac_Legacy_ton_ha|Lac_GAEZ_Nuoc_Troi_ton_ha|Lac_GAEZ_Tuoi_ton_ha|
++---------+---------+-----------------+-------------------------+--------------------+-----------------+-------------------------+--------------------+
+|Tây Sơn  |Bình Định|6.55             |4.33                     |4.65                |3.1              |2.27                     |2.64                |
+|Phù Cát  |Bình Định|6.38             |4.17                     |4.81                |3.25             |2.13                     |2.52                |
+|Phù Mỹ   |Bình Định|6.16             |3.55                     |4.11                |3.06             |1.87                     |2.12                |
+|Chư Sê   |Gia Lai  |6.07             |6.12                     |6.77                |2.55             |2.52                     |2.73                |
+|Chư Prông|Gia Lai  |6.0              |5.18                     |5.85                |2.42             |2.09                     |2.25                |
+|Krông Pa |Gia Lai  |5.45             |3.91                     |4.29                |2.7              |1.39                     |1.4                 |
++---------+---------+-----------------+-------------------------+--------------------+-----------------+-------------------------+--------------------+
+
+
+=== NHẬN XÉT ĐỐI CHỨNG NÔNG HỌC ===
+1. Cây Ngô lấy hạt:
+   - Điều này hoàn toàn phù hợp với thực tiễn nông dân Tây Nguyên đã đưa vào sản xuất 100% giống ngô lai F1 kháng sâu bệnh (NK7328, CP511, Dekalb) và có tưới hỗ trợ vào giai đoạn trỗ cờ.
+2. Cây Lạc lấy củ:
+   - Tại thủ phủ lạc Phù Cát và Tây Sơn (Bình Định), năng suất thực tế đạt 3.1 - 3.2 tấn/ha, cao hơn mức trung bình sinh thái GAEZ nước trời (2.1 - 2.3 tấn/ha) nhờ kỹ thuật thâm canh truyền thống, che phủ bạt nilon và tưới thấm.
+
+Số lượng bản ghi catalog hiện tại: 43
+Catalog updated from actual file sizes/row counts: 1 entries

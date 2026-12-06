@@ -1,0 +1,35 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+Tổng số kịch bản đánh giá Lạc: 265,920 bản ghi
+
++---------------------+-----------+---------+----------+
+|fao_suitability_class|so_kich_ban|ty_le_pct|diem_si_tb|
++---------------------+-----------+---------+----------+
+|S1                   |51448      |19.35    |86.7      |
+|S2                   |114718     |43.14    |71.7      |
+|S3                   |64801      |24.37    |58.9      |
+|N                    |34953      |13.14    |0.4       |
++---------------------+-----------+---------+----------+
+
+
++-------------+-------------+-----------+----------+------------------+
+|district_name|province_name|tong_o_luoi|diem_si_tb|thang_gieo_chu_dao|
++-------------+-------------+-----------+----------+------------------+
+|Đức Cơ       |Gia Lai      |745        |93.3      |8                 |
+|Chư Prông    |Gia Lai      |1745       |90.1      |10                |
+|Pleiku       |Gia Lai      |265        |89.7      |8                 |
+|Chư Sê       |Gia Lai      |648        |89.0      |11                |
+|Phú Thiện    |Gia Lai      |512        |87.9      |11                |
+|An Khê       |Gia Lai      |203        |87.1      |11                |
+|Ia Grai      |Gia Lai      |1155       |86.7      |8                 |
+|Chư Pưh      |Gia Lai      |744        |86.6      |10                |
+|Tuy Phước    |Bình Định    |217        |83.6      |11                |
+|An Nhơn      |Bình Định    |244        |80.7      |1                 |
++-------------+-------------+-----------+----------+------------------+
+only showing top 10 rows
+
+Đã xuất bản thành công 265,920 bản ghi thích nghi Lạc vào Staging.

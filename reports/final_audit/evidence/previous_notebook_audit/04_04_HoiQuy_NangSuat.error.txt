@@ -1,0 +1,147 @@
+An error occurred while executing the following cell:
+------------------
+# 6. Lưu mô hình và xuất bản tệp Parquet
+models_dir = (str(PROJECT_ROOT / 'models'))
+rf_model_maize.write().overwrite().save(os.path.join(models_dir, "rf_regressor_maize"))
+rf_model_peanut.write().overwrite().save(os.path.join(models_dir, "rf_regressor_peanut"))
+
+out_pred_path = (str(PROJECT_ROOT / 'data/staging/crop_yield_predictions_staging.parquet'))
+df_all_pred.write.mode("overwrite").parquet(out_pred_path)
+print(f"Đã lưu thành công tệp dự báo năng suất tại: {out_pred_path}")
+
+spark.stop()
+------------------
+
+
+[31m---------------------------------------------------------------------------[39m
+[31mPy4JJavaError[39m                             Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[6][39m[32m, line 3[39m
+[32m      1[39m [38;5;66;03m# 6. Lưu mô hình và xuất bản tệp Parquet[39;00m
+[32m      2[39m models_dir = (str(PROJECT_ROOT / [33m'models'[39m))
+[32m----> [39m[32m3[39m rf_model_maize.write().overwrite().save(os.path.join(models_dir, [33m"rf_regressor_maize"[39m))
+[32m      4[39m rf_model_peanut.write().overwrite().save(os.path.join(models_dir, [33m"rf_regressor_peanut"[39m))
+[32m      5[39m 
+[32m      6[39m out_pred_path = (str(PROJECT_ROOT / [33m'data/staging/crop_yield_predictions_staging.parquet'[39m))
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\ml\util.py:641[39m, in [36mJavaMLWriter.save[39m[34m(self, path)[39m
+[32m    639[39m [38;5;28;01mif[39;00m [38;5;129;01mnot[39;00m [38;5;28misinstance[39m(path, [38;5;28mstr[39m):
+[32m    640[39m     [38;5;28;01mraise[39;00m [38;5;167;01mTypeError[39;00m([33m"[39m[33mpath should be a string, got type [39m[38;5;132;01m%s[39;00m[33m"[39m % [38;5;28mtype[39m(path))
+[32m--> [39m[32m641[39m [30;43mself[39;49m[30;43m.[39;49m[30;43m_jwrite[39;49m[30;43m.[39;49m[30;43msave[39;49m[30;43m([39;49m[30;43mpath[39;49m[30;43m)[39;49m
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\java_gateway.py:1362[39m, in [36mJavaMember.__call__[39m[34m(self, *args)[39m
+[32m   1356[39m command = proto.CALL_COMMAND_NAME +\
+[32m   1357[39m     [38;5;28mself[39m.command_header +\
+[32m   1358[39m     args_command +\
+[32m   1359[39m     proto.END_COMMAND_PART
+[32m   1361[39m answer = [38;5;28mself[39m.gateway_client.send_command(command)
+[32m-> [39m[32m1362[39m return_value = [30;43mget_return_value[39;49m[30;43m([39;49m
+[32m   1363[39m [30;43m    [39;49m[30;43manswer[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mgateway_client[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mtarget_id[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43mself[39;49m[30;43m.[39;49m[30;43mname[39;49m[30;43m)[39;49m
+[32m   1365[39m [38;5;28;01mfor[39;00m temp_arg [38;5;129;01min[39;00m temp_args:
+[32m   1366[39m     [38;5;28;01mif[39;00m [38;5;28mhasattr[39m(temp_arg, [33m"[39m[33m_detach[39m[33m"[39m):
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\errors\exceptions\captured.py:251[39m, in [36mcapture_sql_exception.<locals>.deco[39m[34m(*a, **kw)[39m
+[32m    248[39m [38;5;28;01mfrom[39;00m[38;5;250m [39m[34;01mpy4j[39;00m[34;01m.[39;00m[34;01mprotocol[39;00m[38;5;250m [39m[38;5;28;01mimport[39;00m Py4JJavaError
+[32m    250[39m [38;5;28;01mtry[39;00m:
+[32m--> [39m[32m251[39m     [38;5;28;01mreturn[39;00m [30;43mf[39;49m[30;43m([39;49m[30;43m*[39;49m[30;43ma[39;49m[30;43m,[39;49m[30;43m [39;49m[30;43m*[39;49m[30;43m*[39;49m[30;43mkw[39;49m[30;43m)[39;49m
+[32m    252[39m [38;5;28;01mexcept[39;00m Py4JJavaError [38;5;28;01mas[39;00m e:
+[32m    253[39m     converted = convert_exception(e.java_exception)
+
+[36mFile [39m[32m~\AppData\Local\Programs\Python\Python313\Lib\site-packages\py4j\protocol.py:327[39m, in [36mget_return_value[39m[34m(answer, gateway_client, target_id, name)[39m
+[32m    325[39m value = OUTPUT_CONVERTER[[38;5;28mtype[39m](answer[[32m2[39m:], gateway_client)
+[32m    326[39m [38;5;28;01mif[39;00m answer[[32m1[39m] == REFERENCE_TYPE:
+[32m--> [39m[32m327[39m     [38;5;28;01mraise[39;00m Py4JJavaError(
+[32m    328[39m         [33m"[39m[33mAn error occurred while calling [39m[38;5;132;01m{0}[39;00m[38;5;132;01m{1}[39;00m[38;5;132;01m{2}[39;00m[33m.[39m[38;5;130;01m\n[39;00m[33m"[39m.
+[32m    329[39m         [38;5;28mformat[39m(target_id, [33m"[39m[33m.[39m[33m"[39m, name), value)
+[32m    330[39m [38;5;28;01melse[39;00m:
+[32m    331[39m     [38;5;28;01mraise[39;00m Py4JError(
+[32m    332[39m         [33m"[39m[33mAn error occurred while calling [39m[38;5;132;01m{0}[39;00m[38;5;132;01m{1}[39;00m[38;5;132;01m{2}[39;00m[33m. Trace:[39m[38;5;130;01m\n[39;00m[38;5;132;01m{3}[39;00m[38;5;130;01m\n[39;00m[33m"[39m.
+[32m    333[39m         [38;5;28mformat[39m(target_id, [33m"[39m[33m.[39m[33m"[39m, name, value))
+
+[31mPy4JJavaError[39m: An error occurred while calling o2822.save.
+: java.lang.UnsatisfiedLinkError: 'boolean org.apache.hadoop.io.nativeio.NativeIO$Windows.access0(java.lang.String, int)'
+	at org.apache.hadoop.io.nativeio.NativeIO$Windows.access0(Native Method)
+	at org.apache.hadoop.io.nativeio.NativeIO$Windows.access(NativeIO.java:817)
+	at org.apache.hadoop.fs.FileUtil.canRead(FileUtil.java:1415)
+	at org.apache.hadoop.fs.FileUtil.list(FileUtil.java:1620)
+	at org.apache.hadoop.fs.RawLocalFileSystem.listStatus(RawLocalFileSystem.java:802)
+	at org.apache.hadoop.fs.FileSystem.listStatus(FileSystem.java:2079)
+	at org.apache.hadoop.fs.FileSystem.listStatus(FileSystem.java:2123)
+	at org.apache.hadoop.fs.ChecksumFileSystem.listStatus(ChecksumFileSystem.java:1020)
+	at org.apache.hadoop.fs.FileSystem.listStatus(FileSystem.java:2079)
+	at org.apache.hadoop.fs.FileSystem.listStatus(FileSystem.java:2123)
+	at org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter.getAllCommittedTaskPaths(FileOutputCommitter.java:339)
+	at org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter.commitJobInternal(FileOutputCommitter.java:409)
+	at org.apache.hadoop.mapreduce.lib.output.FileOutputCommitter.commitJob(FileOutputCommitter.java:382)
+	at org.apache.spark.internal.io.HadoopMapReduceCommitProtocol.commitJob(HadoopMapReduceCommitProtocol.scala:184)
+	at org.apache.spark.sql.execution.datasources.FileFormatWriter$.$anonfun$writeAndCommit$3(FileFormatWriter.scala:289)
+	at scala.runtime.java8.JFunction0$mcV$sp.apply(JFunction0$mcV$sp.scala:18)
+	at org.apache.spark.util.Utils$.timeTakenMs(Utils.scala:496)
+	at org.apache.spark.sql.execution.datasources.FileFormatWriter$.writeAndCommit(FileFormatWriter.scala:289)
+	at org.apache.spark.sql.execution.datasources.FileFormatWriter$.executeWrite(FileFormatWriter.scala:315)
+	at org.apache.spark.sql.execution.datasources.FileFormatWriter$.write(FileFormatWriter.scala:201)
+	at org.apache.spark.sql.execution.datasources.InsertIntoHadoopFsRelationCommand.run(InsertIntoHadoopFsRelationCommand.scala:195)
+	at org.apache.spark.sql.execution.command.DataWritingCommandExec.sideEffectResult$lzycompute(commands.scala:117)
+	at org.apache.spark.sql.execution.command.DataWritingCommandExec.sideEffectResult(commands.scala:115)
+	at org.apache.spark.sql.execution.command.DataWritingCommandExec.executeCollect(commands.scala:129)
+	at org.apache.spark.sql.execution.QueryExecution$.$anonfun$runCommand$2(QueryExecution.scala:940)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$8(SQLExecution.scala:228)
+	at org.apache.spark.sql.execution.SQLExecution$.withSessionTagsApplied(SQLExecution.scala:352)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$7(SQLExecution.scala:189)
+	at org.apache.spark.JobArtifactSet$.withActiveJobArtifactState(JobArtifactSet.scala:94)
+	at org.apache.spark.sql.artifact.ArtifactManager.$anonfun$withResources$1(ArtifactManager.scala:112)
+	at org.apache.spark.sql.artifact.ArtifactManager.withClassLoaderIfNeeded(ArtifactManager.scala:106)
+	at org.apache.spark.sql.artifact.ArtifactManager.withResources(ArtifactManager.scala:111)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$6(SQLExecution.scala:189)
+	at org.apache.spark.sql.execution.SQLExecution$.withSQLConfPropagated(SQLExecution.scala:375)
+	at org.apache.spark.sql.execution.SQLExecution$.$anonfun$withNewExecutionId0$1(SQLExecution.scala:188)
+	at org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)
+	at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId0(SQLExecution.scala:130)
+	at org.apache.spark.sql.execution.SQLExecution$.withNewExecutionId(SQLExecution.scala:317)
+	at org.apache.spark.sql.execution.QueryExecution$.$anonfun$runCommand$1(QueryExecution.scala:940)
+	at org.apache.spark.sql.execution.QueryExecution$.withInternalError(QueryExecution.scala:872)
+	at org.apache.spark.sql.execution.QueryExecution$.runCommand(QueryExecution.scala:939)
+	at org.apache.spark.sql.execution.QueryExecution.org$apache$spark$sql$execution$QueryExecution$$eagerlyExecute$1(QueryExecution.scala:247)
+	at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$1.applyOrElse(QueryExecution.scala:261)
+	at org.apache.spark.sql.execution.QueryExecution$$anonfun$eagerlyExecuteCommands$1.applyOrElse(QueryExecution.scala:254)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.$anonfun$transformDownWithPruning$1(TreeNode.scala:495)
+	at org.apache.spark.sql.catalyst.trees.CurrentOrigin$.withOrigin(origin.scala:107)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.transformDownWithPruning(TreeNode.scala:495)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.org$apache$spark$sql$catalyst$plans$logical$AnalysisHelper$$super$transformDownWithPruning(LogicalPlan.scala:37)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning(AnalysisHelper.scala:360)
+	at org.apache.spark.sql.catalyst.plans.logical.AnalysisHelper.transformDownWithPruning$(AnalysisHelper.scala:356)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:37)
+	at org.apache.spark.sql.catalyst.plans.logical.LogicalPlan.transformDownWithPruning(LogicalPlan.scala:37)
+	at org.apache.spark.sql.catalyst.trees.TreeNode.transformDown(TreeNode.scala:471)
+	at org.apache.spark.sql.execution.QueryExecution.eagerlyExecuteCommands(QueryExecution.scala:254)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$lazyCommandExecuted$1(QueryExecution.scala:218)
+	at scala.util.Try$.apply(Try.scala:217)
+	at org.apache.spark.util.Utils$.doTryWithCallerStacktrace(Utils.scala:1407)
+	at org.apache.spark.util.LazyTry.tryT$lzycompute(LazyTry.scala:46)
+	at org.apache.spark.util.LazyTry.tryT(LazyTry.scala:46)
+	at org.apache.spark.util.LazyTry.get(LazyTry.scala:61)
+	at org.apache.spark.sql.execution.QueryExecution.$anonfun$commandExecuted$1(QueryExecution.scala:224)
+	at org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:632)
+	at org.apache.spark.sql.execution.QueryExecution.commandExecuted(QueryExecution.scala:224)
+	at org.apache.spark.sql.execution.QueryExecution.assertCommandExecuted(QueryExecution.scala:309)
+	at org.apache.spark.sql.classic.DataFrameWriter.runCommand(DataFrameWriter.scala:615)
+	at org.apache.spark.sql.classic.DataFrameWriter.save(DataFrameWriter.scala:115)
+	at org.apache.spark.sql.DataFrameWriter.text(DataFrameWriter.scala:421)
+	at org.apache.spark.ml.util.ReadWriteUtils$.saveText(ReadWrite.scala:1051)
+	at org.apache.spark.ml.util.DefaultParamsWriter$.saveMetadata(ReadWrite.scala:478)
+	at org.apache.spark.ml.util.DefaultParamsWriter$.saveMetadata(ReadWrite.scala:486)
+	at org.apache.spark.ml.tree.EnsembleModelReadWrite$.saveImpl(treeModels.scala:535)
+	at org.apache.spark.ml.regression.RandomForestRegressionModel$RandomForestRegressionModelWriter.saveImpl(RandomForestRegressor.scala:326)
+	at org.apache.spark.ml.util.MLWriter.save(ReadWrite.scala:177)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)
+	at java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)
+	at java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)
+	at java.base/java.lang.reflect.Method.invoke(Method.java:568)
+	at py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)
+	at py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)
+	at py4j.Gateway.invoke(Gateway.java:282)
+	at py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)
+	at py4j.commands.CallCommand.execute(CallCommand.java:79)
+	at py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)
+	at py4j.ClientServerConnection.run(ClientServerConnection.java:108)
+	at java.base/java.lang.Thread.run(Thread.java:840)
+

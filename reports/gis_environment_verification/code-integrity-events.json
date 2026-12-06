@@ -1,0 +1,32 @@
+﻿[
+    {
+        "TimeCreated":  "\/Date(1796107584600)\/",
+        "Id":  3077,
+        "Message":  "Code Integrity determined that a process (\\Device\\HarddiskVolume4\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python313\\python.exe) attempted to load \\Device\\HarddiskVolume4\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\sparse\\_sparsetools.cp313-win_amd64.pyd that did not meet the Enterprise signing level requirements or violated code integrity policy (Policy ID:{0283ac0f-fff1-49ae-ada1-8a933130cad6})."
+    },
+    {
+        "TimeCreated":  "\/Date(1796107584571)\/",
+        "Id":  3033,
+        "Message":  "Code Integrity determined that a process (\\Device\\HarddiskVolume4\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python313\\python.exe) attempted to load \\Device\\HarddiskVolume4\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\scipy\\sparse\\_sparsetools.cp313-win_amd64.pyd that did not meet the Enterprise signing level requirements."
+    },
+    {
+        "TimeCreated":  "\/Date(1796106992669)\/",
+        "Id":  3077,
+        "Message":  "Code Integrity determined that a process (\\Device\\HarddiskVolume4\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python313\\python.exe) attempted to load \\Device\\HarddiskVolume4\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyogrio.libs\\spatialite-d8c2d6ee9614ee788aabd66cd9557079.dll that did not meet the Enterprise signing level requirements or violated code integrity policy (Policy ID:{0283ac0f-fff1-49ae-ada1-8a933130cad6})."
+    },
+    {
+        "TimeCreated":  "\/Date(1796106992630)\/",
+        "Id":  3033,
+        "Message":  "Code Integrity determined that a process (\\Device\\HarddiskVolume4\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python313\\python.exe) attempted to load \\Device\\HarddiskVolume4\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyogrio.libs\\spatialite-d8c2d6ee9614ee788aabd66cd9557079.dll that did not meet the Enterprise signing level requirements."
+    },
+    {
+        "TimeCreated":  "\/Date(1796106919887)\/",
+        "Id":  3077,
+        "Message":  "Code Integrity determined that a process (\\Device\\HarddiskVolume4\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python313\\python.exe) attempted to load \\Device\\HarddiskVolume4\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyogrio.libs\\geos_c-05968ceb6a9aade9961ca529050ada59.dll that did not meet the Enterprise signing level requirements or violated code integrity policy (Policy ID:{0283ac0f-fff1-49ae-ada1-8a933130cad6})."
+    },
+    {
+        "TimeCreated":  "\/Date(1796106919879)\/",
+        "Id":  3033,
+        "Message":  "Code Integrity determined that a process (\\Device\\HarddiskVolume4\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python313\\python.exe) attempted to load \\Device\\HarddiskVolume4\\Users\\DELL\\AppData\\Local\\Programs\\Python\\Python313\\Lib\\site-packages\\pyogrio.libs\\geos_c-05968ceb6a9aade9961ca529050ada59.dll that did not meet the Enterprise signing level requirements."
+    }
+]

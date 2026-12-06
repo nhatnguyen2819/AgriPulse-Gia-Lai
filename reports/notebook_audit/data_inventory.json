@@ -1,0 +1,1726 @@
+[
+  {
+    "dataset": "data\\data_catalog.csv",
+    "files": 1,
+    "bytes": 31570,
+    "status": "OK",
+    "rows": 43,
+    "columns": 19
+  },
+  {
+    "dataset": "data\\processed\\agripulse_feature_matrix_1km.parquet",
+    "files": 18,
+    "bytes": 1557028,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 47
+  },
+  {
+    "dataset": "data\\raw\\agronomy\\crop_calendar.csv",
+    "files": 1,
+    "bytes": 3060,
+    "status": "OK",
+    "rows": 8,
+    "columns": 17
+  },
+  {
+    "dataset": "data\\raw\\agronomy\\crop_requirements.csv",
+    "files": 1,
+    "bytes": 3324,
+    "status": "OK",
+    "rows": 12,
+    "columns": 14
+  },
+  {
+    "dataset": "data\\raw\\boundaries\\gialai_binhdinh_boundary_utm49n.gpkg",
+    "files": 1,
+    "bytes": 131072,
+    "status": "OK",
+    "layers": {
+      "province_boundary": {
+        "rows": 1,
+        "columns": 5,
+        "crs": "EPSG:32649",
+        "geometry": {
+          "MultiPolygon": 1
+        },
+        "invalid": 0
+      }
+    }
+  },
+  {
+    "dataset": "data\\raw\\boundaries\\gialai_binhdinh_boundary_wgs84.geojson",
+    "files": 1,
+    "bytes": 95437,
+    "status": "OK",
+    "layers": {
+      "gialai_binhdinh_boundary_wgs84": {
+        "rows": 1,
+        "columns": 5,
+        "crs": "EPSG:4326",
+        "geometry": {
+          "MultiPolygon": 1
+        },
+        "invalid": 0
+      }
+    }
+  },
+  {
+    "dataset": "data\\raw\\boundaries\\gialai_binhdinh_districts_utm49n.gpkg",
+    "files": 1,
+    "bytes": 290816,
+    "status": "OK",
+    "layers": {
+      "districts": {
+        "rows": 28,
+        "columns": 14,
+        "crs": "EPSG:32649",
+        "geometry": {
+          "MultiPolygon": 28
+        },
+        "invalid": 0
+      }
+    }
+  },
+  {
+    "dataset": "data\\raw\\boundaries\\gialai_binhdinh_districts_wgs84.geojson",
+    "files": 1,
+    "bytes": 469098,
+    "status": "OK",
+    "layers": {
+      "gialai_binhdinh_districts_wgs84": {
+        "rows": 28,
+        "columns": 14,
+        "crs": "EPSG:4326",
+        "geometry": {
+          "MultiPolygon": 28
+        },
+        "invalid": 0
+      }
+    }
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_tiles_metadata.json",
+    "files": 1,
+    "bytes": 6581,
+    "status": "OK",
+    "top_level_items": 16
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x408_y234.tif",
+    "files": 1,
+    "bytes": 277429,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x408_y235.tif",
+    "files": 1,
+    "bytes": 271866,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x408_y236.tif",
+    "files": 1,
+    "bytes": 187251,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x408_y237.tif",
+    "files": 1,
+    "bytes": 175654,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x409_y234.tif",
+    "files": 1,
+    "bytes": 294713,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x409_y235.tif",
+    "files": 1,
+    "bytes": 263730,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x409_y236.tif",
+    "files": 1,
+    "bytes": 215419,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x409_y237.tif",
+    "files": 1,
+    "bytes": 187680,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x410_y234.tif",
+    "files": 1,
+    "bytes": 266246,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x410_y235.tif",
+    "files": 1,
+    "bytes": 279714,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x410_y236.tif",
+    "files": 1,
+    "bytes": 268105,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x410_y237.tif",
+    "files": 1,
+    "bytes": 236935,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x411_y234.tif",
+    "files": 1,
+    "bytes": 49017,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x411_y235.tif",
+    "files": 1,
+    "bytes": 98130,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x411_y236.tif",
+    "files": 1,
+    "bytes": 139654,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\dem\\dem_z9_x411_y237.tif",
+    "files": 1,
+    "bytes": 163273,
+    "status": "OK",
+    "pixels": [
+      512,
+      512
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\gaez\\GAEZ-V5.RES05-SIX.HP0120.AGERA5.HIST.GRD.HILM.tif",
+    "files": 1,
+    "bytes": 619401,
+    "status": "OK",
+    "pixels": [
+      4320,
+      2160
+    ],
+    "mode": "P",
+    "frames": 6
+  },
+  {
+    "dataset": "data\\raw\\gaez\\GAEZ-V5.RES05-SIX.HP0120.AGERA5.HIST.GRD.HRLM.tif",
+    "files": 1,
+    "bytes": 493621,
+    "status": "OK",
+    "pixels": [
+      4320,
+      2160
+    ],
+    "mode": "P",
+    "frames": 6
+  },
+  {
+    "dataset": "data\\raw\\gaez\\GAEZ-V5.RES05-SIX.HP0120.AGERA5.HIST.MZE.HILM.tif",
+    "files": 1,
+    "bytes": 695439,
+    "status": "OK",
+    "pixels": [
+      4320,
+      2160
+    ],
+    "mode": "P",
+    "frames": 6
+  },
+  {
+    "dataset": "data\\raw\\gaez\\GAEZ-V5.RES05-SIX.HP0120.AGERA5.HIST.MZE.HRLM.tif",
+    "files": 1,
+    "bytes": 550679,
+    "status": "OK",
+    "pixels": [
+      4320,
+      2160
+    ],
+    "mode": "P",
+    "frames": 6
+  },
+  {
+    "dataset": "data\\raw\\gaez\\GAEZ-V5.RES05-SXX.HP0120.AGERA5.HIST.GRD.HILM.tif",
+    "files": 1,
+    "bytes": 3129276,
+    "status": "OK",
+    "pixels": [
+      4320,
+      2160
+    ],
+    "mode": "I",
+    "frames": 6
+  },
+  {
+    "dataset": "data\\raw\\gaez\\GAEZ-V5.RES05-SXX.HP0120.AGERA5.HIST.GRD.HRLM.tif",
+    "files": 1,
+    "bytes": 2545325,
+    "status": "OK",
+    "pixels": [
+      4320,
+      2160
+    ],
+    "mode": "I",
+    "frames": 6
+  },
+  {
+    "dataset": "data\\raw\\gaez\\GAEZ-V5.RES05-SXX.HP0120.AGERA5.HIST.MZE.HILM.tif",
+    "files": 1,
+    "bytes": 3836741,
+    "status": "OK",
+    "pixels": [
+      4320,
+      2160
+    ],
+    "mode": "I",
+    "frames": 6
+  },
+  {
+    "dataset": "data\\raw\\gaez\\GAEZ-V5.RES05-SXX.HP0120.AGERA5.HIST.MZE.HRLM.tif",
+    "files": 1,
+    "bytes": 3054033,
+    "status": "OK",
+    "pixels": [
+      4320,
+      2160
+    ],
+    "mode": "I",
+    "frames": 6
+  },
+  {
+    "dataset": "data\\raw\\gaez\\GAEZ-V5.RES05-YXX.HP0120.AGERA5.HIST.GRD.HILM.tif",
+    "files": 1,
+    "bytes": 3234664,
+    "status": "OK",
+    "pixels": [
+      4320,
+      2160
+    ],
+    "mode": "F",
+    "frames": 6
+  },
+  {
+    "dataset": "data\\raw\\gaez\\GAEZ-V5.RES05-YXX.HP0120.AGERA5.HIST.GRD.HRLM.tif",
+    "files": 1,
+    "bytes": 2741938,
+    "status": "OK",
+    "pixels": [
+      4320,
+      2160
+    ],
+    "mode": "F",
+    "frames": 6
+  },
+  {
+    "dataset": "data\\raw\\gaez\\GAEZ-V5.RES05-YXX.HP0120.AGERA5.HIST.MZE.HILM.tif",
+    "files": 1,
+    "bytes": 4417022,
+    "status": "OK",
+    "pixels": [
+      4320,
+      2160
+    ],
+    "mode": "F",
+    "frames": 6
+  },
+  {
+    "dataset": "data\\raw\\gaez\\GAEZ-V5.RES05-YXX.HP0120.AGERA5.HIST.MZE.HRLM.tif",
+    "files": 1,
+    "bytes": 3626336,
+    "status": "OK",
+    "pixels": [
+      4320,
+      2160
+    ],
+    "mode": "F",
+    "frames": 6
+  },
+  {
+    "dataset": "data\\raw\\gaez\\gaez_download_manifest.json",
+    "files": 1,
+    "bytes": 7647,
+    "status": "OK",
+    "top_level_items": 12
+  },
+  {
+    "dataset": "data\\raw\\grid\\gialai_grid_1km_utm49n.gpkg",
+    "files": 1,
+    "bytes": 7741440,
+    "status": "OK",
+    "layers": {
+      "grid_1km": {
+        "rows": 22160,
+        "columns": 17,
+        "crs": "EPSG:32649",
+        "geometry": {
+          "MultiPolygon": 22160
+        },
+        "invalid": 0
+      }
+    }
+  },
+  {
+    "dataset": "data\\raw\\grid\\gialai_grid_1km_wgs84.geojson",
+    "files": 1,
+    "bytes": 16987047,
+    "status": "OK",
+    "layers": {
+      "gialai_grid_1km_wgs84": {
+        "rows": 22160,
+        "columns": 17,
+        "crs": "EPSG:4326",
+        "geometry": {
+          "Polygon": 22100,
+          "MultiPolygon": 60
+        },
+        "invalid": 0
+      }
+    }
+  },
+  {
+    "dataset": "data\\raw\\infrastructure\\infrastructure_features_1km.csv",
+    "files": 1,
+    "bytes": 2561563,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 12
+  },
+  {
+    "dataset": "data\\raw\\infrastructure\\infrastructure_manifest.json",
+    "files": 1,
+    "bytes": 601,
+    "status": "OK",
+    "top_level_items": 6
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\Climate_Data_NASA_POWER_Reconstructed.csv",
+    "files": 1,
+    "bytes": 320176,
+    "status": "OK",
+    "rows": 3276,
+    "columns": 13
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\NASA_MERRA2_12.7500_108.4380.json",
+    "files": 1,
+    "bytes": 50961,
+    "status": "OK",
+    "top_level_items": 8
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\NASA_MERRA2_13.2500_107.8120.json",
+    "files": 1,
+    "bytes": 50992,
+    "status": "OK",
+    "top_level_items": 8
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\NASA_MERRA2_13.2500_108.4380.json",
+    "files": 1,
+    "bytes": 50972,
+    "status": "OK",
+    "top_level_items": 8
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\NASA_MERRA2_13.2500_109.0620.json",
+    "files": 1,
+    "bytes": 50959,
+    "status": "OK",
+    "top_level_items": 8
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\NASA_MERRA2_13.7500_107.1880.json",
+    "files": 1,
+    "bytes": 50955,
+    "status": "OK",
+    "top_level_items": 8
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\NASA_MERRA2_13.7500_107.8120.json",
+    "files": 1,
+    "bytes": 50955,
+    "status": "OK",
+    "top_level_items": 8
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\NASA_MERRA2_13.7500_108.4380.json",
+    "files": 1,
+    "bytes": 50977,
+    "status": "OK",
+    "top_level_items": 8
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\NASA_MERRA2_13.7500_109.0620.json",
+    "files": 1,
+    "bytes": 50965,
+    "status": "OK",
+    "top_level_items": 8
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\NASA_MERRA2_14.2500_107.8120.json",
+    "files": 1,
+    "bytes": 50967,
+    "status": "OK",
+    "top_level_items": 8
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\NASA_MERRA2_14.2500_108.4380.json",
+    "files": 1,
+    "bytes": 50995,
+    "status": "OK",
+    "top_level_items": 8
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\NASA_MERRA2_14.2500_109.0620.json",
+    "files": 1,
+    "bytes": 50993,
+    "status": "OK",
+    "top_level_items": 8
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\NASA_MERRA2_14.7500_108.4380.json",
+    "files": 1,
+    "bytes": 51004,
+    "status": "OK",
+    "top_level_items": 8
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\NASA_MERRA2_14.7500_109.0620.json",
+    "files": 1,
+    "bytes": 51001,
+    "status": "OK",
+    "top_level_items": 8
+  },
+  {
+    "dataset": "data\\raw\\nasa_power\\test_NASA_MERRA2_12.7500_108.4380.json",
+    "files": 1,
+    "bytes": 50559,
+    "status": "OK",
+    "top_level_items": 7
+  },
+  {
+    "dataset": "data\\raw\\nso\\GiaLai_BinhDinh_Agri_Statistics_2015_2023.csv",
+    "files": 1,
+    "bytes": 68178,
+    "status": "OK",
+    "rows": 504,
+    "columns": 11
+  },
+  {
+    "dataset": "data\\raw\\nso\\nso_download_manifest.json",
+    "files": 1,
+    "bytes": 389,
+    "status": "OK",
+    "top_level_items": 7
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_BD_21_QuyNhon.json",
+    "files": 1,
+    "bytes": 11232,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_BD_22_AnNhon.json",
+    "files": 1,
+    "bytes": 11187,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_BD_23_HoaiNhon.json",
+    "files": 1,
+    "bytes": 11237,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_BD_24_TaySon.json",
+    "files": 1,
+    "bytes": 11157,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_BD_25_VanCanh.json",
+    "files": 1,
+    "bytes": 11180,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_BD_26_VinhThanh.json",
+    "files": 1,
+    "bytes": 11173,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_BD_27_PhuCat.json",
+    "files": 1,
+    "bytes": 11268,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_BD_28_AnLao.json",
+    "files": 1,
+    "bytes": 11194,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_01_Pleiku.json",
+    "files": 1,
+    "bytes": 11366,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_02_AnKhe.json",
+    "files": 1,
+    "bytes": 11324,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_03_AyunPa.json",
+    "files": 1,
+    "bytes": 11261,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_04_ChuSe.json",
+    "files": 1,
+    "bytes": 11302,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_05_ChuProng.json",
+    "files": 1,
+    "bytes": 11358,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_06_ChuPuh.json",
+    "files": 1,
+    "bytes": 11361,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_07_DakDoa.json",
+    "files": 1,
+    "bytes": 11249,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_08_DakPo.json",
+    "files": 1,
+    "bytes": 11310,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_09_DucCo.json",
+    "files": 1,
+    "bytes": 11225,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_10_IaGrai.json",
+    "files": 1,
+    "bytes": 11330,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_11_IaPa.json",
+    "files": 1,
+    "bytes": 11285,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_12_KBang.json",
+    "files": 1,
+    "bytes": 11240,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_13_KongChro.json",
+    "files": 1,
+    "bytes": 11369,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_14_KrongPa.json",
+    "files": 1,
+    "bytes": 11189,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_15_MangYang.json",
+    "files": 1,
+    "bytes": 11347,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_16_PhuThien.json",
+    "files": 1,
+    "bytes": 11377,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_17_ChuPah.json",
+    "files": 1,
+    "bytes": 11274,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_18_IaO.json",
+    "files": 1,
+    "bytes": 11165,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_19_KonPne.json",
+    "files": 1,
+    "bytes": 11306,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast\\forecast_OM_GL_20_IaHleo_Border.json",
+    "files": 1,
+    "bytes": 11354,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\forecast_status.json",
+    "files": 1,
+    "bytes": 6482,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_BD_21_QuyNhon.json",
+    "files": 1,
+    "bytes": 989497,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_BD_22_AnNhon.json",
+    "files": 1,
+    "bytes": 988038,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_BD_23_HoaiNhon.json",
+    "files": 1,
+    "bytes": 988955,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_BD_24_TaySon.json",
+    "files": 1,
+    "bytes": 987099,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_BD_25_VanCanh.json",
+    "files": 1,
+    "bytes": 988555,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_BD_26_VinhThanh.json",
+    "files": 1,
+    "bytes": 987015,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_BD_27_PhuCat.json",
+    "files": 1,
+    "bytes": 990565,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_BD_28_AnLao.json",
+    "files": 1,
+    "bytes": 986234,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_01_Pleiku.json",
+    "files": 1,
+    "bytes": 994667,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_02_AnKhe.json",
+    "files": 1,
+    "bytes": 994259,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_03_AyunPa.json",
+    "files": 1,
+    "bytes": 988564,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_04_ChuSe.json",
+    "files": 1,
+    "bytes": 990871,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_05_ChuProng.json",
+    "files": 1,
+    "bytes": 990498,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_06_ChuPuh.json",
+    "files": 1,
+    "bytes": 993847,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_07_DakDoa.json",
+    "files": 1,
+    "bytes": 990965,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_08_DakPo.json",
+    "files": 1,
+    "bytes": 991456,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_09_DucCo.json",
+    "files": 1,
+    "bytes": 987847,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_10_IaGrai.json",
+    "files": 1,
+    "bytes": 991461,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_11_IaPa.json",
+    "files": 1,
+    "bytes": 990986,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_12_KBang.json",
+    "files": 1,
+    "bytes": 988142,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_13_KongChro.json",
+    "files": 1,
+    "bytes": 996030,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_14_KrongPa.json",
+    "files": 1,
+    "bytes": 985621,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_15_MangYang.json",
+    "files": 1,
+    "bytes": 992905,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_16_PhuThien.json",
+    "files": 1,
+    "bytes": 990915,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_17_ChuPah.json",
+    "files": 1,
+    "bytes": 988166,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_18_IaO.json",
+    "files": 1,
+    "bytes": 985888,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_19_KonPne.json",
+    "files": 1,
+    "bytes": 992684,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\historical\\historical_OM_GL_20_IaHleo_Border.json",
+    "files": 1,
+    "bytes": 993983,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\raw\\open_meteo\\retrieval_log.json",
+    "files": 1,
+    "bytes": 15311,
+    "status": "OK",
+    "top_level_items": 56
+  },
+  {
+    "dataset": "data\\raw\\prices\\agricultural_commodity_prices_2018_2024.csv",
+    "files": 1,
+    "bytes": 11021,
+    "status": "OK",
+    "rows": 84,
+    "columns": 10
+  },
+  {
+    "dataset": "data\\raw\\prices\\prices_download_manifest.json",
+    "files": 1,
+    "bytes": 362,
+    "status": "OK",
+    "top_level_items": 6
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\bdod_0-5cm_mean.tif",
+    "files": 1,
+    "bytes": 352407,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\bdod_5-15cm_mean.tif",
+    "files": 1,
+    "bytes": 345255,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\cec_0-5cm_mean.tif",
+    "files": 1,
+    "bytes": 471820,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\cec_5-15cm_mean.tif",
+    "files": 1,
+    "bytes": 465950,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\clay_0-5cm_mean.tif",
+    "files": 1,
+    "bytes": 522804,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\clay_5-15cm_mean.tif",
+    "files": 1,
+    "bytes": 523248,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\nitrogen_0-5cm_mean.tif",
+    "files": 1,
+    "bytes": 602026,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\nitrogen_5-15cm_mean.tif",
+    "files": 1,
+    "bytes": 570238,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\phh2o_0-5cm_mean.tif",
+    "files": 1,
+    "bytes": 214395,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\phh2o_5-15cm_mean.tif",
+    "files": 1,
+    "bytes": 213197,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\sand_0-5cm_mean.tif",
+    "files": 1,
+    "bytes": 494851,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\sand_5-15cm_mean.tif",
+    "files": 1,
+    "bytes": 493468,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\silt_0-5cm_mean.tif",
+    "files": 1,
+    "bytes": 513128,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\silt_5-15cm_mean.tif",
+    "files": 1,
+    "bytes": 512809,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\soc_0-5cm_mean.tif",
+    "files": 1,
+    "bytes": 673601,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\soc_5-15cm_mean.tif",
+    "files": 1,
+    "bytes": 652083,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\soilgrids_download_catalog.json",
+    "files": 1,
+    "bytes": 3711,
+    "status": "OK",
+    "top_level_items": 16
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\soilgrids_download_manifest.json",
+    "files": 1,
+    "bytes": 5917,
+    "status": "OK",
+    "top_level_items": 16
+  },
+  {
+    "dataset": "data\\raw\\soilgrids\\test_phh2o_0-5cm.tif",
+    "files": 1,
+    "bytes": 214395,
+    "status": "OK",
+    "pixels": [
+      854,
+      720
+    ],
+    "mode": "I",
+    "frames": 1
+  },
+  {
+    "dataset": "data\\reference\\AgriPulse_Grid_Features_Terrain_Climate_Soil_1km.xlsx",
+    "files": 1,
+    "bytes": 20152556,
+    "status": "OK",
+    "sheets": {
+      "AgriPulse_Grid_Features": {
+        "rows": 22160,
+        "columns": 174
+      },
+      "QA_Report": {
+        "rows": 11,
+        "columns": 3
+      },
+      "Data_Dictionary_Notes": {
+        "rows": 5,
+        "columns": 3
+      }
+    }
+  },
+  {
+    "dataset": "data\\reference\\AgriPulse_Maize_Demo_1km_v2.csv",
+    "files": 1,
+    "bytes": 129234879,
+    "status": "OK",
+    "rows": 265920,
+    "columns": 40
+  },
+  {
+    "dataset": "data\\reference\\AgriPulse_Peanut_Demo_1km_v2.csv",
+    "files": 1,
+    "bytes": 95130364,
+    "status": "OK",
+    "rows": 265920,
+    "columns": 47
+  },
+  {
+    "dataset": "data\\reference\\Climate_Data_NASA_POWER.csv",
+    "files": 1,
+    "bytes": 316893,
+    "status": "OK",
+    "rows": 3276,
+    "columns": 13
+  },
+  {
+    "dataset": "data\\reference\\details.json.gz",
+    "files": 1,
+    "bytes": 1739949,
+    "status": "OK"
+  },
+  {
+    "dataset": "data\\reference\\GiaLai_GIS_1km.gpkg",
+    "files": 1,
+    "bytes": 7069696,
+    "status": "OK",
+    "layers": {
+      "GiaLai_Boundary_UTM49N": {
+        "rows": 1,
+        "columns": 5,
+        "crs": "EPSG:32649",
+        "geometry": {
+          "MultiPolygon": 1
+        },
+        "invalid": 0
+      },
+      "Grid_1km_UTM49N": {
+        "rows": 22160,
+        "columns": 13,
+        "crs": "EPSG:32649",
+        "geometry": {
+          "MultiPolygon": 22160
+        },
+        "invalid": 0
+      },
+      "DonViCu_ADM2_UTM49N": {
+        "rows": 28,
+        "columns": 14,
+        "crs": "EPSG:32649",
+        "geometry": {
+          "MultiPolygon": 28
+        },
+        "invalid": 0
+      }
+    }
+  },
+  {
+    "dataset": "data\\reference\\grid.geojson",
+    "files": 1,
+    "bytes": 10749175,
+    "status": "OK",
+    "layers": {
+      "grid": {
+        "rows": 22160,
+        "columns": 6,
+        "crs": "EPSG:4326",
+        "geometry": {
+          "MultiPolygon": 22160
+        },
+        "invalid": 0
+      }
+    }
+  },
+  {
+    "dataset": "data\\reference\\Grid_Climate_Assignment .xlsx",
+    "files": 1,
+    "bytes": 763117,
+    "status": "OK",
+    "sheets": {
+      "Grid_Climate_Assignment": {
+        "rows": 22160,
+        "columns": 3
+      }
+    }
+  },
+  {
+    "dataset": "data\\reference\\Suitability_Summary.csv",
+    "files": 1,
+    "bytes": 1092,
+    "status": "OK",
+    "rows": 24,
+    "columns": 8
+  },
+  {
+    "dataset": "data\\reference\\summary.json",
+    "files": 1,
+    "bytes": 295,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\serving\\audit_data_quality_summary.json",
+    "files": 1,
+    "bytes": 1132,
+    "status": "OK",
+    "top_level_items": 18
+  },
+  {
+    "dataset": "data\\serving\\benchmark_results.json",
+    "files": 1,
+    "bytes": 1804,
+    "status": "OK",
+    "top_level_items": 6
+  },
+  {
+    "dataset": "data\\serving\\clusters_summary.json",
+    "files": 1,
+    "bytes": 959,
+    "status": "OK",
+    "top_level_items": 4
+  },
+  {
+    "dataset": "data\\serving\\crop_suitability.parquet",
+    "files": 4,
+    "bytes": 537474,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 15
+  },
+  {
+    "dataset": "data\\serving\\data_quality.parquet",
+    "files": 18,
+    "bytes": 135684,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 7
+  },
+  {
+    "dataset": "data\\serving\\details_12m.json.gz",
+    "files": 1,
+    "bytes": 1521976,
+    "status": "OK"
+  },
+  {
+    "dataset": "data\\serving\\districts_summary.json",
+    "files": 1,
+    "bytes": 8431,
+    "status": "OK",
+    "top_level_items": 28
+  },
+  {
+    "dataset": "data\\serving\\districts_summary_clean.json",
+    "files": 1,
+    "bytes": 9351,
+    "status": "OK",
+    "top_level_items": 28
+  },
+  {
+    "dataset": "data\\serving\\dss_test_summary.json",
+    "files": 1,
+    "bytes": 2957,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\serving\\ecological_clusters.parquet",
+    "files": 18,
+    "bytes": 807305,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 17
+  },
+  {
+    "dataset": "data\\serving\\gialai_districts_simplified.geojson",
+    "files": 1,
+    "bytes": 163811,
+    "status": "OK",
+    "layers": {
+      "gialai_districts_simplified": {
+        "rows": 28,
+        "columns": 11,
+        "crs": "EPSG:4326",
+        "geometry": {
+          "Polygon": 25,
+          "MultiPolygon": 3
+        },
+        "invalid": 0
+      }
+    }
+  },
+  {
+    "dataset": "data\\serving\\grid_1km_web.geojson.gz",
+    "files": 1,
+    "bytes": 538717,
+    "status": "OK"
+  },
+  {
+    "dataset": "data\\serving\\ml_audit_summary.json",
+    "files": 1,
+    "bytes": 1260,
+    "status": "OK",
+    "top_level_items": 9
+  },
+  {
+    "dataset": "data\\serving\\planting_calendar.parquet",
+    "files": 4,
+    "bytes": 9245,
+    "status": "OK",
+    "rows": 672,
+    "columns": 11
+  },
+  {
+    "dataset": "data\\serving\\recommendations.parquet",
+    "files": 4,
+    "bytes": 1849438,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 72
+  },
+  {
+    "dataset": "data\\serving\\recommendations_web.parquet",
+    "files": 1,
+    "bytes": 819021,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 38
+  },
+  {
+    "dataset": "data\\serving\\suitability_monthly_summary.csv",
+    "files": 1,
+    "bytes": 1653,
+    "status": "OK",
+    "rows": 24,
+    "columns": 11
+  },
+  {
+    "dataset": "data\\serving\\suitability_summary_by_region.parquet",
+    "files": 1,
+    "bytes": 20084,
+    "status": "OK",
+    "rows": 2058,
+    "columns": 8
+  },
+  {
+    "dataset": "data\\staging\\agricultural_prices_staging.parquet",
+    "files": 4,
+    "bytes": 6124,
+    "status": "OK",
+    "rows": 84,
+    "columns": 10
+  },
+  {
+    "dataset": "data\\staging\\agronomic_rules_matrix.parquet",
+    "files": 18,
+    "bytes": 29459,
+    "status": "OK",
+    "rows": 14,
+    "columns": 10
+  },
+  {
+    "dataset": "data\\staging\\agronomy_calendar_staging.parquet",
+    "files": 4,
+    "bytes": 8031,
+    "status": "OK",
+    "rows": 8,
+    "columns": 17
+  },
+  {
+    "dataset": "data\\staging\\agronomy_requirements_staging.parquet",
+    "files": 4,
+    "bytes": 7117,
+    "status": "OK",
+    "rows": 12,
+    "columns": 14
+  },
+  {
+    "dataset": "data\\staging\\boundaries_districts_staging.parquet",
+    "files": 18,
+    "bytes": 30402,
+    "status": "OK",
+    "rows": 28,
+    "columns": 12
+  },
+  {
+    "dataset": "data\\staging\\climate_crop_calendar.parquet",
+    "files": 18,
+    "bytes": 35276,
+    "status": "OK",
+    "rows": 156,
+    "columns": 10
+  },
+  {
+    "dataset": "data\\staging\\climate_nasa_power_staging.parquet",
+    "files": 4,
+    "bytes": 61973,
+    "status": "OK",
+    "rows": 3276,
+    "columns": 13
+  },
+  {
+    "dataset": "data\\staging\\crop_yield_predictions_staging.parquet",
+    "files": 18,
+    "bytes": 557207,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 9
+  },
+  {
+    "dataset": "data\\staging\\ecological_clusters_staging.parquet",
+    "files": 18,
+    "bytes": 800261,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 16
+  },
+  {
+    "dataset": "data\\staging\\ecological_clusters_summary.parquet",
+    "files": 4,
+    "bytes": 751905,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 23
+  },
+  {
+    "dataset": "data\\staging\\features_normalized_1km.parquet",
+    "files": 18,
+    "bytes": 2800091,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 17
+  },
+  {
+    "dataset": "data\\staging\\gaez_1km_staging.parquet",
+    "files": 6,
+    "bytes": 530685,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 21
+  },
+  {
+    "dataset": "data\\staging\\grid_1km_staging.parquet",
+    "files": 18,
+    "bytes": 908485,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 16
+  },
+  {
+    "dataset": "data\\staging\\grid_climate_assignment_staging.parquet",
+    "files": 1,
+    "bytes": 372644,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 3
+  },
+  {
+    "dataset": "data\\staging\\infrastructure_osm_staging.parquet",
+    "files": 4,
+    "bytes": 735703,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 12
+  },
+  {
+    "dataset": "data\\staging\\nso_statistics_staging.parquet",
+    "files": 4,
+    "bytes": 12807,
+    "status": "OK",
+    "rows": 504,
+    "columns": 11
+  },
+  {
+    "dataset": "data\\staging\\open_meteo_forecast_staging.parquet",
+    "files": 18,
+    "bytes": 115697,
+    "status": "OK",
+    "rows": 4704,
+    "columns": 16
+  },
+  {
+    "dataset": "data\\staging\\open_meteo_historical_staging.parquet",
+    "files": 18,
+    "bytes": 6322539,
+    "status": "OK",
+    "rows": 491232,
+    "columns": 16
+  },
+  {
+    "dataset": "data\\staging\\planting_calendar_ranked.parquet",
+    "files": 4,
+    "bytes": 9245,
+    "status": "OK",
+    "rows": 672,
+    "columns": 11
+  },
+  {
+    "dataset": "data\\staging\\soilgrids_1km_clean.parquet",
+    "files": 18,
+    "bytes": 1008901,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 35
+  },
+  {
+    "dataset": "data\\staging\\soilgrids_1km_staging.parquet",
+    "files": 18,
+    "bytes": 922741,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 33
+  },
+  {
+    "dataset": "data\\staging\\suitability_maize_staging.parquet",
+    "files": 18,
+    "bytes": 489058,
+    "status": "OK",
+    "rows": 265920,
+    "columns": 15
+  },
+  {
+    "dataset": "data\\staging\\suitability_peanut_staging.parquet",
+    "files": 18,
+    "bytes": 502875,
+    "status": "OK",
+    "rows": 265920,
+    "columns": 15
+  },
+  {
+    "dataset": "data\\staging\\terrain_dem_1km_staging.parquet",
+    "files": 18,
+    "bytes": 1164204,
+    "status": "OK",
+    "rows": 22160,
+    "columns": 13
+  }
+]

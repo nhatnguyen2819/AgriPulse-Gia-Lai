@@ -1,0 +1,106 @@
+[
+  {
+    "endpoint": "GET /api/health",
+    "status_code": 200,
+    "payload_kb": 0.23,
+    "median_ms": 6.08,
+    "min_ms": 3.93,
+    "max_ms": 278.69
+  },
+  {
+    "endpoint": "GET /api/summary",
+    "status_code": 200,
+    "payload_kb": 11.99,
+    "median_ms": 13.06,
+    "min_ms": 11.96,
+    "max_ms": 18.46
+  },
+  {
+    "endpoint": "GET /api/regions",
+    "status_code": 200,
+    "payload_kb": 149.12,
+    "median_ms": 6.64,
+    "min_ms": 4.58,
+    "max_ms": 10.97
+  },
+  {
+    "endpoint": "GET /api/grid?stride=3&limit=8000",
+    "status_code": 200,
+    "payload_kb": 3016.25,
+    "median_ms": 549.77,
+    "min_ms": 495.49,
+    "max_ms": 617.52
+  },
+  {
+    "endpoint": "GET /api/grid?district_name=Pleiku&stride=1",
+    "status_code": 200,
+    "payload_kb": 106.47,
+    "median_ms": 40.53,
+    "min_ms": 32.72,
+    "max_ms": 43.36
+  },
+  {
+    "endpoint": "GET /api/grid/GL1K_000001",
+    "status_code": 200,
+    "payload_kb": 2.07,
+    "median_ms": 5.36,
+    "min_ms": 4.38,
+    "max_ms": 9.35
+  },
+  {
+    "endpoint": "GET /api/climate/GL1K_000001",
+    "status_code": 200,
+    "payload_kb": 7.38,
+    "median_ms": 67.79,
+    "min_ms": 65.05,
+    "max_ms": 69.65
+  },
+  {
+    "endpoint": "GET /api/suitability/GL1K_000001",
+    "status_code": 200,
+    "payload_kb": 9.91,
+    "median_ms": 4.85,
+    "min_ms": 3.54,
+    "max_ms": 8.83
+  },
+  {
+    "endpoint": "GET /api/calendar/GL1K_000001",
+    "status_code": 200,
+    "payload_kb": 14.1,
+    "median_ms": 17.33,
+    "min_ms": 12.52,
+    "max_ms": 21.32
+  },
+  {
+    "endpoint": "GET /api/clusters",
+    "status_code": 200,
+    "payload_kb": 7.6,
+    "median_ms": 55.42,
+    "min_ms": 31.58,
+    "max_ms": 61.56
+  },
+  {
+    "endpoint": "GET /api/data-quality",
+    "status_code": 200,
+    "payload_kb": 8.21,
+    "median_ms": 7.87,
+    "min_ms": 5.59,
+    "max_ms": 10.16
+  },
+  {
+    "endpoint": "GET /api/data-sources",
+    "status_code": 200,
+    "payload_kb": 47.31,
+    "median_ms": 4.55,
+    "min_ms": 3.99,
+    "max_ms": 4.62
+  },
+  {
+    "endpoint": "POST /api/recommendations",
+    "status_code": 200,
+    "payload_kb": 3.28,
+    "median_ms": 44.49,
+    "min_ms": 27.14,
+    "max_ms": 48.42
+  }
+]

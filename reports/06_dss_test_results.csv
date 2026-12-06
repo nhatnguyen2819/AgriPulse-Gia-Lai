@@ -1,0 +1,10 @@
+﻿test_case,input_condition,dss_status,fao_class,suitability_score,explanation,passed
+TC01_DatChua,pH = 4.2,OK,N,39.0,Độ chua/kiềm đất khắc nghiệt (pH 4.20),True
+TC02_DiaHinhDoc,slope = 28.5°,OK,N,0.0,"Độ dốc cực đoan (28.5° > 25°), vượt ngưỡng an toàn TCVN 8409:2010",True
+TC03_ThieuDuLieuDat,soil_ph = None,INSUFFICIENT_DATA,Không đủ dữ liệu,,Không đủ dữ liệu để đánh giá,True
+TC04_KhongNuocTuoi,"Tháng 12, irrigation=False",OK,S2,77.9,s_clim=55.0,True
+TC05_MuaLonGieoTrong,forecast_7d = 185mm,OK,S2,79.1,"Cảnh báo mưa lớn ngắn hạn 7 ngày tới (185.0 mm): hạt lạc giàu dầu rất dễ bị thối nếu đất bí ngập sau gieo, nên chờ tạnh ",True
+TC06_DuBaoHetHan,age = 126h (>24h),OK,S1,95.9,Dữ liệu dự báo Open-Meteo đã cũ (126.0 giờ > 24 giờ). Đánh giá mùa vụ dựa trên khí hậu lịch sử dài hạn; không dùng dữ li,True
+TC07_NgoaiPhamViGiaLai,"lat=21.03, lon=105.85 (Hà Nội)",OUT_OF_BOUNDS,N/A,,"Vị trí yêu cầu nằm ngoài phạm vi không gian tỉnh Gia Lai (bao gồm địa bàn Gia Lai & Bình Định cũ, 22.160 ô lưới 1km).",True
+TC08a_MatNuoc,elevation=-6.0m,RESTRICTED_LAND_USE,N,0.0,Không khuyến nghị canh tác (Mặt nước / Sông hồ / Hải đảo),True
+TC08b_ChuaXacDinhSuDungDat,land_use=unknown,OK,S1,95.9,CHÚ Ý QUAN TRỌNG: Hệ thống chưa tích hợp bản đồ hiện trạng sử dụng đất/đất rừng chi tiết cấp thửa. Kết quả dưới đây chỉ ,True

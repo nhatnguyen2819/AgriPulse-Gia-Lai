@@ -1,0 +1,88 @@
+{
+  "iasvn_dauxanh": {
+    "status": 200,
+    "final_url": "https://iasvn.org/?s=%C4%91%E1%BA%ADu+xanh+quy+tr%C3%ACnh",
+    "links": [
+      [
+        "Cây Ngô",
+        "https://iasvn.org/cay-ngo/"
+      ],
+      [
+        "Trồng Đậu Nành",
+        "https://iasvn.org/trong-dau-nanh/"
+      ]
+    ]
+  },
+  "iasvn_me": {
+    "status": 200,
+    "final_url": "https://iasvn.org/?s=m%C3%A8+v%E1%BB%ABng+quy+tr%C3%ACnh",
+    "links": [
+      [
+        "Cây Ngô",
+        "https://iasvn.org/cay-ngo/"
+      ],
+      [
+        "Trồng Đậu Nành",
+        "https://iasvn.org/trong-dau-nanh/"
+      ]
+    ]
+  },
+  "iasvn_dautuong": {
+    "status": 200,
+    "final_url": "https://iasvn.org/?s=%C4%91%E1%BA%ADu+t%C6%B0%C6%A1ng+T%C3%A2y+Nguy%C3%AAn",
+    "links": [
+      [
+        "Cây Ngô",
+        "https://iasvn.org/cay-ngo/"
+      ],
+      [
+        "Trồng Đậu Nành",
+        "https://iasvn.org/trong-dau-nanh/"
+      ]
+    ]
+  },
+  "iasvn_khoailang": {
+    "status": 200,
+    "final_url": "https://iasvn.org/?s=khoai+lang+quy+tr%C3%ACnh",
+    "links": [
+      [
+        "Cây Ngô",
+        "https://iasvn.org/cay-ngo/"
+      ],
+      [
+        "Trồng Đậu Nành",
+        "https://iasvn.org/trong-dau-nanh/"
+      ]
+    ]
+  },
+  "khuyennong_dauxanh": {
+    "status": 200,
+    "final_url": "https://khuyennongvn.gov.vn/tim-kiem?q=%C4%91%E1%BA%ADu+xanh",
+    "links": []
+  },
+  "khuyennonggialai_luan_canh": {
+    "status": 200,
+    "final_url": "https://khuyennonggialai.vn/?s=lu%C3%A2n+canh",
+    "links": []
+  },
+  "fao_ecocrop_vigna_radiata": {
+    "status": 200,
+    "final_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=2139",
+    "links": []
+  },
+  "fao_ecocrop_sesamum": {
+    "status": 200,
+    "final_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1954",
+    "links": []
+  },
+  "fao_ecocrop_ipomoea": {
+    "status": 200,
+    "final_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1261",
+    "links": []
+  },
+  "fao_ecocrop_glycine_max": {
+    "status": 200,
+    "final_url": "https://ecocrop.apps.fao.org/ecocrop/srv/en/dataSheet?id=1174",
+    "links": []
+  }
+}

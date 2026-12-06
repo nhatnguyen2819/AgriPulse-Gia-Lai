@@ -1,0 +1,242 @@
+[
+  {
+    "file_name": "dem_z9_x408_y234.tif",
+    "zoom": 9,
+    "x": 408,
+    "y": 234,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/408/234.tif",
+    "bounds_wgs84": [
+      106.875,
+      14.604847155053898,
+      107.578125,
+      15.284185114076433
+    ],
+    "size_bytes": 277429,
+    "sha256": "e97bfbea8be2b1b691844ba447dd5324d3c1e07bd874cab5627e16dd8c3dd168"
+  },
+  {
+    "file_name": "dem_z9_x408_y235.tif",
+    "zoom": 9,
+    "x": 408,
+    "y": 235,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/408/235.tif",
+    "bounds_wgs84": [
+      106.875,
+      13.923403897723341,
+      107.578125,
+      14.604847155053898
+    ],
+    "size_bytes": 271866,
+    "sha256": "03917c73808d327608c00e378aac25debef5608ba356df875421d5806d05fd25"
+  },
+  {
+    "file_name": "dem_z9_x408_y236.tif",
+    "zoom": 9,
+    "x": 408,
+    "y": 236,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/408/236.tif",
+    "bounds_wgs84": [
+      106.875,
+      13.239945499286305,
+      107.578125,
+      13.923403897723341
+    ],
+    "size_bytes": 187251,
+    "sha256": "f2d9a028b51d6c868296b8fc0e199b357e8ab6ef94010deb1ec2be8076f25357"
+  },
+  {
+    "file_name": "dem_z9_x408_y237.tif",
+    "zoom": 9,
+    "x": 408,
+    "y": 237,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/408/237.tif",
+    "bounds_wgs84": [
+      106.875,
+      12.554563528593658,
+      107.578125,
+      13.239945499286305
+    ],
+    "size_bytes": 175654,
+    "sha256": "5def3332a18ff8f8a507d14b203239eab76dca434ab0ff3722dd0e1a97237f9c"
+  },
+  {
+    "file_name": "dem_z9_x409_y234.tif",
+    "zoom": 9,
+    "x": 409,
+    "y": 234,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/409/234.tif",
+    "bounds_wgs84": [
+      107.578125,
+      14.604847155053898,
+      108.28125,
+      15.284185114076433
+    ],
+    "size_bytes": 294713,
+    "sha256": "df1c2d022d1b2d1fa38170a390d3e9228a68494d28a237d89b20a6b0590a749a"
+  },
+  {
+    "file_name": "dem_z9_x409_y235.tif",
+    "zoom": 9,
+    "x": 409,
+    "y": 235,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/409/235.tif",
+    "bounds_wgs84": [
+      107.578125,
+      13.923403897723341,
+      108.28125,
+      14.604847155053898
+    ],
+    "size_bytes": 263730,
+    "sha256": "fb536ac9fb954ce90417f279c6d52d9a48cd7712c4dc42f70f5b7646383a7e6b"
+  },
+  {
+    "file_name": "dem_z9_x409_y236.tif",
+    "zoom": 9,
+    "x": 409,
+    "y": 236,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/409/236.tif",
+    "bounds_wgs84": [
+      107.578125,
+      13.239945499286305,
+      108.28125,
+      13.923403897723341
+    ],
+    "size_bytes": 215419,
+    "sha256": "8bfa603cd2d4c5788fb3de7c691b14f1941cbcb5a779c1204a27ec4777e18e86"
+  },
+  {
+    "file_name": "dem_z9_x409_y237.tif",
+    "zoom": 9,
+    "x": 409,
+    "y": 237,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/409/237.tif",
+    "bounds_wgs84": [
+      107.578125,
+      12.554563528593658,
+      108.28125,
+      13.239945499286305
+    ],
+    "size_bytes": 187680,
+    "sha256": "fc5f63b389153ff4e7d6c3175b48bf3181ab3280abdbf2ade203b1ca34a02dfd"
+  },
+  {
+    "file_name": "dem_z9_x410_y234.tif",
+    "zoom": 9,
+    "x": 410,
+    "y": 234,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/410/234.tif",
+    "bounds_wgs84": [
+      108.28125,
+      14.604847155053898,
+      108.984375,
+      15.284185114076433
+    ],
+    "size_bytes": 266246,
+    "sha256": "d61716f4ccd5dee0a8977299ac541f8c3f0c1e6add992543500eada34029667b"
+  },
+  {
+    "file_name": "dem_z9_x410_y235.tif",
+    "zoom": 9,
+    "x": 410,
+    "y": 235,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/410/235.tif",
+    "bounds_wgs84": [
+      108.28125,
+      13.923403897723341,
+      108.984375,
+      14.604847155053898
+    ],
+    "size_bytes": 279714,
+    "sha256": "19ed5de8425558891274e7999cb4d9f8a2df6de324aa4d094cffe8240918beeb"
+  },
+  {
+    "file_name": "dem_z9_x410_y236.tif",
+    "zoom": 9,
+    "x": 410,
+    "y": 236,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/410/236.tif",
+    "bounds_wgs84": [
+      108.28125,
+      13.239945499286305,
+      108.984375,
+      13.923403897723341
+    ],
+    "size_bytes": 268105,
+    "sha256": "e215dc6e0e7e69e1c7b3e0c8c8fc053fdde087b83272119be4de240978518fc9"
+  },
+  {
+    "file_name": "dem_z9_x410_y237.tif",
+    "zoom": 9,
+    "x": 410,
+    "y": 237,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/410/237.tif",
+    "bounds_wgs84": [
+      108.28125,
+      12.554563528593658,
+      108.984375,
+      13.239945499286305
+    ],
+    "size_bytes": 236935,
+    "sha256": "43bf45f88ab59199613b8c111ac717fa71b3e7175536e84f66c03a9303c80fdb"
+  },
+  {
+    "file_name": "dem_z9_x411_y234.tif",
+    "zoom": 9,
+    "x": 411,
+    "y": 234,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/411/234.tif",
+    "bounds_wgs84": [
+      108.984375,
+      14.604847155053898,
+      109.6875,
+      15.284185114076433
+    ],
+    "size_bytes": 49017,
+    "sha256": "ad4996179f05aaa370068cdf5d0ecf701a8e803ec45854a088e4bfed3441cb45"
+  },
+  {
+    "file_name": "dem_z9_x411_y235.tif",
+    "zoom": 9,
+    "x": 411,
+    "y": 235,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/411/235.tif",
+    "bounds_wgs84": [
+      108.984375,
+      13.923403897723341,
+      109.6875,
+      14.604847155053898
+    ],
+    "size_bytes": 98130,
+    "sha256": "86e278e7489be3d6e3b7814768aee7dfbb413177e351a61b9a93847cf35df749"
+  },
+  {
+    "file_name": "dem_z9_x411_y236.tif",
+    "zoom": 9,
+    "x": 411,
+    "y": 236,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/411/236.tif",
+    "bounds_wgs84": [
+      108.984375,
+      13.239945499286305,
+      109.6875,
+      13.923403897723341
+    ],
+    "size_bytes": 139654,
+    "sha256": "f771ab045c9288bb82dde6f5f71916e4010cb4917cb29f539c3dd7da428e4bb0"
+  },
+  {
+    "file_name": "dem_z9_x411_y237.tif",
+    "zoom": 9,
+    "x": 411,
+    "y": 237,
+    "url": "https://s3.amazonaws.com/elevation-tiles-prod/geotiff/9/411/237.tif",
+    "bounds_wgs84": [
+      108.984375,
+      12.554563528593658,
+      109.6875,
+      13.239945499286305
+    ],
+    "size_bytes": 163273,
+    "sha256": "f6b405f3ad0da7acf3d56ac43729d59816565e6083292f9c132863fbcd941884"
+  }
+]

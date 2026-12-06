@@ -1,0 +1,95 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+================================================================================
+KHỞI TẠO SPARKCONTEXT THÀNH CÔNG [2026-12-02 10:09:05]
+Tên ứng dụng (appName)  : AgriPulse Gia Lai - 02_03 Spark RDD
+Chế độ thực thi (master): local[*]
+Phiên bản Spark Version : 4.2.0
+HDFS Master Endpoint    : hdfs://localhost:9000
+================================================================================
+
+================================================================================
+KẾT QUẢ ĐỌC RDD TỪ HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201/raw/nasa_power/Climate_Data_NASA_POWER_Reconstructed.csv
+================================================================================
+Tổng số dòng trong RDD (rdd.count())          : 3,277 dòng
+Số phân vùng xử lý song song (getNumPartitions): 2 partitions
+Dòng đầu tiên (rdd.first() - Header)           : climate_cell_id,year_month,year,month,source_latitude,source_longitude,T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,ALLSKY_SFC_SW_DWN
+--------------------------------------------------------------------------------
+3 dòng mẫu đầu tiên (rdd.collect()[:3]):
+  [0] climate_cell_id,year_month,year,month,source_latitude,source_longitude,T2M,T2M_MAX,T2M_MIN,PRECTOTCORR,RH2M,WS10M,ALLSKY_SFC_SW_DWN
+  [1] NASA_MERRA2_12.7500_108.4380,200501,2005,1,12.75,108.438,20.99,34.17,13.96,0.07,76.44,2.7,17.81
+  [2] NASA_MERRA2_12.7500_108.4380,200502,2005,2,12.75,108.438,24.16,37.78,16.53,0.11,71.43,2.55,20.16
+================================================================================
+
+================================================================================
+
+Số bản ghi sau khi filter (năm 2015-2024): 1,716 bản ghi
+--------------------------------------------------------------------------------
+5 phần tử mẫu của Pair RDD rdd2 (rdd2.collect()[:5]):
+
+  Khóa (Cell ID): NASA_MERRA2_12.7500_108.4380        -> Giá trị (Mưa, Nhiệt độ, Count): (18.3, 19.79, 1)
+  Khóa (Cell ID): NASA_MERRA2_12.7500_108.4380        -> Giá trị (Mưa, Nhiệt độ, Count): (4.2, 21.57, 1)
+  Khóa (Cell ID): NASA_MERRA2_12.7500_108.4380        -> Giá trị (Mưa, Nhiệt độ, Count): (25.2, 24.55, 1)
+  Khóa (Cell ID): NASA_MERRA2_12.7500_108.4380        -> Giá trị (Mưa, Nhiệt độ, Count): (20.400000000000002, 26.64, 1)
+  Khóa (Cell ID): NASA_MERRA2_12.7500_108.4380        -> Giá trị (Mưa, Nhiệt độ, Count): (19.8, 28.9, 1)
+================================================================================
+
+================================================================================
+Xếp hạng | Ô lưới khí hậu (climate_cell_id)    | Lượng mưa TB (mm/năm)  | Nhiệt độ TB (°C)  
+--------------------------------------------------------------------------------
+Top 1    | NASA_MERRA2_14.7500_109.0620        | 3,805.0                | 25.11             
+Top 2    | NASA_MERRA2_14.7500_108.4380        | 3,805.0                | 25.11             
+Top 3    | NASA_MERRA2_14.2500_108.4380        | 2,847.2                | 24.02             
+Top 4    | NASA_MERRA2_14.2500_109.0620        | 2,847.2                | 24.02             
+Top 5    | NASA_MERRA2_13.7500_108.4380        | 2,379.9                | 24.09             
+Top 6    | NASA_MERRA2_13.7500_109.0620        | 2,379.9                | 24.09             
+Top 7    | NASA_MERRA2_13.2500_107.8120        | 2,294.2                | 26.27             
+Top 8    | NASA_MERRA2_13.7500_107.1880        | 2,233.3                | 25.52             
+Top 9    | NASA_MERRA2_13.7500_107.8120        | 2,233.3                | 25.52             
+Top 10   | NASA_MERRA2_13.2500_108.4380        | 2,213.9                | 24.54             
+Top 11   | NASA_MERRA2_13.2500_109.0620        | 2,213.9                | 24.54             
+Top 12   | NASA_MERRA2_12.7500_108.4380        | 2,140.5                | 24.24             
+Top 13   | NASA_MERRA2_14.2500_107.8120        | 2,070.3                | 23.64             
+================================================================================
+
+================================================================================
+KẾT QUẢ WORD COUNT PHÂN TÁN TRÊN DỮ LIỆU KHUYẾN NÔNG: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201/raw/agronomy/crop_calendar.csv
+================================================================================
+Hạng   | Thuật ngữ nông học        | Số lần xuất hiện (Tần suất)
+--------------------------------------------------------------------------------
+#1     | gia                       | 12
+#2     | bình                      | 12
+#3     | định                      | 12
+#4     | lai                       | 12
+#5     | lấy                       | 8
+#6     | ptnt                      | 8
+#7     | tây                       | 8
+#8     | nước                      | 8
+#9     | tỉnh                      | 8
+#10    | tưới                      | 7
+#11    | thu                       | 7
+#12    | đông                      | 7
+#13    | lạc                       | 6
+#14    | nguyên                    | 5
+#15    | đất                       | 5
+================================================================================
+
+================================================================================
+CÂY PHẢ HỆ DỮ LIỆU LINEAGE GRAPH CỦA RDD rdd_sorted:
+================================================================================
+(2) PythonRDD[31] at RDD at PythonRDD.scala:59 []
+ |  MapPartitionsRDD[15] at mapPartitions at PythonRDD.scala:197 []
+ |  ShuffledRDD[14] at partitionBy at NativeMethodAccessorImpl.java:0 []
+ +-(2) PairwiseRDD[13] at sortByKey at C:\Users\DELL\AppData\Local\Temp\ipykernel_26672\3857594967.py:17 []
+    |  PythonRDD[12] at sortByKey at C:\Users\DELL\AppData\Local\Temp\ipykernel_26672\3857594967.py:17 []
+    |  MapPartitionsRDD[9] at mapPartitions at PythonRDD.scala:197 []
+    |  ShuffledRDD[8] at partitionBy at NativeMethodAccessorImpl.java:0 []
+    +-(2) PairwiseRDD[7] at reduceByKey at C:\Users\DELL\AppData\Local\Temp\ipykernel_26672\3857594967.py:9 []
+       |  PythonRDD[6] at reduceByKey at C:\Users\DELL\AppData\Local\Temp\ipykernel_26672\3857594967.py:9 []
+       |  hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201/raw/nasa_power/Climate_Data_NASA_POWER_Reconstructed.csv MapPartitionsRDD[1] at textFile at NativeMethodAccessorImpl.java:0 []
+       |  hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201/raw/nasa_power/Climate_Data_NASA_POWER_Reconstructed.csv HadoopRDD[0] at textFile at NativeMethodAccessorImpl.java:0 []
+================================================================================

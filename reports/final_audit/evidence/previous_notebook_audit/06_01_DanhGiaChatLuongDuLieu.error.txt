@@ -1,0 +1,46 @@
+An error occurred while executing the following cell:
+------------------
+# 2. Kiểm kê 29 Notebook từ Giai đoạn 1 đến Giai đoạn 5
+nb_files = sorted(glob.glob(str(PROJECT_ROOT / "notebooks" / "**" / "*.ipynb"), recursive=True))
+nb_prior = [p for p in nb_files if "06_evaluation" not in p]
+
+audit_nbs = []
+for p in nb_prior:
+    with open(p, "r", encoding="utf-8") as f:
+        nb = json.load(f)
+    code_cells = [c for c in nb.get("cells", []) if c.get("cell_type") == "code"]
+    out_cells = [c for c in code_cells if c.get("outputs")]
+    err_cnt = sum(
+        1 for c in code_cells for o in c.get("outputs", [])
+        if o.get("output_type") == "error"
+    )
+    audit_nbs.append({
+        "notebook": os.path.relpath(p, PROJECT_ROOT),
+        "code_cells": len(code_cells),
+        "executed_cells": len(out_cells),
+        "errors": err_cnt
+    })
+
+df_nb_audit = pd.DataFrame(audit_nbs)
+print(f"Tổng số notebook 5 giai đoạn đầu: {len(df_nb_audit)}")
+print(f"Tổng số Code Cell đã thực thi: {df_nb_audit['executed_cells'].sum()}/{df_nb_audit['code_cells'].sum()}")
+print(f"Tổng số lỗi phát hiện: {df_nb_audit['errors'].sum()}")
+assert len(df_nb_audit) == 29 and df_nb_audit['errors'].sum() == 0
+------------------
+
+----- stdout -----
+Tổng số notebook 5 giai đoạn đầu: 29
+Tổng số Code Cell đã thực thi: 120/193
+Tổng số lỗi phát hiện: 18
+------------------
+
+[31m---------------------------------------------------------------------------[39m
+[31mAssertionError[39m                            Traceback (most recent call last)
+[36mCell[39m[36m [39m[32mIn[2][39m[32m, line 26[39m
+[32m     22[39m df_nb_audit = pd.DataFrame(audit_nbs)
+[32m     23[39m print(f"Tổng số notebook 5 giai đoạn đầu: {len(df_nb_audit)}")
+[32m     24[39m print(f"Tổng số Code Cell đã thực thi: {df_nb_audit[[33m'executed_cells'[39m].sum()}/{df_nb_audit[[33m'code_cells'[39m].sum()}")
+[32m     25[39m print(f"Tổng số lỗi phát hiện: {df_nb_audit[[33m'errors'[39m].sum()}")
+[32m---> [39m[32m26[39m [38;5;28;01massert[39;00m len(df_nb_audit) == [32m29[39m [38;5;28;01mand[39;00m df_nb_audit[[33m'errors'[39m].sum() == [32m0[39m
+
+[31mAssertionError[39m: 

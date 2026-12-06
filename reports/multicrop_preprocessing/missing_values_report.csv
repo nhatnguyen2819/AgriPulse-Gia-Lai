@@ -1,0 +1,12 @@
+﻿column_name,source_table,unit,total_cells,missing_before_clean,missing_before_pct,imputed_cells,missing_after_all_cells,missing_after_all_pct,eligible_cells,missing_in_eligible_cells,policy
+phh2o_0_15cm_pH,soilgrids_1km_staging,pH,22160,496,2.24,142,354,1.6,21701,0,Impute strictly terrestrial IMPUTABLE_MISSING_SOIL by district median; preserve NULL on Water/Built-up/Undetermined
+sand_0_15cm_pct,soilgrids_1km_staging,%,22160,496,2.24,142,354,1.6,21701,0,Impute strictly terrestrial IMPUTABLE_MISSING_SOIL by district median; preserve NULL on Water/Built-up/Undetermined
+clay_0_15cm_pct,soilgrids_1km_staging,%,22160,496,2.24,142,354,1.6,21701,0,Impute strictly terrestrial IMPUTABLE_MISSING_SOIL by district median; preserve NULL on Water/Built-up/Undetermined
+silt_0_15cm_pct,soilgrids_1km_staging,%,22160,496,2.24,142,354,1.6,21701,0,Impute strictly terrestrial IMPUTABLE_MISSING_SOIL by district median; preserve NULL on Water/Built-up/Undetermined
+soc_0_15cm_g_kg,soilgrids_1km_staging,g/kg,22160,496,2.24,142,354,1.6,21701,0,Impute strictly terrestrial IMPUTABLE_MISSING_SOIL by district median; preserve NULL on Water/Built-up/Undetermined
+bdod_0_15cm_g_cm3,soilgrids_1km_staging,g/cm3,22160,496,2.24,142,354,1.6,21701,0,Impute strictly terrestrial IMPUTABLE_MISSING_SOIL by district median; preserve NULL on Water/Built-up/Undetermined
+cec_0_15cm_cmolc_kg,soilgrids_1km_staging,cmolc/kg,22160,496,2.24,142,354,1.6,21701,0,Impute strictly terrestrial IMPUTABLE_MISSING_SOIL by district median; preserve NULL on Water/Built-up/Undetermined
+nitrogen_0_15cm_g_kg,soilgrids_1km_staging,g/kg,22160,496,2.24,142,354,1.6,21701,0,Impute strictly terrestrial IMPUTABLE_MISSING_SOIL by district median; preserve NULL on Water/Built-up/Undetermined
+elevation_mean_m,terrain_dem_1km_staging,m,22160,21,0.09,13,8,0.04,21701,0,Impute strictly terrestrial IMPUTABLE_MISSING_SOIL by district median; preserve NULL on Water/Built-up/Undetermined
+slope_mean_deg,terrain_dem_1km_staging,deg,22160,21,0.09,13,8,0.04,21701,0,Impute strictly terrestrial IMPUTABLE_MISSING_SOIL by district median; preserve NULL on Water/Built-up/Undetermined
+lc_cropland_pct,landcover_worldcover_1km,%,22160,0,0.0,0,0,0.0,21701,0,Impute strictly terrestrial IMPUTABLE_MISSING_SOIL by district median; preserve NULL on Water/Built-up/Undetermined

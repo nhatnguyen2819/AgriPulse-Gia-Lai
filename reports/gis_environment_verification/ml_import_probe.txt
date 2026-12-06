@@ -1,0 +1,5 @@
+Observed during the first restarted Jupyter diagnostic run:
+ImportError: DLL load failed while importing _sparsetools: An Application Control policy has blocked this file.
+Import chain: sklearn.ensemble -> scipy.sparse -> scipy.sparse._sparsetools.
+A separate subprocess import of RandomForestRegressor subsequently timed out after 90 seconds.
+SciPy and scikit-learn were not reinstalled or changed by this GIS repair.

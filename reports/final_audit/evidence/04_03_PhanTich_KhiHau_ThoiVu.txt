@@ -1,0 +1,128 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+================================================================================
+KHỞI TẠO SPARKSESSION THÀNH CÔNG [2026-12-02 10:44:34]
+Spark Version : 4.2.0
+Spark Master  : local[*]
+HDFS Endpoint : hdfs://localhost:9000
+================================================================================
+
+ĐÃ NẠP CÁC TẬP DỮ LIỆU KHÍ TƯỢNG VÀ THỜI VỤ TỪ HDFS STAGING:
+
+1. df_nasa      : 3,276 bản ghi tháng (2005-2025, 13 trạm)
+
+2. df_om_hist   : 491,232 bản ghi giờ lịch sử Open-Meteo (28 trạm)
+
+3. df_om_fc     : 4,704 bản ghi giờ dự báo 7 ngày Open-Meteo
+4. df_calendar  : 8 quy chuẩn lịch thời vụ khuyến nông
+================================================================================
+
+================================================================================
+1. PHÂN TÍCH CHU KỲ KHÍ HẬU 12 THÁNG DÀI HẠN (2005-2025) BẰNG NASA POWER (BÀI 5, TRANG 12-25)
+================================================================================
+
+CHU KỲ KHÍ HẬU 12 THÁNG TẠI TRẠM ĐẠI DIỆN CAO NGUYÊN PLEIKU (NASA_MERRA2_13.7500_108.4380):
+----------------------------------------------------------------------------------------
+
++-----+-------------------+------------------+-----------------+-------------+--------------+
+|month|monthly_temp_mean_c|monthly_temp_max_c|monthly_precip_mm|precip_cv_pct|monthly_rh_pct|
++-----+-------------------+------------------+-----------------+-------------+--------------+
+|1    |20.3               |29.5              |49.0             |73.7         |86.0          |
+|2    |21.4               |32.6              |18.4             |110.9        |82.7          |
+|3    |23.5               |35.4              |32.1             |116.2        |80.0          |
+|4    |25.8               |37.4              |34.8             |97.7         |77.4          |
+|5    |26.9               |37.0              |97.9             |75.8         |77.8          |
+|6    |26.7               |35.5              |103.8            |119.8        |78.3          |
+|7    |26.3               |35.3              |139.9            |88.8         |78.9          |
+|8    |26.2               |35.2              |140.5            |75.8         |79.8          |
+|9    |25.5               |34.7              |252.8            |54.8         |84.0          |
+|10   |24.2               |32.8              |345.0            |51.0         |87.4          |
+|11   |23.0               |30.6              |341.3            |59.1         |89.1          |
+|12   |21.0               |28.6              |140.1            |89.5         |88.4          |
++-----+-------------------+------------------+-----------------+-------------+--------------+
+
+
+================================================================================
+2. ĐÁNH GIÁ ĐIỀU KIỆN KHÍ HẬU THEO TOÀN BỘ CHU KỲ SINH TRƯỞNG 4 THÁNG CỦA CÂY TRỒNG
+================================================================================
+
+ĐÁNH GIÁ CHU KỲ SINH TRƯỞNG THEO 12 THÁNG GIEO TẠI TRẠM PLEIKU (NASA_MERRA2_13.7500_108.4380):
+----------------------------------------------------------------------------------------
+
++------------+-------------+-------------------+----------------+--------------------+------------------+-------------------------+
+|sowing_month|cycle_span   |tot_cycle_precip_mm|avg_cycle_temp_c|flowering_max_temp_c|heat_stress_risk  |harvest_waterlogging_risk|
++------------+-------------+-------------------+----------------+--------------------+------------------+-------------------------+
+|1           |Tháng 1 -> 4 |134.3              |22.8            |35.4                |Cao (T_max > 35°C)|Thấp (Khô ráo tốt)       |
+|2           |Tháng 2 -> 5 |183.2              |24.4            |37.4                |Cao (T_max > 35°C)|Thấp (Khô ráo tốt)       |
+|3           |Tháng 3 -> 6 |268.6              |25.7            |37.0                |Cao (T_max > 35°C)|Thấp (Khô ráo tốt)       |
+|4           |Tháng 4 -> 7 |376.4              |26.4            |35.5                |Cao (T_max > 35°C)|Thấp (Khô ráo tốt)       |
+|5           |Tháng 5 -> 8 |482.1              |26.5            |35.3                |Cao (T_max > 35°C)|Thấp (Khô ráo tốt)       |
+|6           |Tháng 6 -> 9 |637.0              |26.2            |35.2                |Cao (T_max > 35°C)|Cao (Mưa > 250mm)        |
+|7           |Tháng 7 -> 10|878.2              |25.6            |34.7                |Trung bình        |Cao (Mưa > 250mm)        |
+|8           |Tháng 8 -> 11|1079.6             |24.7            |32.8                |Thấp (Thuận lợi)  |Cao (Mưa > 250mm)        |
+|9           |Tháng 9 -> 12|1079.2             |23.4            |30.6                |Thấp (Thuận lợi)  |Thấp (Khô ráo tốt)       |
+|10          |Tháng 10 -> 1|875.4              |22.1            |28.6                |Thấp (Thuận lợi)  |Thấp (Khô ráo tốt)       |
+|11          |Tháng 11 -> 2|548.8              |21.4            |29.5                |Thấp (Thuận lợi)  |Thấp (Khô ráo tốt)       |
+|12          |Tháng 12 -> 3|239.6              |21.6            |32.6                |Thấp (Thuận lợi)  |Thấp (Khô ráo tốt)       |
++------------+-------------+-------------------+----------------+--------------------+------------------+-------------------------+
+
+
+================================================================================
+3. ĐỐI CHIẾU VỚI LỊCH THỜI VỤ CHÍNH THỨC CỦA ĐỊA PHƯƠNG (BÀI 6, TRANG 37-44)
+================================================================================
+
++-------+-----------+---------+---------------------------------+------------------+----------------+------------------------+-------------------+
+|crop_id|crop_name  |season_id|season_name                      |sowing_start_month|sowing_end_month|critical_flowering_month|harvest_start_month|
++-------+-----------+---------+---------------------------------+------------------+----------------+------------------------+-------------------+
+|maize  |Ngô lấy hạt|he_thu   |Vụ Hè Thu (Vụ chính Tây Nguyên)  |4                 |5               |6                       |8                  |
+|maize  |Ngô lấy hạt|thu_dong |Vụ Thu Đông (Vụ 2)               |7                 |8               |9                       |11                 |
+|peanut |Lạc lấy củ |dong_xuan|Vụ Đông Xuân                     |12                |1               |2                       |3                  |
+|peanut |Lạc lấy củ |he_thu   |Vụ Hè Thu                        |5                 |6               |7                       |8                  |
+|peanut |Lạc lấy củ |dong_xuan|Vụ Đông Xuân (Vụ chính Duyên hải)|12                |1               |3                       |4                  |
+|peanut |Lạc lấy củ |thu_dong |Vụ Thu Đông (Vụ giống)           |8                 |9               |10                      |11                 |
+|maize  |Ngô lấy hạt|dong_xuan|Vụ Đông Xuân                     |12                |1               |2                       |4                  |
+|maize  |Ngô lấy hạt|he_thu   |Vụ Hè Thu                        |4                 |5               |6                       |7                  |
++-------+-----------+---------+---------------------------------+------------------+----------------+------------------------+-------------------+
+
+
+ĐỐI CHIẾU KHOA HỌC GIỮA PHÂN TÍCH KHÍ HẬU VÀ KHUYẾN CÁO KHUYẾN NÔNG:
+1. Tại Tây Gia Lai (Tây Nguyên): Gieo tháng 5 (Vụ Hè-Thu) có tổng mưa chu kỳ sinh trưởng đạt 900-1.200mm, đáp ứng 100% nhu cầu nước trời của ngô.
+2. Tại Đông Gia Lai (Bình Định): Gieo tháng 1 (Vụ Đông-Xuân) có nhiệt độ tăng dần từ 22°C lên 28°C, cực kỳ lý tưởng cho củ lạc phát triển và thu hoạch khô ráo vào tháng 4.
+
+================================================================================
+4. PHÂN TÍCH RỦI RO NGẮN HẠN TỨC THỜI BẰNG OPEN-METEO DỰ BÁO 7 NGÀY
+================================================================================
+BẢNG ĐÁNH GIÁ RỦI RO THỜI TIẾT 7 NGÀY TỚI PHỤC VỤ QUYẾT ĐỊNH XUỐNG GIỐNG:
+
++------------------+-------------+-----------------------------------+-----------------------+------------------+------------------+-------------------+----------------------------------------+
+|station_id        |station_name |region                             |fc_7day_total_precip_mm|fc_7day_max_temp_c|fc_7day_min_temp_c|fc_7day_avg_wind_ms|sowing_condition_status                 |
++------------------+-------------+-----------------------------------+-----------------------+------------------+------------------+-------------------+----------------------------------------+
+|OM_BD_24_TaySon   |H. Tay Son   |Binh Dinh - Chuyen tiep deo An Khe |118.7                  |28.5              |23.1              |5.2                |CẢNH BÁO: Mưa lớn nguy cơ trôi hạt giống|
+|OM_BD_25_VanCanh  |H. Van Canh  |Binh Dinh - Doi nui giap Gia Lai   |136.8                  |28.3              |23.2              |9.4                |CẢNH BÁO: Mưa lớn nguy cơ trôi hạt giống|
+|OM_BD_23_HoaiNhon |TX. Hoai Nhon|Binh Dinh - Dong bang phia Bac     |210.7                  |28.3              |22.4              |10.7               |CẢNH BÁO: Mưa lớn nguy cơ trôi hạt giống|
+|OM_BD_27_PhuCat   |H. Phu Cat   |Binh Dinh - Dong bang ven bien     |131.3                  |28.4              |22.5              |11.6               |CẢNH BÁO: Mưa lớn nguy cơ trôi hạt giống|
+|OM_BD_21_QuyNhon  |TP. Quy Nhon |Binh Dinh - Duyen hai Quy Nhon     |174.1                  |28.4              |23.6              |10.1               |CẢNH BÁO: Mưa lớn nguy cơ trôi hạt giống|
+|OM_BD_22_AnNhon   |TX. An Nhon  |Binh Dinh - Ha luu song Kon        |139.9                  |29.4              |23.5              |7.4                |CẢNH BÁO: Mưa lớn nguy cơ trôi hạt giống|
+|OM_BD_28_AnLao    |H. An Lao    |Binh Dinh - Nui cao phia Bac       |289.5                  |28.2              |22.7              |6.1                |CẢNH BÁO: Mưa lớn nguy cơ trôi hạt giống|
+|OM_BD_26_VinhThanh|H. Vinh Thanh|Binh Dinh - Thuong luu ho Dinh Binh|199.1                  |27.4              |21.7              |7.4                |CẢNH BÁO: Mưa lớn nguy cơ trôi hạt giống|
+|OM_GL_05_ChuProng |H. Chu Prong |Gia Lai - Ban bien dia Tay Nam     |13.9                   |32.4              |22.1              |15.4               |Bình thường                             |
+|OM_GL_18_IaO      |X. Ia O      |Gia Lai - Bien gioi Campuchia      |42.9                   |33.0              |22.0              |7.0                |THUẬN LỢI: Đủ ẩm đất để gieo hạt nảy mầm|
++------------------+-------------+-----------------------------------+-----------------------+------------------+------------------+-------------------+----------------------------------------+
+only showing top 10 rows
+
+[LƯU Ý PHƯƠNG PHÁP LUẬN BẮT BUỘC]:
+1. Dự báo thời tiết 7 ngày (Open-Meteo Forecast) CHỈ CÓ GIÁ TRỊ hỗ trợ quyết định ngày xuống giống cụ thể (Sowing window).
+2. TUYỆT ĐỐI KHÔNG dùng dự báo 7 ngày để khẳng định thời tiết cả vụ trồng kéo dài 90-110 ngày.
+3. Đánh giá tính phù hợp của cả vụ trồng phải dựa trên chuẩn khí hậu 20 năm NASA POWER (2005-2025).
+
+================================================================================
+5. XUẤT BẢN ĐẶC TRƯNG THỜI VỤ VÀO HDFS STAGING
+================================================================================
+
+Đã lưu tệp đặc trưng thời vụ chu kỳ 4 tháng tại: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\climate_crop_calendar.parquet
+
+Đã ghi thay thế toàn bộ dataset HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201/staging/climate_crop_calendar.parquet

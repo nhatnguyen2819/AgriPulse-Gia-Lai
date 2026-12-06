@@ -53,27 +53,24 @@ derby.log
 **/mongodb-data/
 **/mongo-data/
 
-/data/raw/
-/data/reference/
-/data/staging/
-/data/cleaned/
-/data/processed/
-/data/serving/
-/models/*
-!/models/multicrop/
-/models/multicrop/*
-!/models/multicrop/multicrop_model_registry.json
-!/models/multicrop/multicrop_model_metrics.parquet
-!/models/multicrop/multicrop_feature_importance.parquet
 /config/settings.json
 /documents/course_materials/
-/docs/GIS_ENVIRONMENT.md
-/docs/NOTEBOOK_AUDIT.md
-/reports/GIS_LIBRARY_REPAIR.md
-/reports/notebook_audit_report.md
-/reports/final_audit/01_data_collection_report.md
-/reports/final_audit/evidence/previous_GIS_LIBRARY_REPAIR.md
-/reports/final_audit/evidence/previous_notebook_audit_report.md
+
+# Source snapshots and documents without explicit redistribution rights
+/data/raw/**/*.html
+/data/raw/**/*.pdf
+/data/raw/**/docs/
+
+# GADM data cannot be redistributed without prior permission
+/data/raw/boundaries/
+/data/raw/grid/*.gpkg
+/data/raw/grid/*.geojson
+/data/reference/GiaLai_GIS_1km.gpkg
+/data/reference/grid.geojson
+/data/staging/boundaries_districts_staging.parquet
+/data/staging/grid_1km_staging.parquet
+/data/serving/grid_1km_web.geojson.gz
+/reports/gis_environment_verification/roundtrip.gpkg
 
 *.tmp
 *.temp

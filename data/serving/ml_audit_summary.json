@@ -1,0 +1,35 @@
+{
+  "total_suitability_scenarios": 531840,
+  "duplicate_keys": 0,
+  "missing_combinations": 0,
+  "rf_role_clarification": "Mô hình Random Forest xấp xỉ năng suất tiềm năng FAO GAEZ v5 (Surrogate Model), KHÔNG phải dự báo năng suất thực tế tại nông hộ.",
+  "spatial_leakage_comparison": {
+    "maize": {
+      "random_split_r2": 0.6171,
+      "random_split_rmse": 1513.0,
+      "random_split_mae": 1160.1,
+      "spatial_block_r2": 0.4316,
+      "spatial_block_rmse": 1587.1,
+      "spatial_block_mae": 1254.0
+    },
+    "peanut": {
+      "random_split_r2": 0.4251,
+      "random_split_rmse": 502.3,
+      "random_split_mae": 382.4,
+      "spatial_block_r2": 0.3471,
+      "spatial_block_rmse": 562.4,
+      "spatial_block_mae": 443.5
+    }
+  },
+  "holdout_districts": [
+    "An Khê",
+    "Chư Sê",
+    "Krông Pa",
+    "Quy Nhơn",
+    "Hoài Nhơn",
+    "Tây Sơn"
+  ],
+  "profit_forecast_status": "EXCLUDED_FROM_PRIMARY_SCOPE",
+  "profit_exclusion_reason": "Nguồn chi phí sản xuất (cost_per_ha_vnd) trong bản nháp là hằng số giả định và giá nông sản chưa đủ dữ liệu kiểm chứng chi phí vùng.",
+  "land_use_status": "UNVERIFIED_LULC_REQUIRES_FIELD_CHECK"
+}

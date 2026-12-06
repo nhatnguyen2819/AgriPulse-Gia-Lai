@@ -1,0 +1,23 @@
+﻿task,target,algorithm,split_method,evaluation_subset,r2,rmse,mae,silhouette,wssse,evidence,notes
+clustering,all_cells,KMeans_k3,full_dataset_22160,all,,,,0.4264,113077.78,04_01_PhanCum_KMeans.txt,silhouette & WSSSE
+clustering,all_cells,KMeans_k4_selected,full_dataset_22160,all,,,,0.4678,85456.01,04_01_PhanCum_KMeans.txt,"selected optimal K=4 (c0=8304,c1=4436,c2=8924,c3=496)"
+clustering,all_cells,KMeans_k5,full_dataset_22160,all,,,,0.4652,71393.35,04_01_PhanCum_KMeans.txt,silhouette & WSSSE
+clustering,all_cells,KMeans_k6,full_dataset_22160,all,,,,0.5002,58863.65,04_01_PhanCum_KMeans.txt,higher silhouette but fragmented agronomic interpretability
+clustering,all_cells,KMeans_k7,full_dataset_22160,all,,,,0.4996,51615.05,04_01_PhanCum_KMeans.txt,silhouette & WSSSE
+clustering,all_cells,BisectingKMeans_k4,full_dataset_22160,all,,,,0.3790,108370.18,04_01_PhanCum_KMeans.txt,inferior to standard KMeans at k=4
+regression,maize,LinearRegression,random_split_80_20,train (n=17855),0.3616,1938.7,1567.4,,,04_04 + AuditMLInspect,"regParam=0.1, elasticNetParam=0.2, maxIter=50"
+regression,maize,LinearRegression,random_split_80_20,test (n=4304),0.3623,1922.9,1550.6,,,04_04_HoiQuy_NangSuat.txt,target=maize_potential_yield_kgha (FAO GAEZ v5)
+regression,maize,LinearRegression,spatial_block_6dist,train (n=18461),0.3829,1948.7,1583.4,,,AuditMLInspect,6-district holdout excluded from scaler & fit
+regression,maize,LinearRegression,spatial_block_6dist,test (n=3698),0.1828,1903.0,1518.9,,,AuditMLInspect,"holdout: An Khe, Chu Se, Krong Pa, Quy Nhon, Hoai Nhon, Tay Son"
+regression,maize,RandomForestRegressor,random_split_80_20,train (n=17855),0.6880,1355.4,1013.3,,,AuditMLInspect,"numTrees=50, maxDepth=8, seed=42"
+regression,maize,RandomForestRegressor,random_split_80_20,test (n=4304),0.6603,1403.5,1041.7,,,04_04 + 06_02,surrogate model for FAO GAEZ v5 potential yield
+regression,maize,RandomForestRegressor,spatial_block_6dist,train (n=18461),0.6968,1365.9,1029.4,,,AuditMLInspect,scaler fit on spatial train only
+regression,maize,RandomForestRegressor,spatial_block_6dist,test (n=3698),0.5298,1443.6,1093.7,,,06_02_DanhGiaKetQuaKhuyenNghi.txt,R2 drop 0.6603->0.5298 reveals spatial autocorrelation effect
+regression,peanut,LinearRegression,random_split_80_20,train (n=17855),0.1429,612.9,531.0,,,AuditMLInspect,"regParam=0.1, elasticNetParam=0.2, maxIter=50"
+regression,peanut,LinearRegression,random_split_80_20,test (n=4304),0.1385,613.7,532.7,,,04_04_HoiQuy_NangSuat.txt,target=peanut_potential_yield_kgha (FAO GAEZ v5)
+regression,peanut,LinearRegression,spatial_block_6dist,train (n=18461),0.1786,591.6,501.2,,,AuditMLInspect,6-district holdout excluded
+regression,peanut,LinearRegression,spatial_block_6dist,test (n=3698),-0.1218,737.1,667.3,,,AuditMLInspect,negative R2 confirms strong spatial non-linearity
+regression,peanut,RandomForestRegressor,random_split_80_20,train (n=17855),0.5228,457.3,341.9,,,AuditMLInspect,"numTrees=50, maxDepth=8, seed=42"
+regression,peanut,RandomForestRegressor,random_split_80_20,test (n=4304),0.4900,472.2,349.0,,,04_04 + 06_02,surrogate model for FAO GAEZ v5 potential yield
+regression,peanut,RandomForestRegressor,spatial_block_6dist,train (n=18461),0.5032,460.1,351.9,,,AuditMLInspect,scaler fit on spatial train only
+regression,peanut,RandomForestRegressor,spatial_block_6dist,test (n=3698),0.4420,519.9,393.3,,,06_02_DanhGiaKetQuaKhuyenNghi.txt,generalizes better than LR across held-out districts

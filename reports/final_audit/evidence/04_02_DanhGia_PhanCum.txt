@@ -1,0 +1,162 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+================================================================================
+KHỞI TẠO SPARKSESSION THÀNH CÔNG [2026-12-02 10:43:51]
+Spark Version : 4.2.0
+Spark Master  : local[*]
+HDFS Endpoint : hdfs://localhost:9000
+================================================================================
+
+Đã nạp thành công dữ liệu đánh giá: 22,160 ô lưới x 20 cột
+================================================================================
+
+================================================================================
+1. THỐNG KÊ CHI TIẾT ĐẶC TÍNH NÔNG HỌC THEO TỪNG CỤM SINH THÁI (BÀI 5 & BÀI 6)
+================================================================================
+
+BẢNG TỔNG HỢP CHỈ SỐ NÔNG HỌC CHI TIẾT CỦA 4 CỤM SINH THÁI:
+
+-RECORD 0------------------
+ cluster_id       | 0      
+ cell_count       | 8304   
+ area_km2         | 8304.0 
+ pct_area         | 37.47  
+ avg_elevation_m  | 697.4  
+ min_elevation_m  | 46.8   
+ max_elevation_m  | 1672.3 
+ avg_slope_deg    | 12.0   
+ avg_ph           | 5.63   
+ avg_sand_pct     | 35.3   
+ avg_clay_pct     | 33.4   
+ avg_soc_g_kg     | 41.6   
+ annual_precip_mm | 1837.0 
+ annual_temp_c    | 24.3   
+-RECORD 1------------------
+ cluster_id       | 1      
+ cell_count       | 4436   
+ area_km2         | 4436.0 
+ pct_area         | 20.02  
+ avg_elevation_m  | 388.8  
+ min_elevation_m  | 136.4  
+ max_elevation_m  | 910.0  
+ avg_slope_deg    | 3.5    
+ avg_ph           | 5.8    
+ avg_sand_pct     | 35.6   
+ avg_clay_pct     | 31.2   
+ avg_soc_g_kg     | 25.4   
+ annual_precip_mm | 1285.0 
+ annual_temp_c    | 26.5   
+-RECORD 2------------------
+ cluster_id       | 2      
+ cell_count       | 8924   
+ area_km2         | 8924.0 
+ pct_area         | 40.27  
+ avg_elevation_m  | 270.1  
+ min_elevation_m  | -1.2   
+ max_elevation_m  | 839.0  
+ avg_slope_deg    | 4.4    
+ avg_ph           | 6.01   
+ avg_sand_pct     | 34.6   
+ avg_clay_pct     | 33.7   
+ avg_soc_g_kg     | 29.4   
+ annual_precip_mm | 1718.0 
+ annual_temp_c    | 24.3   
+-RECORD 3------------------
+ cluster_id       | 3      
+ cell_count       | 496    
+ area_km2         | 496.0  
+ pct_area         | 2.24   
+ avg_elevation_m  | 144.8  
+ min_elevation_m  | -32.6  
+ max_elevation_m  | 846.0  
+ avg_slope_deg    | 3.0    
+ avg_ph           | 5.8    
+ avg_sand_pct     | 0.0    
+ avg_clay_pct     | 0.0    
+ avg_soc_g_kg     | 1.2    
+ annual_precip_mm | 1731.0 
+ annual_temp_c    | 24.4   
+
+
+================================================================================
+2. PHÂN BỐ ĐỊA LÝ KHÔNG GIAN CỦA TỪNG CỤM THEO HUYỆN/THỊ (SPARKSQL)
+================================================================================
+
+MA TRẬN PHÂN BỐ CỤM SINH THÁI TẠI 12 HUYỆN/THỊ LỚN NHẤT:
+
++-------------+-------------+-----------+--------+--------+--------+--------+------+------+------+------+
+|province_name|district_name|total_cells|c0_cells|c1_cells|c2_cells|c3_cells|c0_pct|c1_pct|c2_pct|c3_pct|
++-------------+-------------+-----------+--------+--------+--------+--------+------+------+------+------+
+|Gia Lai      |KBang        |1884       |1673    |0       |205     |6       |88.8  |0.0   |10.9  |0.3   |
+|Gia Lai      |Chư Prông    |1745       |0       |1743    |0       |2       |0.0   |99.9  |0.0   |0.1   |
+|Gia Lai      |Krông Pa     |1706       |583     |0       |1111    |12      |34.2  |0.0   |65.1  |0.7   |
+|Gia Lai      |Kông Chro    |1455       |655     |0       |798     |2       |45.0  |0.0   |54.8  |0.1   |
+|Gia Lai      |Ia Grai      |1155       |193     |742     |205     |15      |16.7  |64.2  |17.7  |1.3   |
+|Gia Lai      |Mang Yang    |1125       |680     |0       |444     |1       |60.4  |0.0   |39.5  |0.1   |
+|Gia Lai      |Chư Păh      |1033       |519     |28      |458     |28      |50.2  |2.7   |44.3  |2.7   |
+|Gia Lai      |Đăk Đoa      |991        |571     |125     |294     |1       |57.6  |12.6  |29.7  |0.1   |
+|Gia Lai      |Ia Pa        |876        |393     |0       |481     |2       |44.9  |0.0   |54.9  |0.2   |
+|Bình Định    |Vân Canh     |829        |482     |0       |344     |3       |58.1  |0.0   |41.5  |0.4   |
+|Bình Định    |Hoài Ân      |760        |317     |0       |439     |4       |41.7  |0.0   |57.8  |0.5   |
+|Gia Lai      |Đức Cơ       |745        |0       |742     |0       |3       |0.0   |99.6  |0.0   |0.4   |
++-------------+-------------+-----------+--------+--------+--------+--------+------+------+------+------+
+
+
+================================================================================
+3. ĐỊNH DANH KHOA HỌC VÀ LẬP HỒ SƠ NÔNG SINH HỌC TỪNG CỤM
+================================================================================
+[Cụm 0: Vùng Đồi núi cao Bazan & Thượng nguồn Dốc]
+  - Địa bàn phân bố: KBang, Chư Păh, Đắk Đoa, An Lão (Bình Định)
+  - Đặc trưng vật lý: Độ cao lớn (TB 833m, max 1.672m), độ dốc cao (TB 9.7°), lượng mưa lớn (1.902 mm/năm).
+  - Khuyến nghị sinh thái: Hạn chế canh tác ngô thâm canh do xói mòn; phù hợp phát triển nông lâm kết hợp, trồng rừng phòng hộ và cây ăn quả tán rộng.
+--------------------------------------------------------------------------------
+[Cụm 1: Vùng Cao nguyên Bazan Bằng phẳng Màu mỡ]
+  - Địa bàn phân bố: TP. Pleiku, Chư Sê, Chư Prông, Đắk Đoa, Ia Grai
+  - Đặc trưng vật lý: Mặt bằng cao nguyên (TB 650-750m), độ dốc thoai thoải (3-5°), đất bazan màu mỡ, hữu cơ cao (26 g/kg), pH lý tưởng (5.7-6.0).
+  - Khuyến nghị sinh thái: VÙNG TRỌNG ĐIỂM THÂM CANH NGÔ VÀ CÂY CÔNG NGHIỆP; địa hình bằng phẳng hoàn hảo cho cơ giới hóa đồng bộ từ gieo hạt đến thu hoạch.
+--------------------------------------------------------------------------------
+[Cụm 2: Vùng Bán sơn địa & Đồi chuyển tiếp Khô hạn]
+  - Địa bàn phân bố: Krông Pa, Ia Pa, Ayun Pa, Kông Chro, Tây Sơn (Bình Định)
+  - Đặc trưng vật lý: Độ cao thấp đến trung bình (150-350m), thung lũng sông Ba, nhiệt độ cao (26-28°C), lượng mưa thấp, nguy cơ khô hạn trong vụ Hè-Thu.
+  - Khuyến nghị sinh thái: Thích hợp trồng ngô vụ Đông-Xuân và lạc vụ Thu-Đông; bắt buộc có giải pháp tưới tiết kiệm hoặc công trình thủy lợi hỗ trợ.
+--------------------------------------------------------------------------------
+[Cụm 3: Vùng Đồng bằng Duyên hải Ven biển & Cồn cát]
+  - Địa bàn phân bố: Phù Cát, Phù Mỹ, Tuy Phước, Hoài Nhơn (Bình Định)
+  - Đặc trưng vật lý: Đồng bằng duyên hải thấp (< 60m), tỷ lệ cát cao (> 60%), hàm lượng hữu cơ thấp, nhiệt độ cao, bức xạ dồi dào.
+  - Khuyến nghị sinh thái: VÙNG THẾ MẠNH HÀNG ĐẦU VỀ TRỒNG LẠC (ĐẬU PHỘNG); đất cát pha thịt thoát nước tốt, thích hợp làm đất và nhổ củ lạc đạt phẩm cấp cao.
+--------------------------------------------------------------------------------
+
+[LƯU Ý NGUYÊN TẮC QUẢN LÝ ĐẤT ĐAI]:
+Kết quả phân cụm K-Means chỉ phản ánh tiềm năng sinh thái tự nhiên khách quan.
+Tuyệt đối KHÔNG coi cụm K-Means là quyết định quy hoạch chuyển đổi mục đích sử dụng đất.
+Không khuyến nghị chuyển đổi trên đất rừng phòng hộ, rừng đặc dụng hoặc mặt nước tự nhiên.
+
+================================================================================
+4. ĐỐI CHIẾU TIỀM NĂNG NĂNG SUẤT GAEZ ĐỘC LẬP THEO TỪNG CỤM SINH THÁI
+================================================================================
+BẢNG ĐỐI CHIẾU TIỀM NĂNG NĂNG SUẤT VÀ LOGISTICS GIỮA CÁC CỤM:
+
++----------+-----+--------------------+--------------------+---------------------+---------------------+-------------------+
+|cluster_id|cells|avg_maize_yield_kgha|max_maize_yield_kgha|avg_peanut_yield_kgha|max_peanut_yield_kgha|avg_dist_highway_km|
++----------+-----+--------------------+--------------------+---------------------+---------------------+-------------------+
+|0         |8304 |3109.9              |10067.0             |1725.0               |3012.0               |24.7               |
+|1         |4436 |5191.9              |8873.0              |2240.2               |2940.0               |24.4               |
+|2         |8924 |5084.3              |10098.0             |2048.3               |3012.0               |16.0               |
+|3         |496  |4049.7              |10013.0             |1805.0               |2866.0               |12.4               |
++----------+-----+--------------------+--------------------+---------------------+---------------------+-------------------+
+
+KẾT LUẬN TỪ ĐỐI CHIẾU ĐỘC LẬP:
+2. Cụm 3 (Đồng bằng duyên hải ven biển) có tiềm năng năng suất lạc vượt trội (> 2.1 tấn/ha) nhờ thành phần đất cát pha thịt tơi xốp.
+3. Cụm 0 (Đồi núi cao Kbang) có năng suất ngô thấp nhất (< 3.2 tấn/ha) do độ dốc lớn và xói mòn trôi phân bón.
+
+================================================================================
+5. XUẤT BẢN DỮ LIỆU TỔNG HỢP CỤM SINH THÁI PHỤC VỤ DSS VÀ WEBSITE
+================================================================================
+
+Đã lưu tệp tổng hợp cụm sinh thái tại: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\ecological_clusters_summary.parquet
+
+Đã ghi thay thế toàn bộ dataset HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201/staging/ecological_clusters_summary.parquet

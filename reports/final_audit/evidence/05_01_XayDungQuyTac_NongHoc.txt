@@ -1,0 +1,51 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+1. Ma trận đặc trưng: 22,160 ô lưới
+
+2. Chu kỳ thời vụ khí hậu: 156 kịch bản
+
++-------+--------------+-----------------------+----------+----------------------+------------------------------+
+|crop_id|criteria_group|parameter_name         |weight_pct|optimal_range_s1      |governing_standard            |
++-------+--------------+-----------------------+----------+----------------------+------------------------------+
+|maize  |Địa hình      |Độ dốc (Slope)         |17.5      |0 - 8°                |TCVN 8409:2010 Cấp I-II       |
+|maize  |Địa hình      |Độ cao (Elevation)     |7.5       |200 - 800m            |Phân tầng sinh thái Tây Nguyên|
+|maize  |Thổ nhưỡng    |Độ chua đất (pH)       |12.25     |5.5 - 7.0             |Giáo trình Cây Lương thực     |
+|maize  |Thổ nhưỡng    |Cơ cấu hạt (Sét & Cát) |14.0      |Sét 20-35%, Cát 20-50%|Đất đỏ bazan thịt pha sét     |
+|maize  |Thổ nhưỡng    |Chất hữu cơ (SOC)      |8.75      |> 20 g/kg             |Đánh giá phì nhiêu đất FAO    |
+|maize  |Khí hậu       |Tổng mưa chu kỳ 4 tháng|20.0      |550 - 850 mm          |Nhu cầu nước tưới ngô FAO     |
+|maize  |Khí hậu       |Nhiệt độ TB vụ         |20.0      |23 - 28°C             |Ngưỡng sinh lý cây ngô C4     |
+|peanut |Địa hình      |Độ dốc (Slope)         |17.5      |0 - 5°                |TCVN 8409:2010 Cấp I          |
+|peanut |Địa hình      |Độ cao (Elevation)     |7.5       |0 - 300m              |Sinh thái vùng đồi ven biển   |
+|peanut |Thổ nhưỡng    |Độ chua đất (pH)       |12.25     |5.8 - 6.8             |Nốt sần cố định đạm Rhizobium |
+|peanut |Thổ nhưỡng    |Cơ cấu hạt (Sát pha)   |14.0      |Cát 45-75%, Sét < 20% |Đất cát pha tơi xốp đâm tia   |
+|peanut |Thổ nhưỡng    |Chất hữu cơ (SOC)      |8.75      |> 15 g/kg             |Thổ nhưỡng cây họ đậu         |
+|peanut |Khí hậu       |Tổng mưa chu kỳ 4 tháng|20.0      |450 - 700 mm          |Nhu cầu nước cây lạc ICRISAT  |
+|peanut |Khí hậu       |Nhiệt độ TB vụ         |20.0      |24 - 30°C             |Cây ưa ấm nhiệt đới           |
++-------+--------------+-----------------------+----------+----------------------+------------------------------+
+
+
+Công thức tổng hợp chỉ số thích nghi đất đai & thời vụ (SI - Suitability Index):
+  SI_total = (0.25 * S_topography + 0.35 * S_soil + 0.40 * S_climate) - Risk_Penalty
+Phân hạng FAO: S1 (>=80), S2 (65-80), S3 (45-65), N (<45 hoặc vi phạm ràng buộc cứng).
+
++-----------+-------------+-------------+------------+---------+-------------+-------------------+-------------+--------------------+
+|grid_id    |district_name|province_name|sowing_month|slope_deg|soil_ph_clean|tot_cycle_precip_mm|si_maize_test|fao_class_maize_test|
++-----------+-------------+-------------+------------+---------+-------------+-------------------+-------------+--------------------+
+|GL1K_007000|Kông Chro    |Gia Lai      |5           |18.08    |5.73         |482.1              |78.2         |S2                  |
+|GL1K_007000|Kông Chro    |Gia Lai      |1           |18.08    |5.73         |134.3              |64.2         |S3                  |
+|GL1K_007001|Kông Chro    |Gia Lai      |5           |18.95    |5.63         |482.1              |77.3         |S2                  |
+|GL1K_007001|Kông Chro    |Gia Lai      |1           |18.95    |5.63         |134.3              |63.3         |S3                  |
+|GL1K_018000|KBang        |Gia Lai      |5           |20.09    |5.57         |480.2              |76.2         |S2                  |
+|GL1K_018000|KBang        |Gia Lai      |1           |20.09    |5.57         |156.6              |62.2         |S3                  |
+|GL1K_018001|KBang        |Gia Lai      |5           |3.3      |5.6          |480.2              |88.3         |S1                  |
+|GL1K_018001|KBang        |Gia Lai      |1           |3.3      |5.6          |156.6              |74.3         |S2                  |
+|GL1K_020000|Hoài Ân      |Bình Định    |5           |1.81     |6.1          |480.2              |88.3         |S1                  |
+|GL1K_020000|Hoài Ân      |Bình Định    |1           |1.81     |6.1          |156.6              |74.3         |S2                  |
++-----------+-------------+-------------+------------+---------+-------------+-------------------+-------------+--------------------+
+only showing top 10 rows
+
+Đã lưu tệp Parquet ma trận quy tắc: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\agronomic_rules_matrix.parquet

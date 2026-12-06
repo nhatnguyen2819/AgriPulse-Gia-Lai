@@ -1,0 +1,52 @@
+{
+  "N12E105": {
+    "file_name": "ESA_WorldCover_10m_2021_v200_N12E105_Map.tif",
+    "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N12E105_Map.tif",
+    "size_bytes": 93949064,
+    "sha256": "7efaf1fc1a94548a026b3eb9dc92a49c3f42dc85d7eebbe0fbe25a9a10050b4a",
+    "crs": "EPSG:4326",
+    "shape": [
+      36000,
+      36000
+    ],
+    "res": [
+      8.333333333333333e-05,
+      8.333333333333333e-05
+    ],
+    "bounds": [
+      105.0,
+      12.0,
+      108.0,
+      15.0
+    ],
+    "nodata": 0.0,
+    "reference_year": 2021,
+    "version": "v200",
+    "license": "CC BY 4.0"
+  },
+  "N12E108": {
+    "file_name": "ESA_WorldCover_10m_2021_v200_N12E108_Map.tif",
+    "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/ESA_WorldCover_10m_2021_v200_N12E108_Map.tif",
+    "size_bytes": 44490334,
+    "sha256": "7b83de2f5819999d1c22329606abc0237101eeb6701fcf0e7e2d9e2aeb196edc",
+    "crs": "EPSG:4326",
+    "shape": [
+      36000,
+      36000
+    ],
+    "res": [
+      8.333333333333333e-05,
+      8.333333333333333e-05
+    ],
+    "bounds": [
+      108.0,
+      12.0,
+      111.0,
+      15.0
+    ],
+    "nodata": 0.0,
+    "reference_year": 2021,
+    "version": "v200",
+    "license": "CC BY 4.0"
+  }
+}

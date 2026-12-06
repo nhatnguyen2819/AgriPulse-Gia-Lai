@@ -1,0 +1,146 @@
+[
+  {
+    "layer_name": "phh2o_0-5cm_mean",
+    "property": "phh2o",
+    "depth": "0-5cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 214395,
+    "sha256": "502d4a81e47ddefa8ae27921eb89f3279d4d669138bd8a2bf0733663cda18350",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\phh2o_0-5cm_mean.tif"
+  },
+  {
+    "layer_name": "phh2o_5-15cm_mean",
+    "property": "phh2o",
+    "depth": "5-15cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 213197,
+    "sha256": "a2e8f1e8d957280a1e17c11ef437d4c3b6a0bcf476a9a313ec898e74b5b5ec51",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\phh2o_5-15cm_mean.tif"
+  },
+  {
+    "layer_name": "sand_0-5cm_mean",
+    "property": "sand",
+    "depth": "0-5cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 494851,
+    "sha256": "60ea73b89995e617243b2c7d1a3e1602dbfb7f81dfc4ca19c2b3d28bbf3eef8e",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\sand_0-5cm_mean.tif"
+  },
+  {
+    "layer_name": "sand_5-15cm_mean",
+    "property": "sand",
+    "depth": "5-15cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 493468,
+    "sha256": "2604b02ea727dc159f6a76993e64b16c195947351f1838465e7a9549ce380525",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\sand_5-15cm_mean.tif"
+  },
+  {
+    "layer_name": "clay_0-5cm_mean",
+    "property": "clay",
+    "depth": "0-5cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 522804,
+    "sha256": "e3b37c5bcbb256a68afd834f5181a15210b632a7b155003945e625186b13e257",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\clay_0-5cm_mean.tif"
+  },
+  {
+    "layer_name": "clay_5-15cm_mean",
+    "property": "clay",
+    "depth": "5-15cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 523248,
+    "sha256": "bc91cb8a77ffd6004e4a45d20974dd27eb6843e736231afd47135f51ec690756",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\clay_5-15cm_mean.tif"
+  },
+  {
+    "layer_name": "silt_0-5cm_mean",
+    "property": "silt",
+    "depth": "0-5cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 513128,
+    "sha256": "38cc128d10a5bab6e60bd9b0acde79592792568e1f25ce1904c50fc4518bcc4c",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\silt_0-5cm_mean.tif"
+  },
+  {
+    "layer_name": "silt_5-15cm_mean",
+    "property": "silt",
+    "depth": "5-15cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 512809,
+    "sha256": "b1d6317855afdbe070c8a59d4774f9f163e801d31e8683293c685ea1a856fde2",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\silt_5-15cm_mean.tif"
+  },
+  {
+    "layer_name": "soc_0-5cm_mean",
+    "property": "soc",
+    "depth": "0-5cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 673601,
+    "sha256": "abedc7fddd62aa2cdf1c7a97c654986bbadb07f8fc88be11bd8e3f310e1b1ffc",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\soc_0-5cm_mean.tif"
+  },
+  {
+    "layer_name": "soc_5-15cm_mean",
+    "property": "soc",
+    "depth": "5-15cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 652083,
+    "sha256": "c32b87233c94d261379712e608326fde16d7155d16d81f516800f75ffdc2c7ea",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\soc_5-15cm_mean.tif"
+  },
+  {
+    "layer_name": "bdod_0-5cm_mean",
+    "property": "bdod",
+    "depth": "0-5cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 352407,
+    "sha256": "c66aea3f95ad32d17eeff8e5f74f7aa68b8102ceccb15d490a840810ae3219f0",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\bdod_0-5cm_mean.tif"
+  },
+  {
+    "layer_name": "bdod_5-15cm_mean",
+    "property": "bdod",
+    "depth": "5-15cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 345255,
+    "sha256": "083cc2a99c37496c4e4840ea30348e64d0fa60271560418d37f4722645be88a6",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\bdod_5-15cm_mean.tif"
+  },
+  {
+    "layer_name": "cec_0-5cm_mean",
+    "property": "cec",
+    "depth": "0-5cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 471820,
+    "sha256": "9e3de1f6159e30a61c051f39b58f5d6285b0be66ce8743b5dd45d9065f9a63ba",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\cec_0-5cm_mean.tif"
+  },
+  {
+    "layer_name": "cec_5-15cm_mean",
+    "property": "cec",
+    "depth": "5-15cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 465950,
+    "sha256": "153205152eb77b013b0b1164c3be6160867867f49935efb0ed5c5f140f38339e",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\cec_5-15cm_mean.tif"
+  },
+  {
+    "layer_name": "nitrogen_0-5cm_mean",
+    "property": "nitrogen",
+    "depth": "0-5cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 602026,
+    "sha256": "db3173b142e290123e27f7598a68973e73c84aa9a03623b33a0f963be9e45721",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\nitrogen_0-5cm_mean.tif"
+  },
+  {
+    "layer_name": "nitrogen_5-15cm_mean",
+    "property": "nitrogen",
+    "depth": "5-15cm",
+    "status": "CACHED_LOCAL",
+    "size_bytes": 570238,
+    "sha256": "abebbb8d360a9db577a0e0736c116367c700cdf2b763c6aa548b7230478ed7f0",
+    "file_path": "..\\..\\data\\raw\\soilgrids\\nitrogen_5-15cm_mean.tif"
+  }
+]

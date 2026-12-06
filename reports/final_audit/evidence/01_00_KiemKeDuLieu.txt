@@ -1,0 +1,264 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+PySpark Version: 4.2.0
+Spark Context Master: local[*]
+Python Executable: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+
+=== SCHEMA KHÍ HẬU NASA POWER ===
+root
+ |-- climate_cell_id: string (nullable = true)
+ |-- year_month: integer (nullable = true)
+ |-- year: integer (nullable = true)
+ |-- month: integer (nullable = true)
+ |-- source_latitude: double (nullable = true)
+ |-- source_longitude: double (nullable = true)
+ |-- T2M: double (nullable = true)
+ |-- T2M_MAX: double (nullable = true)
+ |-- T2M_MIN: double (nullable = true)
+ |-- PRECTOTCORR: double (nullable = true)
+ |-- RH2M: double (nullable = true)
+ |-- WS10M: double (nullable = true)
+ |-- ALLSKY_SFC_SW_DWN: double (nullable = true)
+
+
+Count of rows: 3276
+Số thuộc tính: 13
+
++----------------------------+----------+----+-----+---------------+----------------+-----+-------+-------+-----------+-----+-----+-----------------+
+|climate_cell_id             |year_month|year|month|source_latitude|source_longitude|T2M  |T2M_MAX|T2M_MIN|PRECTOTCORR|RH2M |WS10M|ALLSKY_SFC_SW_DWN|
++----------------------------+----------+----+-----+---------------+----------------+-----+-------+-------+-----------+-----+-----+-----------------+
+|NASA_MERRA2_12.7500_108.4380|200501    |2005|1    |12.75          |108.438         |20.99|34.17  |13.96  |0.07       |76.44|2.7  |17.81            |
+|NASA_MERRA2_12.7500_108.4380|200502    |2005|2    |12.75          |108.438         |24.16|37.78  |16.53  |0.11       |71.43|2.55 |20.16            |
+|NASA_MERRA2_12.7500_108.4380|200503    |2005|3    |12.75          |108.438         |23.97|37.23  |14.78  |1.56       |72.59|2.9  |20.68            |
+|NASA_MERRA2_12.7500_108.4380|200504    |2005|4    |12.75          |108.438         |26.97|38.7   |19.07  |0.21       |66.39|2.5  |21.78            |
+|NASA_MERRA2_12.7500_108.4380|200505    |2005|5    |12.75          |108.438         |29.21|40.16  |20.7   |0.56       |62.7 |1.59 |20.39            |
++----------------------------+----------+----+-----+---------------+----------------+-----+-------+-------+-----------+-----+-----+-----------------+
+only showing top 5 rows
+
++-------------------+-----------+------------+------------+
+|so_diem_luoi_merra2|nam_bat_dau|nam_ket_thuc|tong_ban_ghi|
++-------------------+-----------+------------+------------+
+|                 13|       2005|        2025|        3276|
++-------------------+-----------+------------+------------+
+
+Số lượng giá trị null hoặc mã thiếu (-999.0):
+
++---+-------+-------+-----------+----+-----+-----------------+
+|T2M|T2M_MAX|T2M_MIN|PRECTOTCORR|RH2M|WS10M|ALLSKY_SFC_SW_DWN|
++---+-------+-------+-----------+----+-----+-----------------+
+|  0|      0|      0|          0|   0|    0|                0|
++---+-------+-------+-----------+----+-----+-----------------+
+
+
+Python Executable: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Python Version: 3.13.15 (tags/v3.13.15:4061bc4, Aug  5 2026, 13:05:39) [MSC v.1944 64 bit (AMD64)]
+Python Architecture: 64 bit AMD64
+Pyogrio: 0.13.0 | GDAL: 3.12.4
+Driver GPKG: raw
+Driver GeoJSON: raw
+=== CÁC LỚP TRONG GPKG ===
+Layer: GiaLai_Boundary_UTM49N, Shape Type: MultiPolygon
+Layer: Grid_1km_UTM49N, Shape Type: MultiPolygon
+Layer: DonViCu_ADM2_UTM49N, Shape Type: MultiPolygon
+
+Ranh giới tỉnh: EPSG:32649 | Thuộc tính: [{'province_name': 'Gia Lai', 'province_name_en': 'Gia Lai', 'source': 'GADM 4.1; union of former Bình Định and former Gia Lai', 'source_units': 'Bình Định; Gia Lai'}]
+
+
+Mẫu lưới UTM49N: ['grid_id', 'cell_x_m', 'cell_y_m', 'cell_size_m', 'cell_area_km2', 'intersect_area_km2', 'coverage_ratio', 'is_boundary_cell', 'centroid_lon', 'centroid_lat', 'point_lon', 'point_lat', 'geometry'] | CRS: EPSG:32649
+
+Tổng số ô lưới trong grid.geojson: 22,160 ô
+Hệ tọa độ GeoJSON: EPSG:4326
+Số dòng/cột: (22160, 6)
+Kiểu hình học: {'MultiPolygon': 22160}
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\sql\pandas\conversion.py:659: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\sql\pandas\conversion.py:936: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+root
+ |-- grid_id: string (nullable = true)
+ |-- centroid_lon: double (nullable = true)
+ |-- centroid_lat: double (nullable = true)
+ |-- coverage_ratio: double (nullable = true)
+ |-- is_boundary_cell: boolean (nullable = true)
+
++-----------+------------------+------------------+--------------------+----------------+
+|    grid_id|      centroid_lon|      centroid_lat|      coverage_ratio|is_boundary_cell|
++-----------+------------------+------------------+--------------------+----------------+
+|GL1K_000001|108.67589872620074|12.997020594983136|0.016925779243377286|            true|
+|GL1K_000002|108.67774609569561|12.997191929487107| 0.01257618479655354|            true|
+|GL1K_000003|108.64863546024273| 13.00572564611987|0.010489424741807694|            true|
+|GL1K_000004|108.65457255877209|13.003362249945011|  0.5732383565710177|            true|
+|GL1K_000005|108.66179389014374|13.003660972522765|  0.5014949438724774|            true|
++-----------+------------------+------------------+--------------------+----------------+
+only showing top 5 rows
+
++----------------+-----+
+|is_boundary_cell|count|
++----------------+-----+
+|            true| 1090|
+|           false|21070|
++----------------+-----+
+
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\sql\pandas\conversion.py:659: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\sql\pandas\conversion.py:936: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+=== SCHEMA GÁN LƯỚI - KHÍ HẬU ===
+root
+ |-- grid_id: string (nullable = true)
+ |-- climate_cell_id: string (nullable = true)
+ |-- distance_m: double (nullable = true)
+
+Count of rows: 22160
+
++-----------+--------------------+------------------+
+|    grid_id|     climate_cell_id|        distance_m|
++-----------+--------------------+------------------+
+|GL1K_000001|NASA_MERRA2_12.75...|37618.290146370986|
+|GL1K_000002|NASA_MERRA2_12.75...|37733.350573487696|
+|GL1K_000003|NASA_MERRA2_13.25...| 35427.05773411461|
+|GL1K_000004|NASA_MERRA2_13.25...| 36296.29727068263|
+|GL1K_000005|NASA_MERRA2_13.25...|36571.763478824345|
++-----------+--------------------+------------------+
+only showing top 5 rows
+
++------------------+------------------+------------------+
+|khoang_cach_min_km| khoang_cach_tb_km|khoang_cach_max_km|
++------------------+------------------+------------------+
+|0.3212920829346986|23.143382645218775|  43.5886629069195|
++------------------+------------------+------------------+
+
+
+Các sheets trong file ma trận đặc trưng: ['AgriPulse_Grid_Features', 'QA_Report', 'Data_Dictionary_Notes']
+Tổng số thuộc tính đặc trưng tích hợp: 174 cột
+15 thuộc tính đầu tiên: ['grid_id', 'phh2o_0_5cm_pH', 'phh2o_5_15cm_pH', 'nitrogen_0_5cm_g_kg', 'nitrogen_5_15cm_g_kg', 'soc_0_5cm_g_kg', 'soc_5_15cm_g_kg', 'sand_0_5cm_pct', 'sand_5_15cm_pct', 'silt_0_5cm_pct', 'silt_5_15cm_pct', 'clay_0_5cm_pct', 'clay_5_15cm_pct', 'cec_0_5cm_cmolc_kg', 'cec_5_15cm_cmolc_kg']
+Cấu trúc bảng đặc trưng mẫu:
+
++-----------+--------------+---------------+-------------------+--------------------+--------------+---------------+--------------+
+|    grid_id|phh2o_0_5cm_pH|phh2o_5_15cm_pH|nitrogen_0_5cm_g_kg|nitrogen_5_15cm_g_kg|soc_0_5cm_g_kg|soc_5_15cm_g_kg|sand_0_5cm_pct|
++-----------+--------------+---------------+-------------------+--------------------+--------------+---------------+--------------+
+|GL1K_000001|          NULL|           NULL|               NULL|                NULL|          NULL|           NULL|          NULL|
+|GL1K_000002|          NULL|           NULL|               NULL|                NULL|          NULL|           NULL|          NULL|
+|GL1K_000003|          NULL|           NULL|               NULL|                NULL|          NULL|           NULL|          NULL|
+|GL1K_000004|           5.8|            5.8|                3.3|                1.99|          40.0|           31.3|          39.0|
+|GL1K_000005|           5.8|            5.8|               3.33|                2.03|          37.6|           26.8|          38.1|
++-----------+--------------+---------------+-------------------+--------------------+--------------+---------------+--------------+
+only showing top 5 rows
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\sql\pandas\conversion.py:659: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\sql\pandas\conversion.py:936: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+--- Đọc kết quả đánh giá Ngô (Maize) ---
+
+Count of maize rows: 265920
+Số thuộc tính: 40
++-----------+------------+---------------------+-----------------------+--------------------------+-----------------+------------------+
+|    grid_id|sowing_month|growth_month_sequence|climate_window_complete|climate_source_distance_km|     t2m_mean_4mo|  t2m_max_mean_4mo|
++-----------+------------+---------------------+-----------------------+--------------------------+-----------------+------------------+
+|GL1K_000001|           1|          01-02-03-04|                   true|         37.61829014637099|23.15571428571429|33.194404761904764|
+|GL1K_000001|           2|          02-03-04-05|                   true|         37.61829014637099|24.71964285714286|  34.9652380952381|
+|GL1K_000001|           3|          03-04-05-06|                   true|         37.61829014637099|25.91916666666667| 35.61690476190476|
++-----------+------------+---------------------+-----------------------+--------------------------+-----------------+------------------+
+only showing top 3 rows
+--- Đọc kết quả đánh giá Lạc (Peanut) ---
+
+Count of peanut rows: 265920
+Số thuộc tính: 47
++-----------+------------+---------------------+-----------------------+--------------------------+-----------------+------------------+
+|    grid_id|sowing_month|growth_month_sequence|climate_window_complete|climate_source_distance_km|     t2m_mean_4mo|  t2m_max_mean_4mo|
++-----------+------------+---------------------+-----------------------+--------------------------+-----------------+------------------+
+|GL1K_000001|           1|          01-02-03-04|                   true|         37.61829014637099|23.15571428571429|33.194404761904764|
+|GL1K_000001|           2|          02-03-04-05|                   true|         37.61829014637099|24.71964285714286|  34.9652380952381|
+|GL1K_000001|           3|          03-04-05-06|                   true|         37.61829014637099|25.91916666666667| 35.61690476190476|
++-----------+------------+---------------------+-----------------------+--------------------------+-----------------+------------------+
+only showing top 3 rows
+
+--- Bảng tổng hợp mức độ phù hợp theo tháng gieo ---
++-----------+------------+----------+----+-----+-----+-----+-------+
+|crop       |sowing_month|grid_cells|S1  |S2   |S3   |N    |missing|
++-----------+------------+----------+----+-----+-----+-----+-------+
+|Ngô lấy hạt|1           |22160     |0   |293  |16947|4899 |21     |
+|Ngô lấy hạt|2           |22160     |0   |3313 |18323|503  |21     |
+|Ngô lấy hạt|3           |22160     |0   |15082|6554 |503  |21     |
+|Ngô lấy hạt|4           |22160     |4660|10581|6395 |503  |21     |
+|Ngô lấy hạt|5           |22160     |0   |6457 |15075|607  |21     |
+|Ngô lấy hạt|6           |22160     |0   |0    |2    |22137|21     |
+|Ngô lấy hạt|7           |22160     |0   |0    |0    |22139|21     |
+|Ngô lấy hạt|8           |22160     |0   |0    |0    |22139|21     |
+|Ngô lấy hạt|9           |22160     |0   |104  |0    |22035|21     |
+|Ngô lấy hạt|10          |22160     |0   |4235 |161  |17743|21     |
+|Ngô lấy hạt|11          |22160     |0   |5210 |12181|4748 |21     |
+|Ngô lấy hạt|12          |22160     |0   |7802 |13730|607  |21     |
+|Lạc lấy củ |1           |22160     |0   |0    |0    |22139|21     |
+|Lạc lấy củ |2           |22160     |0   |0    |0    |22139|21     |
+|Lạc lấy củ |3           |22160     |0   |0    |0    |22139|21     |
+|Lạc lấy củ |4           |22160     |0   |0    |15241|6898 |21     |
+|Lạc lấy củ |5           |22160     |0   |0    |15241|6898 |21     |
+|Lạc lấy củ |6           |22160     |0   |0    |0    |22139|21     |
+|Lạc lấy củ |7           |22160     |0   |72   |785  |21282|21     |
+|Lạc lấy củ |8           |22160     |0   |790  |3445 |17904|21     |
+|Lạc lấy củ |9           |22160     |0   |8453 |6495 |7191 |21     |
+|Lạc lấy củ |10          |22160     |0   |2036 |9074 |11029|21     |
+|Lạc lấy củ |11          |22160     |0   |0    |293  |21846|21     |
+|Lạc lấy củ |12          |22160     |0   |0    |293  |21846|21     |
++-----------+------------+----------+----+-----+-----+-----+-------+
+
+
+=== CHỈ SỐ KPI TỔNG THỂ (summary.json) ===
+  grid_count: 22160
+  soil_complete: 21252
+  slope_mean_deg: 10.42
+  climate_source_distance_km_mean: 23.14
+  climate_source_distance_km_max: 43.59
+  maize_classified_pct: 99.91
+  peanut_classified_pct: 99.91
+  climate_points: 13
+  period: 2005–2025 climatology
+
+
+Tổng số ô lưới cache trong details.json.gz: 22,160 ô
+Cấu trúc bản ghi mẫu cho ô GL1K_000001:
+{
+  "elevation_mean_m": 126.0290730794271,
+  "slope_mean_deg": 11.86737442016602,
+  "soil_data_complete": false,
+  "soilgrids_valid_layer_count": 0.0,
+  "climate_source_distance_km": 37.61829014637099,
+  "coverage_ratio": 0.0169257792433772,
+  "phh2o_0_5cm_pH": null,
+  "phh2o_5_15cm_pH": null,
+  "nitrogen_0_5cm_g_kg": null,
+  "soc_0_5cm_g_kg": null,
+  "cec_0_5cm_cmolc_kg": null,
+  "sand_0_5cm_pct": null,
+  "silt_0_5cm_pct": null,
+  "clay_0_5cm_pct": null,
+  "t2m_mean_4mo": 23.15571428571429,
+  "
+...
+
+=== BÁO CÁO KIỂM KÊ 10 TỆP DỮ LIỆU ĐỐI CHỨNG ===
+                                              Ten_Tep               Phan_Loai  Dung_Luong_MB  So_Dong  So_Cot
+                          Climate_Data_NASA_POWER.csv   Dữ liệu quan trắc gốc           0.30     3276      13
+                        Grid_Climate_Assignment .xlsx      Dữ liệu trung gian           0.73    22160       3
+                                  GiaLai_GIS_1km.gpkg      Dữ liệu trung gian           6.74    22160       3
+                                         grid.geojson      Dữ liệu trung gian          10.25    22160       5
+AgriPulse_Grid_Features_Terrain_Climate_Soil_1km.xlsx      Dữ liệu trung gian          19.22    22160     174
+                      AgriPulse_Maize_Demo_1km_v2.csv Dữ liệu kết quả mô hình         123.25   265920      40
+                     AgriPulse_Peanut_Demo_1km_v2.csv Dữ liệu kết quả mô hình          90.72   265920      47
+                              Suitability_Summary.csv Dữ liệu kết quả mô hình           0.00       24       8
+                                         summary.json Dữ liệu kết quả mô hình           0.00        1       9
+                                      details.json.gz Dữ liệu kết quả mô hình           1.66    22160       4
+
+Đã xuất báo cáo CSV: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\reports\bao_cao_kiem_ke_du_lieu_thuc_te.csv
+Đã xuất báo cáo Markdown: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\reports\bao_cao_kiem_ke_du_lieu_thuc_te.md

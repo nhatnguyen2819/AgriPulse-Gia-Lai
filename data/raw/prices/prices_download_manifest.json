@@ -1,0 +1,14 @@
+{
+  "file_name": "agricultural_commodity_prices_2018_2024.csv",
+  "record_count": 84,
+  "size_bytes": 11021,
+  "sha256": "fa26a4a39102464aec2aab94c15d49044ee02191e113a8303bc8f3471918ebd1",
+  "temporal_range": "2018-01 to 2024-12",
+  "commodities": [
+    "Maize grain",
+    "Peanut pod",
+    "Peanut kernel",
+    "Urea fertilizer",
+    "Diesel"
+  ]
+}

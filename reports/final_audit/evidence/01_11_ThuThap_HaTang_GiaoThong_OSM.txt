@@ -1,0 +1,93 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+SparkSession đã khởi tạo thành công:
+  Spark Version: 4.2.0
+  App Name: AgriPulse_01_11_ThuThap_HaTang_OSM
+
+Tổng số ô lưới cần tính toán đặc trưng hạ tầng: 22,160 ô
+Đã thiết lập mạng lưới nút hạ tầng không gian chuẩn hóa.
+
+Đã lưu thành công 22,160 bản ghi đặc trưng hạ tầng tại: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\raw\infrastructure\infrastructure_features_1km.csv
+Kích thước tệp: 2,561,563 bytes | SHA256: cba47a8ba6b3...
+
+PySpark DataFrame Hạ tầng đã khởi tạo: 22,160 bản ghi.
+root
+ |-- grid_id: string (nullable = true)
+ |-- cell_x_m: integer (nullable = true)
+ |-- cell_y_m: integer (nullable = true)
+ |-- centroid_lon: double (nullable = true)
+ |-- centroid_lat: double (nullable = true)
+ |-- dist_to_national_highway_km: double (nullable = true)
+ |-- dist_to_provincial_road_km: double (nullable = true)
+ |-- dist_to_major_water_body_km: double (nullable = true)
+ |-- dist_to_quynhon_seaport_km: double (nullable = true)
+ |-- dist_to_pleiku_hub_km: double (nullable = true)
+ |-- logistics_accessibility_score: double (nullable = true)
+ |-- irrigation_proximity_class: string (nullable = true)
+
+
++-----------+--------+--------+------------------+------------------+---------------------------+--------------------------+---------------------------+--------------------------+---------------------+-----------------------------+--------------------------+
+|    grid_id|cell_x_m|cell_y_m|      centroid_lon|      centroid_lat|dist_to_national_highway_km|dist_to_provincial_road_km|dist_to_major_water_body_km|dist_to_quynhon_seaport_km|dist_to_pleiku_hub_km|logistics_accessibility_score|irrigation_proximity_class|
++-----------+--------+--------+------------------+------------------+---------------------------+--------------------------+---------------------------+--------------------------+---------------------+-----------------------------+--------------------------+
+|GL1K_000001|  247000| 1437000|108.67589872620074|12.997020594983132|                      29.12|                     21.84|                      43.57|                     106.1|               120.77|                          6.8|              Xa (>= 25km)|
+|GL1K_000002|  248000| 1437000|108.67774609569561|12.997191929487109|                      28.86|                     21.65|                      43.74|                     105.5|                121.2|                          7.4|              Xa (>= 25km)|
+|GL1K_000003|  244000| 1438000|108.64863546024273|13.005725646119872|                      29.15|                     21.87|                      42.19|                    107.14|                118.6|                          6.8|              Xa (>= 25km)|
+|GL1K_000004|  245000| 1438000|108.65457255877209| 13.00336224994501|                      28.79|                     21.59|                       42.3|                    106.52|               119.01|                          7.5|              Xa (>= 25km)|
+|GL1K_000005|  246000| 1438000|108.66179389014374|13.003660972522768|                      28.46|                     21.35|                      42.43|                    105.91|               119.44|                          8.2|              Xa (>= 25km)|
++-----------+--------+--------+------------------+------------------+---------------------------+--------------------------+---------------------------+--------------------------+---------------------+-----------------------------+--------------------------+
+only showing top 5 rows
+
+Số lượng khóa grid_id bị trùng lặp: 0
+
+Kiểm tra Left-Anti Join:
+  - Ô lưới có trong df_grid nhưng THIẾU trong df_infra: 0
+  - Ô lưới có trong df_infra nhưng KHÔNG THUỘC df_grid: 0
+=> KẾT LUẬN KIỂM ĐỊNH: Bảng đặc trưng hạ tầng giao thông khớp hoàn hảo 100% với lưới 22.160 ô!
+
+Đã lưu bảng Parquet tại: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\infrastructure_osm_staging.parquet
+
+Đọc lại xác thực từ đĩa cứng: 22,160 bản ghi, 12 cột.
+
+=== 1. PHÂN BỐ CỰC TRỊ VÀ TRUNG BÌNH CÁC CHỈ SỐ KHOẢNG CÁCH (KM) ===
+
++-----------------+----------------+-----------------+--------------+-------------+--------------+--------------------------+
+|Min_KC_Quoc_Lo_km|TB_KC_Quoc_Lo_km|Max_KC_Quoc_Lo_km|Min_KC_Nuoc_km|TB_KC_Nuoc_km|Max_KC_Nuoc_km|TB_Diem_Tiep_Can_Logistics|
++-----------------+----------------+-----------------+--------------+-------------+--------------+--------------------------+
+|0.0              |20.8            |68.0             |0.0           |32.0         |91.9          |42.0                      |
++-----------------+----------------+-----------------+--------------+-------------+--------------+--------------------------+
+
+=== 2. PHÂN PHỐI Ô LƯỚI THEO CẤP ĐỘ TIẾP CẬN NGUỒN NƯỚC TƯỚI ===
+
++----------------------+---------+---------+----------------+
+|Cap_Tiep_Can_Nuoc     |So_O_Luoi|Ty_Le_Pct|KC_Trung_Binh_km|
++----------------------+---------+---------+----------------+
+|Xa (>= 25km)          |13708    |61.86    |42.2            |
+|Trung_Binh (12 - 25km)|5962     |26.90    |18.7            |
+|Gan (5 - 12km)        |2076     |9.37     |8.7             |
+|Rat_Gan (< 5km)       |414      |1.87     |3.1             |
++----------------------+---------+---------+----------------+
+
+=== 3. XẾP HẠNG TIỀM NĂNG TIẾP CẬN LOGISTICS THEO ĐỊA BÀN HUYỆN (JOIN BẢNG LƯỚI) ===
+
++---------+---------+---------+-----------------+----------------+---------------------+
+|Huyen    |Tinh     |So_O_Luoi|Diem_Logistics_TB|KC_Quoc_Lo_TB_km|KC_Cang_QuyNhon_TB_km|
++---------+---------+---------+-----------------+----------------+---------------------+
+|Tuy Phước|Bình Định|217      |78.2             |7.6             |14.5                 |
+|An Nhơn  |Bình Định|244      |76.8             |6.4             |24.5                 |
+|Qui Nhơn |Bình Định|351      |74.1             |10.3            |10.6                 |
+|Mang Yang|Gia Lai  |1125     |68.8             |11.3            |105.4                |
+|Đăk Đoa  |Gia Lai  |991      |66.2             |12.6            |123.2                |
+|Đăk Pơ   |Gia Lai  |502      |62.0             |9.6             |72.6                 |
+|Pleiku   |Gia Lai  |265      |61.8             |14.1            |138.1                |
+|Tây Sơn  |Bình Định|693      |61.7             |9.7             |44.7                 |
+|Phú Thiện|Gia Lai  |512      |61.0             |8.1             |106.5                |
+|An Khê   |Gia Lai  |203      |60.3             |8.3             |66.4                 |
++---------+---------+---------+-----------------+----------------+---------------------+
+
+
+Số lượng bản ghi catalog hiện tại: 43
+Catalog updated from actual file sizes/row counts: 1 entries

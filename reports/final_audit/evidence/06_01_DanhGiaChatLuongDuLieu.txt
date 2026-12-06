@@ -1,0 +1,45 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+Spark Version: 4.2.0 | Master: local[*]
+
+Tổng số notebook 5 giai đoạn đầu: 29
+Tổng số Code Cell đã thực thi: 191/193
+Tổng số lỗi phát hiện: 0
+
+Nguồn đọc Gold Matrix: HDFS (hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201/processed/agripulse_feature_matrix_1km.parquet)
+
+Số ô lưới: 22,160 | Số thuộc tính: 47
+
+=== KIỂM TRA NHẤT QUÁN FAO GAEZ v4 vs v5 ===
+Metadata config/sources.json : FAO/IIASA Global Agro-Ecological Zones (GAEZ v5 - AgERA5 Historical Baseline)
+Số tệp GeoTIFF thực tải GAEZ : 12
+Phiên bản tệp thực tải       : GAEZ-V5.RES05-SXX.HP0120.AGERA5.HIST.MZE.HRLM.tif
+Nguồn khí hậu nền GAEZ v5    : AGERA5 HP0120
+
+Phân bố cấp thích nghi GAEZ v5 (Ngô nước trời):
+
++---------------------+-----+
+|mze_fao_class_rainfed|count|
++---------------------+-----+
+|                    N|  275|
+|                   S2| 5033|
+|                   S3|16852|
++---------------------+-----+
+
+Cảnh báo đối soát: Metadata ban đầu của đề tài ghi GAEZ v4, trong khi pipeline Giai đoạn 1 đã tải bản nâng cấp GAEZ v5 (AgERA5 2001-2020). Cần ghi chú rõ phiên bản GAEZ v5 trên website và báo cáo.
+
++-----------+------------------+------------------+-------------------+----------+----------+------------+------------+-------------------+-------------------+---------------+---------------+---------------+
+|total_cells|elev_imputed_cells|soil_imputed_cells|ph_winsorized_cells|ph_raw_min|ph_raw_max|ph_clean_min|ph_clean_max|avg_climate_dist_km|max_climate_dist_km|min_reliability|avg_reliability|max_reliability|
++-----------+------------------+------------------+-------------------+----------+----------+------------+------------+-------------------+-------------------+---------------+---------------+---------------+
+|22160      |21                |496               |77                 |5.2       |6.7       |5.2         |6.56        |23.14              |43.59              |0.25           |0.9939         |1.0            |
++-----------+------------------+------------------+-------------------+----------+----------+------------+------------+-------------------+-------------------+---------------+---------------+---------------+
+
+
+Ô độ cao < 0m (mặt nước/trũng ven biển): 38
+Ô GAEZ v5 NoData/Nước (suit_class null): 48
+Ô độ dốc > 25° (ràng buộc cứng N):       157
+Đã lưu audit_data_quality_summary.json thành công.

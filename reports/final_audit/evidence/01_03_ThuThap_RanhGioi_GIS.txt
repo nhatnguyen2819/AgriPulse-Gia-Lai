@@ -1,0 +1,128 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+=== THÔNG TIN KHỞI TẠO HỆ THỐNG SPARK ===
+Apache Spark Version: 4.2.0
+Spark Master Node:    local[*]
+Application ID:       local-1796180215038
+Hadoop Home:          D:\hadoop
+
+=== DANH SÁCH CÁC LỚP TRONG GPKG HIỆN HỮU ===
+  - Lớp 'GiaLai_Boundary_UTM49N': Kiểu hình học MultiPolygon
+  - Lớp 'Grid_1km_UTM49N': Kiểu hình học MultiPolygon
+  - Lớp 'DonViCu_ADM2_UTM49N': Kiểu hình học MultiPolygon
+
+
+=== THÔNG SỐ LỚP ĐƠN VỊ CẤP HUYỆN (DonViCu_ADM2_UTM49N) ===
+- Số lượng đơn vị hành chính: 28
+- Hệ tọa độ (CRS):            EPSG:32649
+- Tính hợp lệ topo (is_valid): True
+- Các tỉnh thành cấu thành:    {'Gia Lai': 17, 'Bình Định': 11}
+
+=== THÔNG SỐ LỚP RANH GIỚI HỢP NHẤT TOÀN TỈNH (GiaLai_Boundary_UTM49N) ===
+- Số lượng đa giác:           1
+- Hệ tọa độ (CRS):            EPSG:32649
+- Tổng diện tích (km²):       21,605.11 km²
+- Bounding Box (UTM 49N):     [ 116225.21814775 1437891.8308915   323744.84191779 1626491.85237488]
+
+Nguồn hiện dùng: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\reference\GiaLai_GIS_1km.gpkg
+Lớp hành chính: 28 | CRS: EPSG:32649
+geoBoundaries API là nguồn đối chiếu tùy chọn; lần tái lập này sử dụng GeoPackage đã thu thập, chưa kiểm tra phiên bản API hiện tại.
+
+=== THỐNG KÊ DIỆN TÍCH VÀ PHẠM VI KHÔNG GIAN HỢP NHẤT ===
+- Tổng diện tích tính toán:   21,605.11 km²
+- Diện tích đối chứng gốc:    21,605.11 km²
+- Chênh lệch diện tích:       0.0036 km² (0.0000%)
+- Bounding Box WGS84: Kinh độ [107.4514E -> 109.3709E], Vĩ độ [12.9964N -> 14.7029N]
+
+Đang ghi các tệp vector ranh giới sạch...
+
+Đã lưu thành công:
+  1. gialai_binhdinh_boundary_utm49n.gpkg (128.0 KB)
+  2. gialai_binhdinh_boundary_wgs84.geojson (93.2 KB)
+  3. gialai_binhdinh_districts_utm49n.gpkg (284.0 KB)
+  4. gialai_binhdinh_districts_wgs84.geojson (458.1 KB)
+
+=== CẤU TRÚC SCHEMA BẢNG THUỘC TÍNH HÀNH CHÍNH ===
+root
+ |-- district_id: string (nullable = false)
+ |-- province_name: string (nullable = false)
+ |-- district_name: string (nullable = false)
+ |-- varname: string (nullable = true)
+ |-- district_type: string (nullable = true)
+ |-- area_sq_km: double (nullable = false)
+ |-- centroid_lon: double (nullable = false)
+ |-- centroid_lat: double (nullable = false)
+ |-- min_x_utm: double (nullable = false)
+ |-- min_y_utm: double (nullable = false)
+ |-- max_x_utm: double (nullable = false)
+ |-- max_y_utm: double (nullable = false)
+
+
+Tổng số đơn vị cấp huyện: 28 (Kỳ vọng: 28)
+
+=== 1. DANH MỤC 28 ĐƠN VỊ HÀNH CHÍNH CẤP HUYỆN ===
+
++-----------+-------------+-------------+-------------+------------------+------------------+------------------+
+|district_id|province_name|district_name|district_type|area_sq_km        |centroid_lon      |centroid_lat      |
++-----------+-------------+-------------+-------------+------------------+------------------+------------------+
+|VNM.8.10_1 |Bình Định    |Vân Canh     |Huyện        |802.4212960513051 |108.9619496933305 |13.667882761076216|
+|VNM.8.3_1  |Bình Định    |Hoài Ân      |Huyện        |750.6277402885662 |108.8972864332406 |14.346115222487878|
+|VNM.8.11_1 |Bình Định    |Vĩnh Thạnh   |Huyện        |717.1362620919067 |108.74368889097369|14.228425686933006|
+|VNM.8.1_1  |Bình Định    |An Lão       |Huyện        |694.5002994233816 |108.79788457276676|14.553113750588878|
+|VNM.8.8_1  |Bình Định    |Tây Sơn      |Huyện        |693.475926033411  |108.88303879002865|13.933371337794913|
+|VNM.8.5_1  |Bình Định    |Phù Cát      |Huyện        |680.6792396325596 |109.0774036112245 |14.052831745425125|
+|VNM.8.6_1  |Bình Định    |Phù Mỹ       |Huyện        |554.140184630533  |109.08682644451689|14.226803351159214|
+|VNM.8.4_1  |Bình Định    |Hoài Nhơn    |Huyện        |421.04923048418306|109.02479990809292|14.507709250448176|
+|VNM.8.7_1  |Bình Định    |Qui Nhơn     |Thành phố    |287.134976240158  |109.19478107874798|13.752879630957022|
+|VNM.8.2_1  |Bình Định    |An Nhơn      |Thị xã       |245.37748713420922|109.06166812985587|13.870295563092016|
+|VNM.8.9_1  |Bình Định    |Tuy Phước    |Huyện        |219.79064721992134|109.16158710185277|13.844142953482931|
+|VNM.21.12_1|Gia Lai      |KBang        |Huyện        |1838.5095666980142|108.5008105286394 |14.306520996463851|
+|VNM.21.4_1 |Gia Lai      |Chư Prông    |Huyện        |1702.3716484117278|107.81101973536423|13.595945776001983|
+|VNM.21.14_1|Gia Lai      |Krông Pa     |Huyện        |1623.7316552289299|108.65638435178893|13.233191601760243|
+|VNM.21.13_1|Gia Lai      |Kông Chro    |Huyện        |1445.1178407031493|108.59067306281297|13.745245530932316|
+|VNM.21.15_1|Gia Lai      |Mang Yang    |Huyện        |1127.870774532528 |108.30841999720062|13.948661473838063|
+|VNM.21.10_1|Gia Lai      |Ia Grai      |Huyện        |1122.591915776622 |107.72503996460021|13.976194016425058|
+|VNM.21.8_1 |Gia Lai      |Đăk Đoa      |Huyện        |987.105929726149  |108.17321249830097|14.088873696832872|
+|VNM.21.3_1 |Gia Lai      |Chư Păh      |Huyện        |980.7722891824488 |107.95456763707783|14.192956387083035|
+|VNM.21.11_1|Gia Lai      |Ia Pa        |Huyện        |867.8017399770994 |108.52482616042684|13.531430289567087|
+|VNM.21.7_1 |Gia Lai      |Đức Cơ       |Huyện        |720.776332140626  |107.65679579903595|13.781205515867008|
+|VNM.21.5_1 |Gia Lai      |Chư Pưh      |Huyện        |719.5401294139631 |108.07381203426574|13.498200249712488|
+|VNM.21.6_1 |Gia Lai      |Chư Sê       |Huyện        |644.904754152636  |108.12043631346522|13.707049574787934|
+|VNM.21.16_1|Gia Lai      |Phú Thiện    |Huyện        |505.19607504302735|108.3125815149834 |13.495229357294138|
+|VNM.21.9_1 |Gia Lai      |Đăk Pơ       |Huyện        |503.6814640617348 |108.6019828902679 |13.92926879659163 |
+|VNM.21.2_1 |Gia Lai      |Ayun Pa      |Thị xã       |287.39238611900686|108.41535878600266|13.331253876681547|
+|VNM.21.17_1|Gia Lai      |Pleiku       |Thành phố    |261.51066295084814|107.9923798972353 |13.951450440429735|
+|VNM.21.1_1 |Gia Lai      |An Khê       |Thị xã       |199.89797319771594|108.69567581350344|14.01484886054909 |
++-----------+-------------+-------------+-------------+------------------+------------------+------------------+
+
+
+=== 2. THỐNG KÊ MÔ TẢ DIỆN TÍCH CÁC HUYỆN ===
+
++-------+------------------+
+|summary|        area_sq_km|
++-------+------------------+
+|  count|                28|
+|   mean| 771.6109438052273|
+| stddev| 452.5853354344277|
+|    min|199.89797319771594|
+|    max|1838.5095666980142|
++-------+------------------+
+
+=== 3. TỔNG HỢP DIỆN TÍCH THEO TỈNH BẰNG SPARKSQL ===
+
++-------------------------+---------------+----------------+-----------------------+-----------------------+-----------------------+
+|province_name            |total_districts|total_area_sq_km|avg_district_area_sq_km|min_district_area_sq_km|max_district_area_sq_km|
++-------------------------+---------------+----------------+-----------------------+-----------------------+-----------------------+
+|Bình Định                |11             |6066.33         |551.48                 |219.79                 |802.42                 |
+|Gia Lai                  |17             |15538.77        |914.05                 |199.9                  |1838.51                |
+|TOÀN TỈNH GIA LAI MỞ RỘNG|28             |21605.11        |771.61                 |199.9                  |1838.51                |
++-------------------------+---------------+----------------+-----------------------+-----------------------+-----------------------+
+
+
+Đã lưu thành công Staging Parquet: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\boundaries_districts_staging.parquet
+
+Xác nhận đọc lại Parquet thành công: 28 bản ghi.

@@ -1,0 +1,278 @@
+﻿645 NameNode
+6013 Jps
+1037 SecondaryNameNode
+782 DataNode
+=== DFSADMIN REPORT ===
+Configured Capacity: 1081101176832 (1006.85 GB)
+Present Capacity: 1013547425792 (943.94 GB)
+DFS Remaining: 1013492203520 (943.89 GB)
+DFS Used: 55222272 (52.66 MB)
+DFS Used%: 0.01%
+Replicated Blocks:
+	Under replicated blocks: 81
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 81
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 127.0.0.1:9866 (localhost)
+Hostname: NhatNguyen.localdomain
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 55222272 (52.66 MB)
+Non DFS Used: 12561395712 (11.70 GB)
+DFS Remaining: 1013492203520 (943.89 GB)
+DFS Used%: 0.01%
+DFS Remaining%: 93.75%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Wed Dec 02 04:25:39 UTC 2026
+Last Block Report: Wed Dec 02 02:50:28 UTC 2026
+Num of Blocks: 264
+
+
+=== HDFS DU ===
+22      22      /agripulse_notebook_audit_20261201/data
+1.5 M   4.4 M   /agripulse_notebook_audit_20261201/processed
+2.8 M   2.8 M   /agripulse_notebook_audit_20261201/raw
+6.1 M   6.1 M   /agripulse_notebook_audit_20261201/serving
+17.1 M  40.6 M  /agripulse_notebook_audit_20261201/staging
+=== HDFS LS -R ===
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/data
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/data/staging
+-rw-r--r--   1 nguyen supergroup         22 2026-12-01 07:11 /agripulse_notebook_audit_20261201/data/staging/test.txt
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:15 /agripulse_notebook_audit_20261201/processed
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:15 /agripulse_notebook_audit_20261201/processed/agripulse_feature_matrix_1km.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:15 /agripulse_notebook_audit_20261201/processed/agripulse_feature_matrix_1km.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup     210189 2026-12-02 03:15 /agripulse_notebook_audit_20261201/processed/agripulse_feature_matrix_1km.parquet/part-00000-496a2b29-415c-4ae6-a64b-8528f87079e1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     205543 2026-12-02 03:15 /agripulse_notebook_audit_20261201/processed/agripulse_feature_matrix_1km.parquet/part-00001-496a2b29-415c-4ae6-a64b-8528f87079e1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     211258 2026-12-02 03:15 /agripulse_notebook_audit_20261201/processed/agripulse_feature_matrix_1km.parquet/part-00002-496a2b29-415c-4ae6-a64b-8528f87079e1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     213504 2026-12-02 03:15 /agripulse_notebook_audit_20261201/processed/agripulse_feature_matrix_1km.parquet/part-00003-496a2b29-415c-4ae6-a64b-8528f87079e1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     209195 2026-12-02 03:15 /agripulse_notebook_audit_20261201/processed/agripulse_feature_matrix_1km.parquet/part-00004-496a2b29-415c-4ae6-a64b-8528f87079e1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     194013 2026-12-02 03:15 /agripulse_notebook_audit_20261201/processed/agripulse_feature_matrix_1km.parquet/part-00005-496a2b29-415c-4ae6-a64b-8528f87079e1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     153515 2026-12-02 03:15 /agripulse_notebook_audit_20261201/processed/agripulse_feature_matrix_1km.parquet/part-00006-496a2b29-415c-4ae6-a64b-8528f87079e1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     147659 2026-12-02 03:15 /agripulse_notebook_audit_20261201/processed/agripulse_feature_matrix_1km.parquet/part-00007-496a2b29-415c-4ae6-a64b-8528f87079e1-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/agronomy
+-rw-r--r--   1 nguyen supergroup       3060 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/agronomy/crop_calendar.csv
+-rw-r--r--   1 nguyen supergroup       3324 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/agronomy/crop_requirements.csv
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/boundaries
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/dem
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/gaez
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/grid
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/infrastructure
+-rw-r--r--   1 nguyen supergroup    2561563 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/infrastructure/infrastructure_features_1km.csv
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/nasa_power
+-rw-r--r--   1 nguyen supergroup     320176 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/nasa_power/Climate_Data_NASA_POWER_Reconstructed.csv
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/nso
+-rw-r--r--   1 nguyen supergroup      68178 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/nso/GiaLai_BinhDinh_Agri_Statistics_2015_2023.csv
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/open_meteo
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/prices
+-rw-r--r--   1 nguyen supergroup      11021 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/prices/agricultural_commodity_prices_2018_2024.csv
+drwxr-xr-x   - nguyen supergroup          0 2026-12-01 07:11 /agripulse_notebook_audit_20261201/raw/soilgrids
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving
+-rw-r--r--   1 nguyen supergroup       1132 2026-12-02 04:23 /agripulse_notebook_audit_20261201/serving/audit_data_quality_summary.json
+-rw-r--r--   1 nguyen supergroup       1804 2026-12-02 04:23 /agripulse_notebook_audit_20261201/serving/benchmark_results.json
+-rw-r--r--   1 nguyen supergroup        959 2026-12-02 04:23 /agripulse_notebook_audit_20261201/serving/clusters_summary.json
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/crop_suitability.parquet
+-rw-r--r--   1 nguyen supergroup          0 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/crop_suitability.parquet/_SUCCESS
+-rw-r--r--   1 nguyen supergroup     533290 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/crop_suitability.parquet/part-00000-7d9d1082-4078-4ec0-a036-31aff62244fb-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/data_quality.parquet
+-rw-r--r--   1 nguyen supergroup          0 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/data_quality.parquet/_SUCCESS
+-rw-r--r--   1 nguyen supergroup      18576 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/data_quality.parquet/part-00000-a9470765-d111-44f5-bf78-11e72da10997-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup      17959 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/data_quality.parquet/part-00001-a9470765-d111-44f5-bf78-11e72da10997-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup      18542 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/data_quality.parquet/part-00002-a9470765-d111-44f5-bf78-11e72da10997-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup      18243 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/data_quality.parquet/part-00003-a9470765-d111-44f5-bf78-11e72da10997-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup      18699 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/data_quality.parquet/part-00004-a9470765-d111-44f5-bf78-11e72da10997-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup      16164 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/data_quality.parquet/part-00005-a9470765-d111-44f5-bf78-11e72da10997-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup      12935 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/data_quality.parquet/part-00006-a9470765-d111-44f5-bf78-11e72da10997-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup      13422 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/data_quality.parquet/part-00007-a9470765-d111-44f5-bf78-11e72da10997-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup    1521976 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/details_12m.json.gz
+-rw-r--r--   1 nguyen supergroup       8431 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/districts_summary.json
+-rw-r--r--   1 nguyen supergroup       9351 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/districts_summary_clean.json
+-rw-r--r--   1 nguyen supergroup       2957 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/dss_test_summary.json
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/ecological_clusters.parquet
+-rw-r--r--   1 nguyen supergroup          0 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/ecological_clusters.parquet/_SUCCESS
+-rw-r--r--   1 nguyen supergroup     111285 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/ecological_clusters.parquet/part-00000-7c6f7dc4-9c4a-46a9-bd22-5562a0b70fa7-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     110366 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/ecological_clusters.parquet/part-00001-7c6f7dc4-9c4a-46a9-bd22-5562a0b70fa7-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     109230 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/ecological_clusters.parquet/part-00002-7c6f7dc4-9c4a-46a9-bd22-5562a0b70fa7-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     109436 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/ecological_clusters.parquet/part-00003-7c6f7dc4-9c4a-46a9-bd22-5562a0b70fa7-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     108095 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/ecological_clusters.parquet/part-00004-7c6f7dc4-9c4a-46a9-bd22-5562a0b70fa7-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup      97521 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/ecological_clusters.parquet/part-00005-7c6f7dc4-9c4a-46a9-bd22-5562a0b70fa7-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup      77743 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/ecological_clusters.parquet/part-00006-7c6f7dc4-9c4a-46a9-bd22-5562a0b70fa7-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup      77285 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/ecological_clusters.parquet/part-00007-7c6f7dc4-9c4a-46a9-bd22-5562a0b70fa7-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     163811 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/gialai_districts_simplified.geojson
+-rw-r--r--   1 nguyen supergroup     538717 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/grid_1km_web.geojson.gz
+-rw-r--r--   1 nguyen supergroup       1260 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/ml_audit_summary.json
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/planting_calendar.parquet
+-rw-r--r--   1 nguyen supergroup          0 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/planting_calendar.parquet/_SUCCESS
+-rw-r--r--   1 nguyen supergroup       9157 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/planting_calendar.parquet/part-00000-a68613ab-2b29-4e7d-8096-c7f7d3867fe4-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/recommendations.parquet
+-rw-r--r--   1 nguyen supergroup          0 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/recommendations.parquet/_SUCCESS
+-rw-r--r--   1 nguyen supergroup    1835082 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/recommendations.parquet/part-00000-9e9ae4e5-2343-41d2-8e15-c1bd97874f7f-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     819021 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/recommendations_web.parquet
+-rw-r--r--   1 nguyen supergroup       1653 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/suitability_monthly_summary.csv
+-rw-r--r--   1 nguyen supergroup      20084 2026-12-02 04:24 /agripulse_notebook_audit_20261201/serving/suitability_summary_by_region.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:45 /agripulse_notebook_audit_20261201/staging
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:07 /agripulse_notebook_audit_20261201/staging/agricultural_prices_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:07 /agripulse_notebook_audit_20261201/staging/agricultural_prices_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup       6060 2026-12-02 03:07 /agripulse_notebook_audit_20261201/staging/agricultural_prices_staging.parquet/part-00000-f81839da-d900-498a-bc5e-028a8b6975ae-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/agronomic_rules_matrix.parquet
+-rw-r--r--   1 nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/agronomic_rules_matrix.parquet/_SUCCESS
+-rw-r--r--   1 nguyen supergroup       3379 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/agronomic_rules_matrix.parquet/part-00000-99164b17-5e17-4037-910d-230c0c406d4e-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup       3593 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/agronomic_rules_matrix.parquet/part-00001-99164b17-5e17-4037-910d-230c0c406d4e-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup       3746 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/agronomic_rules_matrix.parquet/part-00002-99164b17-5e17-4037-910d-230c0c406d4e-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup       3787 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/agronomic_rules_matrix.parquet/part-00003-99164b17-5e17-4037-910d-230c0c406d4e-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup       3405 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/agronomic_rules_matrix.parquet/part-00004-99164b17-5e17-4037-910d-230c0c406d4e-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup       3608 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/agronomic_rules_matrix.parquet/part-00005-99164b17-5e17-4037-910d-230c0c406d4e-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup       3789 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/agronomic_rules_matrix.parquet/part-00006-99164b17-5e17-4037-910d-230c0c406d4e-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup       3832 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/agronomic_rules_matrix.parquet/part-00007-99164b17-5e17-4037-910d-230c0c406d4e-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:07 /agripulse_notebook_audit_20261201/staging/agronomy_calendar_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:07 /agripulse_notebook_audit_20261201/staging/agronomy_calendar_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup       7951 2026-12-02 03:07 /agripulse_notebook_audit_20261201/staging/agronomy_calendar_staging.parquet/part-00000-11319243-0d23-4b14-a8f2-cbe439ba031e-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/agronomy_requirements_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/agronomy_requirements_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup       7045 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/agronomy_requirements_staging.parquet/part-00000-91cae21d-ec53-4086-af08-721180c4862b-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/boundaries_districts_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/boundaries_districts_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup       4064 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/boundaries_districts_staging.parquet/part-00000-8c43c24a-f3fc-4863-920c-55e37a9482f1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       3858 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/boundaries_districts_staging.parquet/part-00001-8c43c24a-f3fc-4863-920c-55e37a9482f1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       3824 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/boundaries_districts_staging.parquet/part-00002-8c43c24a-f3fc-4863-920c-55e37a9482f1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       3812 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/boundaries_districts_staging.parquet/part-00003-8c43c24a-f3fc-4863-920c-55e37a9482f1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       3785 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/boundaries_districts_staging.parquet/part-00004-8c43c24a-f3fc-4863-920c-55e37a9482f1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       3758 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/boundaries_districts_staging.parquet/part-00005-8c43c24a-f3fc-4863-920c-55e37a9482f1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       3745 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/boundaries_districts_staging.parquet/part-00006-8c43c24a-f3fc-4863-920c-55e37a9482f1-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       3738 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/boundaries_districts_staging.parquet/part-00007-8c43c24a-f3fc-4863-920c-55e37a9482f1-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:45 /agripulse_notebook_audit_20261201/staging/climate_crop_calendar.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:45 /agripulse_notebook_audit_20261201/staging/climate_crop_calendar.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup       4343 2026-12-02 03:45 /agripulse_notebook_audit_20261201/staging/climate_crop_calendar.parquet/part-00000-455b3ec0-96df-4e27-ae40-fa8dd7287f9c-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       4374 2026-12-02 03:45 /agripulse_notebook_audit_20261201/staging/climate_crop_calendar.parquet/part-00001-455b3ec0-96df-4e27-ae40-fa8dd7287f9c-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       4317 2026-12-02 03:45 /agripulse_notebook_audit_20261201/staging/climate_crop_calendar.parquet/part-00002-455b3ec0-96df-4e27-ae40-fa8dd7287f9c-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       4341 2026-12-02 03:45 /agripulse_notebook_audit_20261201/staging/climate_crop_calendar.parquet/part-00003-455b3ec0-96df-4e27-ae40-fa8dd7287f9c-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       4337 2026-12-02 03:45 /agripulse_notebook_audit_20261201/staging/climate_crop_calendar.parquet/part-00004-455b3ec0-96df-4e27-ae40-fa8dd7287f9c-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       4384 2026-12-02 03:45 /agripulse_notebook_audit_20261201/staging/climate_crop_calendar.parquet/part-00005-455b3ec0-96df-4e27-ae40-fa8dd7287f9c-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       4351 2026-12-02 03:45 /agripulse_notebook_audit_20261201/staging/climate_crop_calendar.parquet/part-00006-455b3ec0-96df-4e27-ae40-fa8dd7287f9c-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup       4469 2026-12-02 03:45 /agripulse_notebook_audit_20261201/staging/climate_crop_calendar.parquet/part-00007-455b3ec0-96df-4e27-ae40-fa8dd7287f9c-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/climate_nasa_power_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/climate_nasa_power_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup      61517 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/climate_nasa_power_staging.parquet/part-00000-e1088acc-be82-4129-ada3-f166b96a95ec-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/crop_yield_predictions_staging.parquet
+-rw-r--r--   1 nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/crop_yield_predictions_staging.parquet/_SUCCESS
+-rw-r--r--   1 nguyen supergroup     500865 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/crop_yield_predictions_staging.parquet/part-00000-483bd6e0-b3c1-4ee1-bbf4-6299ae3a72e1-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:43 /agripulse_notebook_audit_20261201/staging/ecological_clusters_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:43 /agripulse_notebook_audit_20261201/staging/ecological_clusters_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup     109468 2026-12-02 03:43 /agripulse_notebook_audit_20261201/staging/ecological_clusters_staging.parquet/part-00000-ae38456d-946d-492c-9336-de99df21bafe-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     110389 2026-12-02 03:43 /agripulse_notebook_audit_20261201/staging/ecological_clusters_staging.parquet/part-00001-ae38456d-946d-492c-9336-de99df21bafe-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     107189 2026-12-02 03:43 /agripulse_notebook_audit_20261201/staging/ecological_clusters_staging.parquet/part-00002-ae38456d-946d-492c-9336-de99df21bafe-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     108386 2026-12-02 03:43 /agripulse_notebook_audit_20261201/staging/ecological_clusters_staging.parquet/part-00003-ae38456d-946d-492c-9336-de99df21bafe-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     108357 2026-12-02 03:43 /agripulse_notebook_audit_20261201/staging/ecological_clusters_staging.parquet/part-00004-ae38456d-946d-492c-9336-de99df21bafe-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      96704 2026-12-02 03:43 /agripulse_notebook_audit_20261201/staging/ecological_clusters_staging.parquet/part-00005-ae38456d-946d-492c-9336-de99df21bafe-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      76896 2026-12-02 03:43 /agripulse_notebook_audit_20261201/staging/ecological_clusters_staging.parquet/part-00006-ae38456d-946d-492c-9336-de99df21bafe-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      76584 2026-12-02 03:43 /agripulse_notebook_audit_20261201/staging/ecological_clusters_staging.parquet/part-00007-ae38456d-946d-492c-9336-de99df21bafe-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:44 /agripulse_notebook_audit_20261201/staging/ecological_clusters_summary.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:44 /agripulse_notebook_audit_20261201/staging/ecological_clusters_summary.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup     746057 2026-12-02 03:44 /agripulse_notebook_audit_20261201/staging/ecological_clusters_summary.parquet/part-00000-abfedbd8-1d4c-4c8d-88cc-68187f845a05-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/features_normalized_1km.parquet
+-rw-r--r--   1 nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/features_normalized_1km.parquet/_SUCCESS
+-rw-r--r--   1 nguyen supergroup     368627 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/features_normalized_1km.parquet/part-00000-27091c7b-3b35-4027-9365-c834f1b7fd32-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     388900 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/features_normalized_1km.parquet/part-00001-27091c7b-3b35-4027-9365-c834f1b7fd32-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     379347 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/features_normalized_1km.parquet/part-00002-27091c7b-3b35-4027-9365-c834f1b7fd32-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     385496 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/features_normalized_1km.parquet/part-00003-27091c7b-3b35-4027-9365-c834f1b7fd32-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     381121 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/features_normalized_1km.parquet/part-00004-27091c7b-3b35-4027-9365-c834f1b7fd32-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     341976 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/features_normalized_1km.parquet/part-00005-27091c7b-3b35-4027-9365-c834f1b7fd32-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     265649 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/features_normalized_1km.parquet/part-00006-27091c7b-3b35-4027-9365-c834f1b7fd32-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     267191 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/features_normalized_1km.parquet/part-00007-27091c7b-3b35-4027-9365-c834f1b7fd32-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/gaez_1km_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/gaez_1km_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup     267657 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/gaez_1km_staging.parquet/part-00000-60092fa3-baf7-4e7e-a883-bf42e2ca5535-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     259053 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/gaez_1km_staging.parquet/part-00001-60092fa3-baf7-4e7e-a883-bf42e2ca5535-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/grid_1km_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/grid_1km_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup     124366 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/grid_1km_staging.parquet/part-00000-efb538cd-968e-4667-b777-84950cf4a13b-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     123715 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/grid_1km_staging.parquet/part-00001-efb538cd-968e-4667-b777-84950cf4a13b-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     123204 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/grid_1km_staging.parquet/part-00002-efb538cd-968e-4667-b777-84950cf4a13b-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     122869 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/grid_1km_staging.parquet/part-00003-efb538cd-968e-4667-b777-84950cf4a13b-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     122159 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/grid_1km_staging.parquet/part-00004-efb538cd-968e-4667-b777-84950cf4a13b-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     112799 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/grid_1km_staging.parquet/part-00005-efb538cd-968e-4667-b777-84950cf4a13b-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      88887 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/grid_1km_staging.parquet/part-00006-efb538cd-968e-4667-b777-84950cf4a13b-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      84025 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/grid_1km_staging.parquet/part-00007-efb538cd-968e-4667-b777-84950cf4a13b-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     372644 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/grid_climate_assignment_staging.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/infrastructure_osm_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/infrastructure_osm_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup     729983 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/infrastructure_osm_staging.parquet/part-00000-5fee9ea1-daa8-4232-bb26-bd53d17d9e69-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/nso_statistics_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/nso_statistics_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup      12691 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/nso_statistics_staging.parquet/part-00000-c53fea11-8573-47aa-a6ab-fd4f9dacab6a-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_forecast_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_forecast_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup      14832 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_forecast_staging.parquet/part-00000-ae7fc960-552f-4270-8ef7-37daf4693299-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      14692 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_forecast_staging.parquet/part-00001-ae7fc960-552f-4270-8ef7-37daf4693299-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      14577 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_forecast_staging.parquet/part-00002-ae7fc960-552f-4270-8ef7-37daf4693299-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      14450 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_forecast_staging.parquet/part-00003-ae7fc960-552f-4270-8ef7-37daf4693299-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      14372 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_forecast_staging.parquet/part-00004-ae7fc960-552f-4270-8ef7-37daf4693299-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      14243 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_forecast_staging.parquet/part-00005-ae7fc960-552f-4270-8ef7-37daf4693299-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      14149 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_forecast_staging.parquet/part-00006-ae7fc960-552f-4270-8ef7-37daf4693299-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      13777 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_forecast_staging.parquet/part-00007-ae7fc960-552f-4270-8ef7-37daf4693299-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_historical_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_historical_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup     791585 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_historical_staging.parquet/part-00000-62d91390-c903-4225-8d48-e4a83bc7b192-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     789068 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_historical_staging.parquet/part-00001-62d91390-c903-4225-8d48-e4a83bc7b192-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     787774 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_historical_staging.parquet/part-00002-62d91390-c903-4225-8d48-e4a83bc7b192-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     787665 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_historical_staging.parquet/part-00003-62d91390-c903-4225-8d48-e4a83bc7b192-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     785318 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_historical_staging.parquet/part-00004-62d91390-c903-4225-8d48-e4a83bc7b192-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     782188 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_historical_staging.parquet/part-00005-62d91390-c903-4225-8d48-e4a83bc7b192-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     777933 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_historical_staging.parquet/part-00006-62d91390-c903-4225-8d48-e4a83bc7b192-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     773661 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/open_meteo_historical_staging.parquet/part-00007-62d91390-c903-4225-8d48-e4a83bc7b192-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/planting_calendar_ranked.parquet
+-rw-r--r--   1 nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/planting_calendar_ranked.parquet/_SUCCESS
+-rw-r--r--   1 nguyen supergroup      17934 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/planting_calendar_ranked.parquet/part-00000-5b27a404-22f3-46f6-8f30-96a6afdac4ad-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_clean.parquet
+-rw-r--r--   1 nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_clean.parquet/_SUCCESS
+-rw-r--r--   1 nguyen supergroup     137666 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_clean.parquet/part-00000-78144760-2904-42b7-a4fd-cea5a4acf21d-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     137370 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_clean.parquet/part-00001-78144760-2904-42b7-a4fd-cea5a4acf21d-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     136242 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_clean.parquet/part-00002-78144760-2904-42b7-a4fd-cea5a4acf21d-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     135156 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_clean.parquet/part-00003-78144760-2904-42b7-a4fd-cea5a4acf21d-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     135979 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_clean.parquet/part-00004-78144760-2904-42b7-a4fd-cea5a4acf21d-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     121867 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_clean.parquet/part-00005-78144760-2904-42b7-a4fd-cea5a4acf21d-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup     101262 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_clean.parquet/part-00006-78144760-2904-42b7-a4fd-cea5a4acf21d-c000.snappy.parquet
+-rw-r--r--   1 nguyen supergroup      95451 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_clean.parquet/part-00007-78144760-2904-42b7-a4fd-cea5a4acf21d-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup     125594 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_staging.parquet/part-00000-33e616d6-0fdd-49ed-b8b4-8eff10a42bd7-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     125372 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_staging.parquet/part-00001-33e616d6-0fdd-49ed-b8b4-8eff10a42bd7-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     124145 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_staging.parquet/part-00002-33e616d6-0fdd-49ed-b8b4-8eff10a42bd7-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     124137 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_staging.parquet/part-00003-33e616d6-0fdd-49ed-b8b4-8eff10a42bd7-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     123992 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_staging.parquet/part-00004-33e616d6-0fdd-49ed-b8b4-8eff10a42bd7-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     111997 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_staging.parquet/part-00005-33e616d6-0fdd-49ed-b8b4-8eff10a42bd7-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      92706 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_staging.parquet/part-00006-33e616d6-0fdd-49ed-b8b4-8eff10a42bd7-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup      87610 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/soilgrids_1km_staging.parquet/part-00007-33e616d6-0fdd-49ed-b8b4-8eff10a42bd7-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/suitability_maize_staging.parquet
+-rw-r--r--   1 nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/suitability_maize_staging.parquet/_SUCCESS
+-rw-r--r--   1 nguyen supergroup     433123 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/suitability_maize_staging.parquet/part-00000-077695f0-1849-4a6e-abfa-132662d4f068-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/suitability_peanut_staging.parquet
+-rw-r--r--   1 nguyen supergroup          0 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/suitability_peanut_staging.parquet/_SUCCESS
+-rw-r--r--   1 nguyen supergroup     431984 2026-12-02 03:06 /agripulse_notebook_audit_20261201/staging/suitability_peanut_staging.parquet/part-00000-79d493b9-9f45-4f47-892e-9cc9f6aaeaf6-c000.snappy.parquet
+drwxr-xr-x   - nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/terrain_dem_1km_staging.parquet
+-rw-r--r--   3 nguyen supergroup          0 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/terrain_dem_1km_staging.parquet/_SUCCESS
+-rw-r--r--   3 nguyen supergroup     165421 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/terrain_dem_1km_staging.parquet/part-00000-d4639d6b-ab1d-4b48-b4b7-2698cdb56ea5-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     160935 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/terrain_dem_1km_staging.parquet/part-00001-d4639d6b-ab1d-4b48-b4b7-2698cdb56ea5-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     157380 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/terrain_dem_1km_staging.parquet/part-00002-d4639d6b-ab1d-4b48-b4b7-2698cdb56ea5-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     156794 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/terrain_dem_1km_staging.parquet/part-00003-d4639d6b-ab1d-4b48-b4b7-2698cdb56ea5-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     149344 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/terrain_dem_1km_staging.parquet/part-00004-d4639d6b-ab1d-4b48-b4b7-2698cdb56ea5-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     147156 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/terrain_dem_1km_staging.parquet/part-00005-d4639d6b-ab1d-4b48-b4b7-2698cdb56ea5-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     110452 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/terrain_dem_1km_staging.parquet/part-00006-d4639d6b-ab1d-4b48-b4b7-2698cdb56ea5-c000.snappy.parquet
+-rw-r--r--   3 nguyen supergroup     107663 2026-12-02 03:08 /agripulse_notebook_audit_20261201/staging/terrain_dem_1km_staging.parquet/part-00007-d4639d6b-ab1d-4b48-b4b7-2698cdb56ea5-c000.snappy.parquet

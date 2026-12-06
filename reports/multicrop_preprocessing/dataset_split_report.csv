@@ -1,0 +1,7 @@
+﻿split_strategy,fold,total_cells,pct_total_cells,eligible_cells,pct_eligible_cells,unique_groups,group_column,gialai_cells,binhdinh_cells,group_overlap_with_other_folds
+GroupSplit_SourcePixel_312,train,15597,70.38,15254,70.29,218,source_pixel_id,11191,4406,0
+GroupSplit_SourcePixel_312,val,3331,15.03,3264,15.04,47,source_pixel_id,2350,981,0
+GroupSplit_SourcePixel_312,test,3232,14.58,3183,14.67,47,source_pixel_id,2351,881,0
+SpatialBlock_District_28,train,14969,67.55,14569,67.14,21,district_name,11606,3363,0
+SpatialBlock_District_28,val,4055,18.3,4043,18.63,4,district_name,2580,1475,0
+SpatialBlock_District_28,test,3136,14.15,3089,14.23,3,district_name,1706,1430,0

@@ -1,0 +1,31 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+Nguồn huấn luyện: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201/processed/agripulse_feature_matrix_1km.parquet
+
+Quy mô ma trận: 22,160 ô lưới x 47 thuộc tính
+
+Excluded unlabeled rows from Train/Test: 1
+
+Train: 17,855 | Test: 4,304
+
+Linear Regression R2       : 0.3623 | RMSE: 1,922.9 kg/ha
+
+Random Forest Regressor R2 : 0.6603 | RMSE: 1,403.5 kg/ha
+
+Linear Regression Lạc R2   : 0.1385 | RMSE: 613.7 kg/ha
+
+Random Forest Lạc R2       : 0.4900 | RMSE: 472.2 kg/ha
+
++-------------+----------+----------------+--------------+-----------------+---------------+
+|province_name|cell_count|actual_maize_avg|pred_maize_avg|actual_peanut_avg|pred_peanut_avg|
++-------------+----------+----------------+--------------+-----------------+---------------+
+|Gia Lai      |15892     |4600.6          |4586.8        |1987.0           |1980.1         |
+|Bình Định    |6268      |3689.2          |3722.3        |1892.0           |1910.6         |
++-------------+----------+----------------+--------------+-----------------+---------------+
+
+
+Đã lưu thành công tệp dự báo năng suất tại: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\crop_yield_predictions_staging.parquet

@@ -1,0 +1,55 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+Tổng số kịch bản hợp nhất: 531,840 bản ghi
+
++-----------+------------+------------+------+-------------------------------------------------+
+|sowing_rank|sowing_month|avg_si_score|pct_s1|calendar_tier                                    |
++-----------+------------+------------+------+-------------------------------------------------+
+|1          |5           |98.7        |100.0 |Vụ chính tối ưu (Primary Optimal Window)         |
+|2          |6           |98.7        |100.0 |Vụ chính bổ trợ (Primary Backup Window)          |
+|3          |7           |98.7        |100.0 |Vụ phụ khả thi (Secondary Feasible Window)       |
+|4          |8           |98.7        |100.0 |Vụ phụ khả thi (Secondary Feasible Window)       |
+|5          |9           |95.9        |100.0 |Thời vụ điều kiện / Cân nhắc (Conditional Window)|
+|6          |4           |92.8        |100.0 |Thời vụ điều kiện / Cân nhắc (Conditional Window)|
++-----------+------------+------------+------+-------------------------------------------------+
+only showing top 6 rows
+
++------------------------+---------------+-----------+------------+------------+------+
+|cluster_name            |crop_name      |sowing_rank|sowing_month|avg_si_score|pct_s1|
++------------------------+---------------+-----------+------------+------------+------+
+|Cụm 0: Đồi núi cao Bazan|Ngô lấy hạt    |1          |11          |87.5        |92.6  |
+|Cụm 0: Đồi núi cao Bazan|Ngô lấy hạt    |2          |10          |86.7        |92.2  |
+|Cụm 0: Đồi núi cao Bazan|Ngô lấy hạt    |3          |9           |86.3        |87.0  |
+|Cụm 0: Đồi núi cao Bazan|Lạc (Đậu phộng)|1          |11          |56.0        |44.5  |
+|Cụm 0: Đồi núi cao Bazan|Lạc (Đậu phộng)|2          |10          |52.4        |11.2  |
+|Cụm 0: Đồi núi cao Bazan|Lạc (Đậu phộng)|3          |12          |49.9        |2.6   |
+|Cụm 1: Cao nguyên Bazan |Ngô lấy hạt    |1          |8           |96.3        |99.6  |
+|Cụm 1: Cao nguyên Bazan |Ngô lấy hạt    |2          |7           |96.3        |99.6  |
+|Cụm 1: Cao nguyên Bazan |Ngô lấy hạt    |3          |6           |95.9        |93.8  |
+|Cụm 1: Cao nguyên Bazan |Lạc (Đậu phộng)|1          |9           |89.6        |93.8  |
+|Cụm 1: Cao nguyên Bazan |Lạc (Đậu phộng)|2          |8           |89.6        |93.8  |
+|Cụm 1: Cao nguyên Bazan |Lạc (Đậu phộng)|3          |7           |86.7        |81.0  |
++------------------------+---------------+-----------+------------+------------+------+
+only showing top 12 rows
+
++-----------+-------------+-------------+-------+--------------------+-------------+--------------+
+|district_id|district_name|province_name|crop_id|primary_sowing_month|primary_score|primary_s1_pct|
++-----------+-------------+-------------+-------+--------------------+-------------+--------------+
+|VNM.8.1_1  |An Lão       |Bình Định    |maize  |11                  |88.6         |98.3          |
+|VNM.8.1_1  |An Lão       |Bình Định    |peanut |11                  |58.6         |41.0          |
+|VNM.8.2_1  |An Nhơn      |Bình Định    |maize  |9                   |91.5         |100.0         |
+|VNM.8.2_1  |An Nhơn      |Bình Định    |peanut |11                  |80.7         |88.5          |
+|VNM.8.4_1  |Hoài Nhơn    |Bình Định    |maize  |11                  |89.0         |99.1          |
+|VNM.8.4_1  |Hoài Nhơn    |Bình Định    |peanut |11                  |77.3         |82.8          |
+|VNM.8.3_1  |Hoài Ân      |Bình Định    |maize  |11                  |90.7         |99.3          |
+|VNM.8.3_1  |Hoài Ân      |Bình Định    |peanut |11                  |61.5         |66.1          |
+|VNM.8.5_1  |Phù Cát      |Bình Định    |maize  |11                  |88.4         |97.3          |
+|VNM.8.5_1  |Phù Cát      |Bình Định    |peanut |11                  |71.9         |79.2          |
++-----------+-------------+-------------+-------+--------------------+-------------+--------------+
+only showing top 10 rows
+
+Đã lưu thành công tệp Parquet xếp hạng thời vụ: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\planting_calendar_ranked.parquet (672 bản ghi)

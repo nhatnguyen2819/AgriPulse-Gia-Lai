@@ -1,0 +1,213 @@
+﻿table_name,location,row_count,column_name,dtype,domain_group,unit,ml_role,null_count,null_pct
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,grid_id,str,key/identifier,ID / label,ml_split_key,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,district_id,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,district_name,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,province_name,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,centroid_lon,float64,coordinate,degrees (EPSG:4326),predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,centroid_lat,float64,coordinate,degrees (EPSG:4326),predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,cell_x_m,int32,terrain/spatial,m,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,cell_y_m,int32,terrain/spatial,m,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,intersect_area_km2,float64,spatial/infra,km or km2,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,is_boundary_cell,int32,quality_flag,boolean,quality_governance,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,cultivability_status,str,metadata,categorical/text,quality_governance,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,data_completeness_tier,str,metadata,categorical/text,quality_governance,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,is_eligible_for_crop_modeling,bool,quality_flag,boolean,quality_governance,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,missing_reason,str,metadata,categorical/text,quality_governance,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,soil_data_complete,bool,quality_flag,boolean,quality_governance,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,dem_is_null,bool,quality_flag,boolean,quality_governance,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,gaez_is_water_body,bool,quality_flag,boolean,quality_governance,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,gaez_is_nodata,bool,quality_flag,boolean,quality_governance,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,is_soil_imputed,bool,quality_flag,boolean,quality_governance,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,is_dem_imputed,bool,quality_flag,boolean,quality_governance,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,imputation_method,str,metadata,categorical/text,quality_governance,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,lc_pixel_count,int32,metadata,categorical/text,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,lc_tree_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,lc_shrub_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,lc_grass_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,lc_cropland_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,lc_builtup_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,lc_bare_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,lc_water_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,lc_natural_veg_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,lc_dominant_code,int64,metadata,categorical/text,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,lc_dominant_name,str,metadata,categorical/text,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,lc_reference_year,int64,metadata,categorical/text,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,lc_legal_caveat,str,metadata,categorical/text,quality_governance,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,elevation_mean_m,float64,terrain/spatial,m,predictor_or_descriptor,8,0.04
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,elevation_median_m,float64,terrain/spatial,m,predictor_or_descriptor,8,0.04
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,elevation_std_m,float64,terrain/spatial,m,predictor_or_descriptor,8,0.04
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,slope_mean_deg,float64,topography,degrees,predictor_or_descriptor,8,0.04
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,slope_median_deg,float64,topography,degrees,predictor_or_descriptor,8,0.04
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,slope_max_deg,float64,topography,degrees,predictor_or_descriptor,8,0.04
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,phh2o_0_15cm_pH,float64,soil,pH,predictor_or_descriptor,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,sand_0_15cm_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clay_0_15cm_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,silt_0_15cm_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,soc_0_15cm_g_kg,float64,soil,g/kg,predictor_or_descriptor,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,bdod_0_15cm_g_cm3,float64,soil,g/cm3,predictor_or_descriptor,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,cec_0_15cm_cmolc_kg,float64,soil,cmolc/kg,predictor_or_descriptor,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,nitrogen_0_15cm_g_kg,float64,soil,g/kg,predictor_or_descriptor,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,usda_texture_0_15cm,str,metadata,categorical/text,predictor_or_descriptor,496,2.24
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,phh2o_0_5cm_pH,float64,soil,pH,predictor_or_descriptor,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,soc_0_5cm_g_kg,float64,soil,g/kg,predictor_or_descriptor,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,phh2o_5_15cm_pH,float64,soil,pH,predictor_or_descriptor,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,soc_5_15cm_g_kg,float64,soil,g/kg,predictor_or_descriptor,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,is_extreme_ph_high,object,quality_flag,boolean,quality_governance,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,is_extreme_soc_high,object,soil,g/kg,predictor_or_descriptor,354,1.6
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,is_extreme_slope_high,object,topography,degrees,predictor_or_descriptor,8,0.04
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,is_extreme_elev_high,object,quality_flag,boolean,quality_governance,8,0.04
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,climate_cell_id,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,distance_m,float64,terrain/spatial,m,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_temp_annual_mean_c,float64,climate,deg C,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_temp_annual_max_c,float64,climate,deg C,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_temp_annual_min_c,float64,climate,deg C,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_precip_annual_mm,float64,climate,mm,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_precip_cv_interannual_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_et0_hargreaves_annual_mm,float64,climate,mm,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_et0_fao_cal_annual_mm,float64,climate,mm,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_water_deficit_annual_mm,float64,climate,mm,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_aridity_index,float64,metadata,categorical/text,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_rh_annual_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_wind_annual_m_s,float64,climate,m/s,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_solar_annual_mj_m2_day,float64,climate,MJ/m2/day,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_dry_months_per_year,float64,metadata,categorical/text,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,clim_hot_months_tmax35_per_year,float64,climate,deg C,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,climate_source_span,str,metadata,categorical/text,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,dist_to_national_highway_km,float64,spatial/infra,km or km2,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,dist_to_provincial_road_km,float64,spatial/infra,km or km2,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,dist_to_major_water_body_km,float64,spatial/infra,km or km2,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,dist_to_quynhon_seaport_km,float64,spatial/infra,km or km2,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,dist_to_pleiku_hub_km,float64,spatial/infra,km or km2,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,logistics_accessibility_score,float64,metadata,categorical/text,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,irrigation_proximity_class,str,metadata,categorical/text,predictor_or_descriptor,0,0.0
+env_feature_matrix_1km.parquet,data/processed/multicrop,22160,infrastructure_data_caveat,str,metadata,categorical/text,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_id,str,key/identifier,ID / label,ml_split_key,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,grid_id,str,key/identifier,ID / label,ml_split_key,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_name,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,water_regime,str,key/identifier,ID / label,ml_split_key,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,suitability_index,float64,target_gaez,index (0-10000),target_or_leakage_excluded,576,0.22
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,suitability_class,float64,target_gaez,class (1-8),target_or_leakage_excluded,576,0.22
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,fao_class_4level,str,metadata,categorical/text,target_or_leakage_excluded,576,0.22
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,attainable_yield,float64,target_gaez,kg DW/ha,target_or_leakage_excluded,576,0.22
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,yield_unit,str,target_gaez,kg DW/ha,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,climate_period,str,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,climate_model,str,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,input_level,str,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,source_version,str,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,source_pixel_id,str,metadata,categorical/text,target_or_leakage_excluded,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,source_resolution,str,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,source_file,str,metadata,categorical/text,target_or_leakage_excluded,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,is_nodata,bool,quality_flag,boolean,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,is_water_body,bool,quality_flag,boolean,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,district_id,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,district_name,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,province_name,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,centroid_lon,float64,coordinate,degrees (EPSG:4326),predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,centroid_lat,float64,coordinate,degrees (EPSG:4326),predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,cell_x_m,int32,terrain/spatial,m,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,cell_y_m,int32,terrain/spatial,m,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,intersect_area_km2,float64,spatial/infra,km or km2,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,is_boundary_cell,int32,quality_flag,boolean,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,cultivability_status,str,metadata,categorical/text,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,data_completeness_tier,str,metadata,categorical/text,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,is_eligible_for_crop_modeling,bool,quality_flag,boolean,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,missing_reason,str,metadata,categorical/text,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,soil_data_complete,bool,quality_flag,boolean,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,dem_is_null,bool,quality_flag,boolean,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,gaez_is_water_body,bool,quality_flag,boolean,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,gaez_is_nodata,bool,quality_flag,boolean,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,is_soil_imputed,bool,quality_flag,boolean,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,is_dem_imputed,bool,quality_flag,boolean,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,imputation_method,str,metadata,categorical/text,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,lc_pixel_count,int32,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,lc_tree_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,lc_shrub_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,lc_grass_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,lc_cropland_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,lc_builtup_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,lc_bare_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,lc_water_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,lc_natural_veg_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,lc_dominant_code,int64,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,lc_dominant_name,str,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,lc_reference_year,int64,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,lc_legal_caveat,str,metadata,categorical/text,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,elevation_mean_m,float64,terrain/spatial,m,predictor_or_descriptor,96,0.04
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,elevation_median_m,float64,terrain/spatial,m,predictor_or_descriptor,96,0.04
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,elevation_std_m,float64,terrain/spatial,m,predictor_or_descriptor,96,0.04
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,slope_mean_deg,float64,topography,degrees,predictor_or_descriptor,96,0.04
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,slope_median_deg,float64,topography,degrees,predictor_or_descriptor,96,0.04
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,slope_max_deg,float64,topography,degrees,predictor_or_descriptor,96,0.04
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,phh2o_0_15cm_pH,float64,soil,pH,predictor_or_descriptor,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,sand_0_15cm_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clay_0_15cm_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,silt_0_15cm_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,soc_0_15cm_g_kg,float64,soil,g/kg,predictor_or_descriptor,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,bdod_0_15cm_g_cm3,float64,soil,g/cm3,predictor_or_descriptor,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,cec_0_15cm_cmolc_kg,float64,soil,cmolc/kg,predictor_or_descriptor,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,nitrogen_0_15cm_g_kg,float64,soil,g/kg,predictor_or_descriptor,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,usda_texture_0_15cm,str,metadata,categorical/text,predictor_or_descriptor,5952,2.24
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,phh2o_0_5cm_pH,float64,soil,pH,predictor_or_descriptor,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,soc_0_5cm_g_kg,float64,soil,g/kg,predictor_or_descriptor,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,phh2o_5_15cm_pH,float64,soil,pH,predictor_or_descriptor,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,soc_5_15cm_g_kg,float64,soil,g/kg,predictor_or_descriptor,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,is_extreme_ph_high,object,quality_flag,boolean,quality_governance,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,is_extreme_soc_high,object,soil,g/kg,predictor_or_descriptor,4248,1.6
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,is_extreme_slope_high,object,topography,degrees,predictor_or_descriptor,96,0.04
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,is_extreme_elev_high,object,quality_flag,boolean,quality_governance,96,0.04
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,climate_cell_id,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,distance_m,float64,terrain/spatial,m,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_temp_annual_mean_c,float64,climate,deg C,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_temp_annual_max_c,float64,climate,deg C,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_temp_annual_min_c,float64,climate,deg C,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_precip_annual_mm,float64,climate,mm,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_precip_cv_interannual_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_et0_hargreaves_annual_mm,float64,climate,mm,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_et0_fao_cal_annual_mm,float64,climate,mm,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_water_deficit_annual_mm,float64,climate,mm,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_aridity_index,float64,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_rh_annual_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_wind_annual_m_s,float64,climate,m/s,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_solar_annual_mj_m2_day,float64,climate,MJ/m2/day,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_dry_months_per_year,float64,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,clim_hot_months_tmax35_per_year,float64,climate,deg C,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,climate_source_span,str,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,dist_to_national_highway_km,float64,spatial/infra,km or km2,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,dist_to_provincial_road_km,float64,spatial/infra,km or km2,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,dist_to_major_water_body_km,float64,spatial/infra,km or km2,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,dist_to_quynhon_seaport_km,float64,spatial/infra,km or km2,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,dist_to_pleiku_hub_km,float64,spatial/infra,km or km2,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,logistics_accessibility_score,float64,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,irrigation_proximity_class,str,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,infrastructure_data_caveat,str,metadata,categorical/text,quality_governance,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,primary_season_id,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,cycle_months,str,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,cycle_length_months,int64,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,cycle_duration_desc,str,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_cycle_temp_mean_c,float64,climate,deg C,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_cycle_tmax_mean_c,float64,climate,deg C,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_cycle_tmin_mean_c,float64,climate,deg C,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_cycle_precip_mm,float64,climate,mm,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_cycle_precip_cv_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_cycle_et0_mm,float64,climate,mm,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_cycle_water_deficit_mm,float64,climate,mm,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_cycle_aridity_index,float64,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_cycle_rh_pct,float64,soil/landcover/climate,%,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_cycle_solar_mj_m2_day,float64,climate,MJ/m2/day,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_flowering_tmax_c,float64,climate,deg C,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_flowering_precip_mm,float64,climate,mm,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_scientific_name,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,crop_name_vi,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,n_verified_rotation_systems,int64,metadata,categorical/text,predictor_or_descriptor,0,0.0
+multicrop_modeling_panel.parquet,data/processed/multicrop,265920,sample_rotation_systems,str,metadata,categorical/text,predictor_or_descriptor,0,0.0
+ml_split_assignments.parquet,data/processed/multicrop,22160,grid_id,str,key/identifier,ID / label,ml_split_key,0,0.0
+ml_split_assignments.parquet,data/processed/multicrop,22160,source_pixel_id,str,metadata,categorical/text,target_or_leakage_excluded,0,0.0
+ml_split_assignments.parquet,data/processed/multicrop,22160,province_name,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+ml_split_assignments.parquet,data/processed/multicrop,22160,district_id,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+ml_split_assignments.parquet,data/processed/multicrop,22160,district_name,str,key/identifier,ID / label,predictor_or_descriptor,0,0.0
+ml_split_assignments.parquet,data/processed/multicrop,22160,centroid_lon,float64,coordinate,degrees (EPSG:4326),predictor_or_descriptor,0,0.0
+ml_split_assignments.parquet,data/processed/multicrop,22160,centroid_lat,float64,coordinate,degrees (EPSG:4326),predictor_or_descriptor,0,0.0
+ml_split_assignments.parquet,data/processed/multicrop,22160,is_eligible_for_crop_modeling,bool,quality_flag,boolean,quality_governance,0,0.0
+ml_split_assignments.parquet,data/processed/multicrop,22160,is_nodata,bool,quality_flag,boolean,quality_governance,0,0.0
+ml_split_assignments.parquet,data/processed/multicrop,22160,group_split_fold,str,ml_split,train/val/test,ml_split_key,0,0.0
+ml_split_assignments.parquet,data/processed/multicrop,22160,spatial_block_fold,str,ml_split,train/val/test,ml_split_key,0,0.0

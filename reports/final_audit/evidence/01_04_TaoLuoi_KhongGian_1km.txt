@@ -1,0 +1,152 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+=== THÔNG TIN KHỞI TẠO HỆ THỐNG SPARK ===
+Apache Spark Version: 4.2.0
+Spark Master Node:    local[*]
+Application ID:       local-1796180286875
+Hadoop Home:          D:\hadoop
+
+=== THÔNG SỐ RANH GIỚI NGHIÊN CỨU EPSG:32649 ===
+- CRS:                  EPSG:32649
+- Tọa độ X:             [116,225.22 m -> 323,744.84 m]
+- Tọa độ Y:             [1,437,891.83 m -> 1,626,491.85 m]
+- Tổng diện tích tỉnh:  21,605.11 km²
+- Khung lưới mở rộng:  X [116,000 -> 324,000 m], Y [1,437,000 -> 1,627,000 m]
+- Số ô bao hình học:   208 cột x 190 hàng = 39,520 ô lưới tiềm năng
+
+Đang tạo ô lưới 1 km và thực hiện cắt không gian theo ranh giới tỉnh...
+
+Hoàn tất sinh 22,160 ô lưới giao cắt trong 13.09 giây.
+Cấu trúc bảng ô lưới: (22160, 9)
+
+Xử lý gán bổ sung cho 22 ô lưới biên...
+=== MẪU DỮ LIỆU Ô LƯỚI ĐÃ LIÊN KẾT HÀNH CHÍNH ===
+       grid_id district_name province_name  intersect_area_km2  centroid_lon  \
+0  GL1K_000001      Krông Pa       Gia Lai            0.016926    108.675899   
+1  GL1K_000002      Krông Pa       Gia Lai            0.012576    108.677746   
+2  GL1K_000003      Krông Pa       Gia Lai            0.010489    108.648635   
+3  GL1K_000004      Krông Pa       Gia Lai            0.573238    108.654573   
+4  GL1K_000005      Krông Pa       Gia Lai            0.501495    108.661794   
+
+   centroid_lat  
+0     12.997021  
+1     12.997192  
+2     13.005726  
+3     13.003362  
+4     13.003661  
+
+=== 1. ĐỐI CHIẾU SỐ LƯỢNG Ô LƯỚI KHÔNG GIAN ===
+- Số ô lưới tái tạo mới:    22,160 ô
+- Số ô lưới đối chứng ban đầu: 22,160 ô
+
+=== 2. TỔNG DIỆN TÍCH TÍCH LŨY CỦA TẬP Ô LƯỚI ===
+- Tổng diện tích tập ô lưới mới: 21,605.1064 km²
+- Tổng diện tích tập ô lưới cũ:  21,605.1064 km²
+- Chênh lệch diện tích tổng:     0.000000 km² (Khớp 99.9999%)
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\sql\pandas\conversion.py:659: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\sql\pandas\conversion.py:936: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\sql\pandas\conversion.py:659: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\sql\pandas\conversion.py:936: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+
+=== 3. KIỂM TRA TÍNH DUY NHẤT VÀ LIÊN KẾT KHÓA GRID_ID BẰNG SPARK  ===
+
+- Số khóa trùng lặp trong tập mới: 0
+- Số khóa trùng lặp trong tập cũ:  0
+
+- Ô lưới cũ THIẾU trong tập mới (left_anti): 0
+- Ô lưới mới THIẾU trong tập cũ (left_anti): 0
+-> Kết luận: Bộ 22.160 ô lưới tái lập hoàn toàn khớp 1:1 với bộ đối chứng gốc.
+
+Đang xuất tệp GeoPackage (EPSG:32649)...
+
+Đã lưu GeoPackage: gialai_grid_1km_utm49n.gpkg (7.38 MB)
+Đang xuất tệp GeoJSON (EPSG:4326) phục vụ bản đồ Web...
+
+Đã lưu GeoJSON: gialai_grid_1km_wgs84.geojson (16.20 MB)
+
+=== CẤU TRÚC SCHEMA BẢNG THUỘC TÍNH Ô LƯỚI ===
+root
+ |-- grid_id: string (nullable = false)
+ |-- cell_x_m: integer (nullable = false)
+ |-- cell_y_m: integer (nullable = false)
+ |-- cell_size_m: integer (nullable = false)
+ |-- cell_area_km2: double (nullable = false)
+ |-- intersect_area_km2: double (nullable = false)
+ |-- coverage_ratio: double (nullable = false)
+ |-- is_boundary_cell: integer (nullable = false)
+ |-- centroid_lon: double (nullable = false)
+ |-- centroid_lat: double (nullable = false)
+ |-- point_lon: double (nullable = false)
+ |-- point_lat: double (nullable = false)
+ |-- district_id: string (nullable = true)
+ |-- province_name: string (nullable = true)
+ |-- district_name: string (nullable = true)
+ |-- district_type: string (nullable = true)
+
+
+Tổng số bản ghi ô lưới nạp vào Spark: 22,160 bản ghi
+
+=== THỐNG KÊ MÔ TẢ DIỆN TÍCH VÀ TỶ LỆ PHỦ ===
+
++-------+--------------------+--------------------+-------------------+
+|summary|  intersect_area_km2|      coverage_ratio|   is_boundary_cell|
++-------+--------------------+--------------------+-------------------+
+|  count|               22160|               22160|              22160|
+|   mean|   0.974959676288193|   0.974959676288193| 0.0490072202166065|
+| stddev|  0.1344504317101997|  0.1344504317101997|0.21588797051945277|
+|    min|4.402960141664697E-7|4.402960141664697E-7|                  0|
+|    max|                 1.0|                 1.0|                  1|
++-------+--------------------+--------------------+-------------------+
+
+Đang xuất dữ liệu ra Apache Parquet...
+
+Đã lưu thành công: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace\data\staging\grid_1km_staging.parquet
+
+Xác nhận đọc lại Parquet thành công: 22,160 bản ghi
+
+=== PHÂN BỐ SỐ Ô LƯỚI VÀ DIỆN TÍCH THEO HUYỆN (SparkSQL) ===
+
++-------------+-------------+-----------+--------------+--------------+----------------+
+|province_name|district_name|total_cells|boundary_cells|total_area_km2|avg_coverage_pct|
++-------------+-------------+-----------+--------------+--------------+----------------+
+|Bình Định    |Vân Canh     |829        |45            |806.54        |97.29           |
+|Bình Định    |Hoài Ân      |760        |0             |760.0         |100.0           |
+|Bình Định    |Vĩnh Thạnh   |715        |0             |715.0         |100.0           |
+|Bình Định    |Tây Sơn      |693        |0             |693.0         |100.0           |
+|Bình Định    |An Lão       |727        |77            |688.26        |94.67           |
+|Bình Định    |Phù Cát      |703        |38            |681.21        |96.9            |
+|Bình Định    |Phù Mỹ       |581        |55            |551.28        |94.89           |
+|Bình Định    |Hoài Nhơn    |448        |54            |420.42        |93.84           |
+|Bình Định    |Qui Nhơn     |351        |106           |287.65        |81.95           |
+|Bình Định    |An Nhơn      |244        |0             |244.0         |100.0           |
+|Bình Định    |Tuy Phước    |217        |0             |217.0         |100.0           |
+|Gia Lai      |KBang        |1884       |86            |1839.87       |97.66           |
+|Gia Lai      |Chư Prông    |1745       |99            |1694.51       |97.11           |
+|Gia Lai      |Krông Pa     |1706       |164           |1625.63       |95.29           |
+|Gia Lai      |Kông Chro    |1455       |17            |1447.32       |99.47           |
+|Gia Lai      |Mang Yang    |1125       |0             |1125.0        |100.0           |
+|Gia Lai      |Ia Grai      |1155       |63            |1123.7        |97.29           |
+|Gia Lai      |Đăk Đoa      |991        |10            |986.19        |99.51           |
+|Gia Lai      |Chư Păh      |1033       |116           |976.11        |94.49           |
+|Gia Lai      |Ia Pa        |876        |15            |869.04        |99.21           |
+|Gia Lai      |Đức Cơ       |745        |41            |723.02        |97.05           |
+|Gia Lai      |Chư Pưh      |744        |48            |722.42        |97.1            |
+|Gia Lai      |Chư Sê       |648        |0             |648.0         |100.0           |
+|Gia Lai      |Phú Thiện    |512        |15            |504.07        |98.45           |
+|Gia Lai      |Đăk Pơ       |502        |0             |502.0         |100.0           |
+|Gia Lai      |Ayun Pa      |303        |37            |285.86        |94.34           |
+|Gia Lai      |Pleiku       |265        |0             |265.0         |100.0           |
+|Gia Lai      |An Khê       |203        |0             |203.0         |100.0           |
++-------------+-------------+-----------+--------------+--------------+----------------+
+

@@ -1,0 +1,90 @@
+{
+  "notebooks\\01_data_collection\\01_00_KiemKeDuLieu.ipynb": [
+    {
+      "cell": 3,
+      "usage": [
+        "geopandas"
+      ]
+    },
+    {
+      "cell": 5,
+      "usage": [
+        "pyogrio",
+        "read_file"
+      ]
+    }
+  ],
+  "notebooks\\01_data_collection\\01_03_ThuThap_RanhGioi_GIS.ipynb": [
+    {
+      "cell": 2,
+      "usage": [
+        "pyogrio",
+        "geopandas"
+      ]
+    },
+    {
+      "cell": 3,
+      "usage": [
+        "pyogrio",
+        "read_file"
+      ]
+    },
+    {
+      "cell": 6,
+      "usage": [
+        "to_file"
+      ]
+    }
+  ],
+  "notebooks\\01_data_collection\\01_04_TaoLuoi_KhongGian_1km.ipynb": [
+    {
+      "cell": 2,
+      "usage": [
+        "pyogrio",
+        "geopandas"
+      ]
+    },
+    {
+      "cell": 3,
+      "usage": [
+        "read_file"
+      ]
+    },
+    {
+      "cell": 6,
+      "usage": [
+        "read_file"
+      ]
+    },
+    {
+      "cell": 7,
+      "usage": [
+        "to_file"
+      ]
+    }
+  ],
+  "notebooks\\01_data_collection\\01_05_ThuThap_DEM.ipynb": [
+    {
+      "cell": 9,
+      "usage": [
+        "geopandas",
+        "read_file"
+      ]
+    }
+  ],
+  "notebooks\\06_evaluation\\06_05_XuatDuLieu_Website.ipynb": [
+    {
+      "cell": 2,
+      "usage": [
+        "geopandas"
+      ]
+    },
+    {
+      "cell": 3,
+      "usage": [
+        "read_file",
+        "to_file"
+      ]
+    }
+  ]
+}

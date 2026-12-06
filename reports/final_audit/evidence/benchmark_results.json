@@ -1,0 +1,85 @@
+{
+  "dataset": "suitability_maize_staging + suitability_peanut_staging (531,840 rows)",
+  "task_description": "Filter suitability_score >= 65.0 and aggregate count + avg(suitability_score) by (district_name, crop_id)",
+  "spark_config": {
+    "master": "local[*]",
+    "driver_memory": "4g",
+    "shuffle_partitions": 8
+  },
+  "n_runs": 5,
+  "compute_engines": [
+    {
+      "engine": "Spark_RDD",
+      "runs_sec": [
+        28.9775,
+        28.7811,
+        28.8005,
+        29.5823,
+        29.5297
+      ],
+      "median_sec": 28.9775,
+      "mean_sec": 29.1342,
+      "min_sec": 28.7811,
+      "max_sec": 29.5823,
+      "std_sec": 0.393
+    },
+    {
+      "engine": "Spark_DataFrame_DSL",
+      "runs_sec": [
+        0.3299,
+        0.2598,
+        0.2187,
+        0.2519,
+        0.252
+      ],
+      "median_sec": 0.252,
+      "mean_sec": 0.2625,
+      "min_sec": 0.2187,
+      "max_sec": 0.3299,
+      "std_sec": 0.0409
+    },
+    {
+      "engine": "Spark_SQL",
+      "runs_sec": [
+        0.3584,
+        0.2514,
+        0.2502,
+        0.2153,
+        0.2209
+      ],
+      "median_sec": 0.2502,
+      "mean_sec": 0.2592,
+      "min_sec": 0.2153,
+      "max_sec": 0.3584,
+      "std_sec": 0.0578
+    }
+  ],
+  "storage_io": [
+    {
+      "source": "HDFS_Parquet_Read_Agg",
+      "runs_sec": [
+        10.9445,
+        0.2713,
+        0.3053,
+        0.2645,
+        0.3155
+      ],
+      "median_sec": 0.3053,
+      "min_sec": 0.2645,
+      "max_sec": 10.9445
+    },
+    {
+      "source": "Local_Parquet_Read_Agg",
+      "runs_sec": [
+        0.2938,
+        0.1996,
+        0.2044,
+        0.2551,
+        0.1902
+      ],
+      "median_sec": 0.2044,
+      "min_sec": 0.1902,
+      "max_sec": 0.2938
+    }
+  ]
+}

@@ -1,0 +1,145 @@
+﻿crop_id,water_regime,feature,feature_label,n_grid_valid,r_grid_yield,r_grid_six,n_pixel_valid,r_pixel_yield,r_pixel_six
+GRD,irrigated,elevation_mean_m,Elevation (m),21701,-0.2764,-0.4257,304,-0.2416,-0.4288
+GRD,irrigated,slope_mean_deg,Slope (deg),21701,-0.1765,-0.5359,304,-0.2608,-0.789
+GRD,irrigated,phh2o_0_15cm_pH,Soil pH (0-15cm),21701,0.244,0.4569,304,0.2256,0.4996
+GRD,irrigated,sand_0_15cm_pct,Soil Sand (%),21701,-0.1845,-0.0825,304,-0.2067,-0.1314
+GRD,irrigated,clay_0_15cm_pct,Soil Clay (%),21701,0.0302,0.0737,304,0.0241,0.1256
+GRD,irrigated,soc_0_15cm_g_kg,Soil SOC (g/kg),21701,-0.2272,-0.5835,304,-0.2777,-0.6925
+GRD,irrigated,cec_0_15cm_cmolc_kg,Soil CEC (cmolc/kg),21701,-0.0044,-0.1209,304,-0.0508,-0.148
+GRD,irrigated,clim_temp_annual_mean_c,Annual Temp (C),21701,0.085,0.2996,304,0.0685,0.2997
+GRD,irrigated,clim_precip_annual_mm,Annual Precip (mm),21701,-0.2256,-0.3521,304,-0.245,-0.3652
+GRD,irrigated,clim_water_deficit_annual_mm,Annual Water Deficit (mm),21701,-0.2256,-0.3781,304,-0.2418,-0.393
+GRD,irrigated,crop_cycle_precip_mm,Crop-Cycle Precip (mm),21701,0.0684,0.2339,304,0.0745,0.2349
+GRD,irrigated,crop_cycle_temp_mean_c,Crop-Cycle Temp (C),21701,-0.0064,0.253,304,0.0254,0.2635
+GRD,rainfed,elevation_mean_m,Elevation (m),21701,-0.2558,-0.3907,304,-0.2222,-0.397
+GRD,rainfed,slope_mean_deg,Slope (deg),21701,-0.1882,-0.5381,304,-0.2735,-0.7959
+GRD,rainfed,phh2o_0_15cm_pH,Soil pH (0-15cm),21701,0.2149,0.4029,304,0.1937,0.439
+GRD,rainfed,sand_0_15cm_pct,Soil Sand (%),21701,-0.1439,-0.0595,304,-0.1606,-0.1027
+GRD,rainfed,clay_0_15cm_pct,Soil Clay (%),21701,0.0467,0.0615,304,0.0554,0.1142
+GRD,rainfed,soc_0_15cm_g_kg,Soil SOC (g/kg),21701,-0.2484,-0.6103,304,-0.2861,-0.7261
+GRD,rainfed,cec_0_15cm_cmolc_kg,Soil CEC (cmolc/kg),21701,-0.0447,-0.1783,304,-0.0912,-0.2198
+GRD,rainfed,clim_temp_annual_mean_c,Annual Temp (C),21701,0.1084,0.3533,304,0.1003,0.3563
+GRD,rainfed,clim_precip_annual_mm,Annual Precip (mm),21701,-0.2309,-0.3851,304,-0.2353,-0.3965
+GRD,rainfed,clim_water_deficit_annual_mm,Annual Water Deficit (mm),21701,-0.2342,-0.4129,304,-0.2379,-0.4272
+GRD,rainfed,crop_cycle_precip_mm,Crop-Cycle Precip (mm),21701,0.1001,0.3066,304,0.0953,0.3053
+GRD,rainfed,crop_cycle_temp_mean_c,Crop-Cycle Temp (C),21701,0.0598,0.3205,304,0.0862,0.3323
+GRM,irrigated,elevation_mean_m,Elevation (m),21701,-0.3357,-0.4088,304,-0.3267,-0.4181
+GRM,irrigated,slope_mean_deg,Slope (deg),21701,-0.2654,-0.5424,304,-0.3913,-0.7973
+GRM,irrigated,phh2o_0_15cm_pH,Soil pH (0-15cm),21701,0.2491,0.422,304,0.2413,0.4637
+GRM,irrigated,sand_0_15cm_pct,Soil Sand (%),21701,-0.0628,-0.0359,304,-0.0602,-0.0726
+GRM,irrigated,clay_0_15cm_pct,Soil Clay (%),21701,-0.0459,0.031,304,-0.0722,0.0785
+GRM,irrigated,soc_0_15cm_g_kg,Soil SOC (g/kg),21701,-0.4151,-0.6194,304,-0.5009,-0.7334
+GRM,irrigated,cec_0_15cm_cmolc_kg,Soil CEC (cmolc/kg),21701,-0.1654,-0.1811,304,-0.2497,-0.223
+GRM,irrigated,clim_temp_annual_mean_c,Annual Temp (C),21701,0.2393,0.3474,304,0.2157,0.3458
+GRM,irrigated,clim_precip_annual_mm,Annual Precip (mm),21701,-0.4432,-0.4082,304,-0.4719,-0.4162
+GRM,irrigated,clim_water_deficit_annual_mm,Annual Water Deficit (mm),21701,-0.4496,-0.4321,304,-0.4742,-0.4426
+GRM,irrigated,crop_cycle_precip_mm,Crop-Cycle Precip (mm),21701,0.2874,0.3463,304,0.3053,0.3505
+GRM,irrigated,crop_cycle_temp_mean_c,Crop-Cycle Temp (C),21701,0.2343,0.3355,304,0.2499,0.3442
+GRM,rainfed,elevation_mean_m,Elevation (m),21701,-0.3294,-0.3683,304,-0.3193,-0.3799
+GRM,rainfed,slope_mean_deg,Slope (deg),21701,-0.2621,-0.5451,304,-0.3846,-0.8033
+GRM,rainfed,phh2o_0_15cm_pH,Soil pH (0-15cm),21701,0.2496,0.3731,304,0.2425,0.4096
+GRM,rainfed,sand_0_15cm_pct,Soil Sand (%),21701,-0.0648,-0.0024,304,-0.0692,-0.0322
+GRM,rainfed,clay_0_15cm_pct,Soil Clay (%),21701,-0.0222,0.0254,304,-0.0327,0.0733
+GRM,rainfed,soc_0_15cm_g_kg,Soil SOC (g/kg),21701,-0.4008,-0.641,304,-0.4784,-0.7607
+GRM,rainfed,cec_0_15cm_cmolc_kg,Soil CEC (cmolc/kg),21701,-0.1641,-0.2224,304,-0.2406,-0.2739
+GRM,rainfed,clim_temp_annual_mean_c,Annual Temp (C),21701,0.2314,0.3827,304,0.217,0.3817
+GRM,rainfed,clim_precip_annual_mm,Annual Precip (mm),21701,-0.4242,-0.4427,304,-0.4419,-0.4502
+GRM,rainfed,clim_water_deficit_annual_mm,Annual Water Deficit (mm),21701,-0.4331,-0.4672,304,-0.4491,-0.4773
+GRM,rainfed,crop_cycle_precip_mm,Crop-Cycle Precip (mm),21701,0.276,0.4145,304,0.2888,0.4167
+GRM,rainfed,crop_cycle_temp_mean_c,Crop-Cycle Temp (C),21701,0.2358,0.4079,304,0.2526,0.4146
+MZE,irrigated,elevation_mean_m,Elevation (m),21701,-0.4354,-0.4214,304,-0.4426,-0.4274
+MZE,irrigated,slope_mean_deg,Slope (deg),21701,-0.2738,-0.4851,304,-0.4123,-0.7236
+MZE,irrigated,phh2o_0_15cm_pH,Soil pH (0-15cm),21701,0.3299,0.3932,304,0.3592,0.4291
+MZE,irrigated,sand_0_15cm_pct,Soil Sand (%),21701,-0.0743,-0.014,304,-0.0911,-0.0404
+MZE,irrigated,clay_0_15cm_pct,Soil Clay (%),21701,0.194,0.1556,304,0.228,0.2209
+MZE,irrigated,soc_0_15cm_g_kg,Soil SOC (g/kg),21701,-0.3791,-0.5711,304,-0.4476,-0.6831
+MZE,irrigated,cec_0_15cm_cmolc_kg,Soil CEC (cmolc/kg),21701,-0.1529,-0.2208,304,-0.2001,-0.2712
+MZE,irrigated,clim_temp_annual_mean_c,Annual Temp (C),21701,0.174,0.2662,304,0.1784,0.2773
+MZE,irrigated,clim_precip_annual_mm,Annual Precip (mm),21701,-0.2784,-0.3211,304,-0.2918,-0.3377
+MZE,irrigated,clim_water_deficit_annual_mm,Annual Water Deficit (mm),21701,-0.2983,-0.3491,304,-0.3114,-0.3678
+MZE,irrigated,crop_cycle_precip_mm,Crop-Cycle Precip (mm),21701,0.1527,0.2479,304,0.1511,0.2524
+MZE,irrigated,crop_cycle_temp_mean_c,Crop-Cycle Temp (C),21701,0.2181,0.3528,304,0.2272,0.3673
+MZE,rainfed,elevation_mean_m,Elevation (m),21701,-0.431,-0.4145,304,-0.4377,-0.421
+MZE,rainfed,slope_mean_deg,Slope (deg),21701,-0.2583,-0.4866,304,-0.3882,-0.7279
+MZE,rainfed,phh2o_0_15cm_pH,Soil pH (0-15cm),21701,0.3295,0.3863,304,0.3599,0.4222
+MZE,rainfed,sand_0_15cm_pct,Soil Sand (%),21701,-0.0816,-0.0146,304,-0.1022,-0.0439
+MZE,rainfed,clay_0_15cm_pct,Soil Clay (%),21701,0.2187,0.1616,304,0.2592,0.2281
+MZE,rainfed,soc_0_15cm_g_kg,Soil SOC (g/kg),21701,-0.3528,-0.5769,304,-0.4153,-0.691
+MZE,rainfed,cec_0_15cm_cmolc_kg,Soil CEC (cmolc/kg),21701,-0.1322,-0.2259,304,-0.1698,-0.2771
+MZE,rainfed,clim_temp_annual_mean_c,Annual Temp (C),21701,0.1425,0.2689,304,0.1492,0.2827
+MZE,rainfed,clim_precip_annual_mm,Annual Precip (mm),21701,-0.2466,-0.3255,304,-0.2581,-0.3434
+MZE,rainfed,clim_water_deficit_annual_mm,Annual Water Deficit (mm),21701,-0.2668,-0.3537,304,-0.2784,-0.3743
+MZE,rainfed,crop_cycle_precip_mm,Crop-Cycle Precip (mm),21701,0.1121,0.2569,304,0.1081,0.2625
+MZE,rainfed,crop_cycle_temp_mean_c,Crop-Cycle Temp (C),21701,0.19,0.3597,304,0.1966,0.3734
+SES,irrigated,elevation_mean_m,Elevation (m),21701,-0.3471,-0.3627,304,-0.3619,-0.38
+SES,irrigated,slope_mean_deg,Slope (deg),21701,-0.3004,-0.4459,304,-0.4641,-0.6665
+SES,irrigated,phh2o_0_15cm_pH,Soil pH (0-15cm),21701,0.2199,0.2999,304,0.2395,0.3295
+SES,irrigated,sand_0_15cm_pct,Soil Sand (%),21701,0.0811,0.0204,304,0.0998,0.0065
+SES,irrigated,clay_0_15cm_pct,Soil Clay (%),21701,0.1547,0.144,304,0.1822,0.2009
+SES,irrigated,soc_0_15cm_g_kg,Soil SOC (g/kg),21701,-0.4922,-0.6314,304,-0.5986,-0.7558
+SES,irrigated,cec_0_15cm_cmolc_kg,Soil CEC (cmolc/kg),21701,-0.3241,-0.3261,304,-0.4161,-0.4014
+SES,irrigated,clim_temp_annual_mean_c,Annual Temp (C),21701,0.2371,0.307,304,0.2455,0.3203
+SES,irrigated,clim_precip_annual_mm,Annual Precip (mm),21701,-0.3715,-0.4092,304,-0.3972,-0.4296
+SES,irrigated,clim_water_deficit_annual_mm,Annual Water Deficit (mm),21701,-0.3907,-0.4369,304,-0.4151,-0.4602
+SES,irrigated,crop_cycle_precip_mm,Crop-Cycle Precip (mm),21701,0.1589,0.2302,304,0.172,0.2404
+SES,irrigated,crop_cycle_temp_mean_c,Crop-Cycle Temp (C),21701,0.2164,0.2918,304,0.2181,0.3022
+SES,rainfed,elevation_mean_m,Elevation (m),21701,-0.374,-0.327,304,-0.3887,-0.3414
+SES,rainfed,slope_mean_deg,Slope (deg),21701,-0.3063,-0.4502,304,-0.4611,-0.6694
+SES,rainfed,phh2o_0_15cm_pH,Soil pH (0-15cm),21701,0.2572,0.2811,304,0.2801,0.3015
+SES,rainfed,sand_0_15cm_pct,Soil Sand (%),21701,0.0574,0.0378,304,0.0825,0.0268
+SES,rainfed,clay_0_15cm_pct,Soil Clay (%),21701,0.1966,0.1375,304,0.2251,0.1969
+SES,rainfed,soc_0_15cm_g_kg,Soil SOC (g/kg),21701,-0.4684,-0.6393,304,-0.5554,-0.7632
+SES,rainfed,cec_0_15cm_cmolc_kg,Soil CEC (cmolc/kg),21701,-0.2895,-0.3251,304,-0.3782,-0.4057
+SES,rainfed,clim_temp_annual_mean_c,Annual Temp (C),21701,0.2073,0.2964,304,0.2172,0.3176
+SES,rainfed,clim_precip_annual_mm,Annual Precip (mm),21701,-0.3268,-0.403,304,-0.3509,-0.4243
+SES,rainfed,clim_water_deficit_annual_mm,Annual Water Deficit (mm),21701,-0.3482,-0.4303,304,-0.3709,-0.4548
+SES,rainfed,crop_cycle_precip_mm,Crop-Cycle Precip (mm),21701,0.1218,0.2182,304,0.133,0.2342
+SES,rainfed,crop_cycle_temp_mean_c,Crop-Cycle Temp (C),21701,0.1932,0.2813,304,0.197,0.3
+SOY,irrigated,elevation_mean_m,Elevation (m),21701,-0.4082,-0.4333,304,-0.3955,-0.4414
+SOY,irrigated,slope_mean_deg,Slope (deg),21701,-0.3037,-0.5536,304,-0.4399,-0.815
+SOY,irrigated,phh2o_0_15cm_pH,Soil pH (0-15cm),21701,0.3224,0.4473,304,0.3158,0.4872
+SOY,irrigated,sand_0_15cm_pct,Soil Sand (%),21701,-0.1385,-0.0565,304,-0.1473,-0.0933
+SOY,irrigated,clay_0_15cm_pct,Soil Clay (%),21701,-0.0372,0.0195,304,-0.063,0.0676
+SOY,irrigated,soc_0_15cm_g_kg,Soil SOC (g/kg),21701,-0.4243,-0.6317,304,-0.5089,-0.7489
+SOY,irrigated,cec_0_15cm_cmolc_kg,Soil CEC (cmolc/kg),21701,-0.1452,-0.1788,304,-0.221,-0.2233
+SOY,irrigated,clim_temp_annual_mean_c,Annual Temp (C),21701,0.2533,0.3537,304,0.2337,0.3558
+SOY,irrigated,clim_precip_annual_mm,Annual Precip (mm),21701,-0.435,-0.4156,304,-0.4636,-0.4265
+SOY,irrigated,clim_water_deficit_annual_mm,Annual Water Deficit (mm),21701,-0.4407,-0.4402,304,-0.4662,-0.4539
+SOY,irrigated,crop_cycle_precip_mm,Crop-Cycle Precip (mm),21701,0.226,0.3051,304,0.2379,0.3091
+SOY,irrigated,crop_cycle_temp_mean_c,Crop-Cycle Temp (C),21701,0.1583,0.3036,304,0.1816,0.319
+SOY,rainfed,elevation_mean_m,Elevation (m),21701,-0.3627,-0.379,304,-0.3594,-0.3946
+SOY,rainfed,slope_mean_deg,Slope (deg),21701,-0.2658,-0.5493,304,-0.3852,-0.8116
+SOY,rainfed,phh2o_0_15cm_pH,Soil pH (0-15cm),21701,0.2378,0.3883,304,0.2306,0.4315
+SOY,rainfed,sand_0_15cm_pct,Soil Sand (%),21701,-0.0953,-0.0427,304,-0.0909,-0.0848
+SOY,rainfed,clay_0_15cm_pct,Soil Clay (%),21701,-0.0883,-0.0698,304,-0.1236,-0.0311
+SOY,rainfed,soc_0_15cm_g_kg,Soil SOC (g/kg),21701,-0.3738,-0.6029,304,-0.438,-0.714
+SOY,rainfed,cec_0_15cm_cmolc_kg,Soil CEC (cmolc/kg),21701,-0.181,-0.186,304,-0.2657,-0.2284
+SOY,rainfed,clim_temp_annual_mean_c,Annual Temp (C),21701,0.336,0.4664,304,0.3132,0.4619
+SOY,rainfed,clim_precip_annual_mm,Annual Precip (mm),21701,-0.4568,-0.463,304,-0.4768,-0.4603
+SOY,rainfed,clim_water_deficit_annual_mm,Annual Water Deficit (mm),21701,-0.4659,-0.4881,304,-0.4831,-0.4892
+SOY,rainfed,crop_cycle_precip_mm,Crop-Cycle Precip (mm),21701,0.2603,0.3898,304,0.2622,0.3826
+SOY,rainfed,crop_cycle_temp_mean_c,Crop-Cycle Temp (C),21701,0.1676,0.3353,304,0.1876,0.3437
+SPO,irrigated,elevation_mean_m,Elevation (m),21701,-0.2025,-0.4107,304,-0.158,-0.4155
+SPO,irrigated,slope_mean_deg,Slope (deg),21701,-0.2877,-0.5367,304,-0.3871,-0.7894
+SPO,irrigated,phh2o_0_15cm_pH,Soil pH (0-15cm),21701,0.1868,0.4422,304,0.1194,0.477
+SPO,irrigated,sand_0_15cm_pct,Soil Sand (%),21701,-0.0231,-0.0863,304,0.0206,-0.1319
+SPO,irrigated,clay_0_15cm_pct,Soil Clay (%),21701,-0.1051,0.0495,304,-0.113,0.1048
+SPO,irrigated,soc_0_15cm_g_kg,Soil SOC (g/kg),21701,-0.5193,-0.6142,304,-0.5962,-0.7312
+SPO,irrigated,cec_0_15cm_cmolc_kg,Soil CEC (cmolc/kg),21701,-0.2142,-0.1521,304,-0.3131,-0.1932
+SPO,irrigated,clim_temp_annual_mean_c,Annual Temp (C),21701,0.1544,0.3045,304,0.1565,0.3175
+SPO,irrigated,clim_precip_annual_mm,Annual Precip (mm),21701,-0.5272,-0.3791,304,-0.5311,-0.3958
+SPO,irrigated,clim_water_deficit_annual_mm,Annual Water Deficit (mm),21701,-0.5226,-0.4051,304,-0.5276,-0.425
+SPO,irrigated,crop_cycle_precip_mm,Crop-Cycle Precip (mm),21701,0.0953,0.1558,304,0.1062,0.1548
+SPO,irrigated,crop_cycle_temp_mean_c,Crop-Cycle Temp (C),21701,0.2515,0.2736,304,0.2881,0.2921
+SPO,rainfed,elevation_mean_m,Elevation (m),21701,-0.1883,-0.3734,304,-0.1536,-0.3851
+SPO,rainfed,slope_mean_deg,Slope (deg),21701,-0.278,-0.5516,304,-0.3791,-0.8105
+SPO,rainfed,phh2o_0_15cm_pH,Soil pH (0-15cm),21701,0.1396,0.4001,304,0.0789,0.4372
+SPO,rainfed,sand_0_15cm_pct,Soil Sand (%),21701,-0.006,-0.0578,304,0.0267,-0.1032
+SPO,rainfed,clay_0_15cm_pct,Soil Clay (%),21701,-0.1481,0.0006,304,-0.1506,0.0506
+SPO,rainfed,soc_0_15cm_g_kg,Soil SOC (g/kg),21701,-0.4671,-0.6321,304,-0.5282,-0.7475
+SPO,rainfed,cec_0_15cm_cmolc_kg,Soil CEC (cmolc/kg),21701,-0.2262,-0.1783,304,-0.3166,-0.2199
+SPO,rainfed,clim_temp_annual_mean_c,Annual Temp (C),21701,0.2558,0.3825,304,0.2564,0.3892
+SPO,rainfed,clim_precip_annual_mm,Annual Precip (mm),21701,-0.5304,-0.4323,304,-0.5159,-0.4404
+SPO,rainfed,clim_water_deficit_annual_mm,Annual Water Deficit (mm),21701,-0.5305,-0.4592,304,-0.5189,-0.4711
+SPO,rainfed,crop_cycle_precip_mm,Crop-Cycle Precip (mm),21701,0.1535,0.2427,304,0.1532,0.2295
+SPO,rainfed,crop_cycle_temp_mean_c,Crop-Cycle Temp (C),21701,0.2494,0.3303,304,0.2777,0.3413

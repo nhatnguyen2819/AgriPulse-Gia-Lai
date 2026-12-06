@@ -1,0 +1,15 @@
+﻿crop_id,crop_name,criteria_group,parameter_name,optimal_range_s1,moderate_range_s2,marginal_range_s3,unsuitable_range_n,weight_pct,governing_standard
+maize,Ngô lấy hạt,Địa hình,Độ dốc (Slope),0 - 8°,8 - 15°,15 - 25°,> 25°,17.5,TCVN 8409:2010 Cấp I-II
+maize,Ngô lấy hạt,Địa hình,Độ cao (Elevation),200 - 800m,50 - 200m; 800 - 1000m,1000 - 1200m,> 1200m,7.5,Phân tầng sinh thái Tây Nguyên
+maize,Ngô lấy hạt,Thổ nhưỡng,Độ chua đất (pH),5.5 - 7.0,5.0 - 5.5; 7.0 - 7.5,4.5 - 5.0,< 4.5 hoặc > 8.0,12.25,Giáo trình Cây Lương thực
+maize,Ngô lấy hạt,Thổ nhưỡng,Cơ cấu hạt (Sét & Cát),"Sét 20-35%, Cát 20-50%","Sét 35-45%, Cát 50-65%","Sét > 45%, Cát > 65%",Cát biển > 80%,14.0,Đất đỏ bazan thịt pha sét
+maize,Ngô lấy hạt,Thổ nhưỡng,Chất hữu cơ (SOC),> 20 g/kg,12 - 20 g/kg,8 - 12 g/kg,< 8 g/kg,8.75,Đánh giá phì nhiêu đất FAO
+maize,Ngô lấy hạt,Khí hậu,Tổng mưa chu kỳ 4 tháng,550 - 850 mm,400 - 550; 850 - 1100 mm,300 - 400; 1100 - 1400 mm,< 300 hoặc > 1400 mm,20.0,Nhu cầu nước tưới ngô FAO
+maize,Ngô lấy hạt,Khí hậu,Nhiệt độ TB vụ,23 - 28°C,20 - 23; 28 - 31°C,18 - 20; 31 - 33°C,< 18 hoặc > 33°C,20.0,Ngưỡng sinh lý cây ngô C4
+peanut,Lạc (Đậu phộng),Địa hình,Độ dốc (Slope),0 - 5°,5 - 10°,10 - 15°,> 15°,17.5,TCVN 8409:2010 Cấp I
+peanut,Lạc (Đậu phộng),Địa hình,Độ cao (Elevation),0 - 300m,300 - 600m,600 - 800m,> 800m,7.5,Sinh thái vùng đồi ven biển
+peanut,Lạc (Đậu phộng),Thổ nhưỡng,Độ chua đất (pH),5.8 - 6.8,5.2 - 5.8; 6.8 - 7.5,4.8 - 5.2,< 4.8 hoặc > 7.8,12.25,Nốt sần cố định đạm Rhizobium
+peanut,Lạc (Đậu phộng),Thổ nhưỡng,Cơ cấu hạt (Sát pha),"Cát 45-75%, Sét < 20%","Cát 30-45%, Sét 20-30%","Cát < 30%, Sét 30-40%",Sét nặng > 40%,14.0,Đất cát pha tơi xốp đâm tia
+peanut,Lạc (Đậu phộng),Thổ nhưỡng,Chất hữu cơ (SOC),> 15 g/kg,10 - 15 g/kg,6 - 10 g/kg,< 6 g/kg,8.75,Thổ nhưỡng cây họ đậu
+peanut,Lạc (Đậu phộng),Khí hậu,Tổng mưa chu kỳ 4 tháng,450 - 700 mm,350 - 450; 700 - 900 mm,250 - 350; 900 - 1100 mm,< 250 hoặc > 1100 mm,20.0,Nhu cầu nước cây lạc ICRISAT
+peanut,Lạc (Đậu phộng),Khí hậu,Nhiệt độ TB vụ,24 - 30°C,21 - 24; 30 - 32°C,19 - 21; 32 - 34°C,< 19 hoặc > 34°C,20.0,Cây ưa ấm nhiệt đới

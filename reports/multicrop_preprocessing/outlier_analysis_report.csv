@@ -1,0 +1,11 @@
+﻿column_name,source_table,unit,valid_eligible_n,q1,median,q3,iqr,lower_fence,upper_fence,min_val,max_val,outliers_below_lower,outliers_above_upper,outliers_total,outlier_pct,treatment_policy
+elevation_mean_m,terrain_dem_1km_staging,m,21701,215.5556,416.0,673.8889,458.3334,-471.9445,1361.389,-1.2222,1672.3334,0,101,101,0.47,Preserved valid natural/geophysical extreme with boolean flag (no blind winsorization)
+slope_mean_deg,terrain_dem_1km_staging,deg,21701,2.153,4.8798,11.1486,8.9955,-11.3403,24.6419,0.0507,32.7789,0,186,186,0.86,Preserved valid natural/geophysical extreme with boolean flag (no blind winsorization)
+phh2o_0_15cm_pH,soilgrids_1km_staging,pH,21701,5.63,5.8,6.0,0.37,5.075,6.555,5.2,6.7,0,77,77,0.35,Preserved valid natural/geophysical extreme with boolean flag (no blind winsorization)
+sand_0_15cm_pct,soilgrids_1km_staging,%,21701,33.5,35.07,36.6,3.1,28.85,41.25,27.03,42.23,26,21,47,0.22,Preserved valid natural/geophysical extreme with boolean flag (no blind winsorization)
+clay_0_15cm_pct,soilgrids_1km_staging,%,21701,31.27,33.23,34.93,3.66,25.78,40.42,23.8,42.17,54,41,95,0.44,Preserved valid natural/geophysical extreme with boolean flag (no blind winsorization)
+silt_0_15cm_pct,soilgrids_1km_staging,%,21701,29.87,31.9,33.8,3.93,23.975,39.695,23.1,41.5,2,11,13,0.06,Preserved valid natural/geophysical extreme with boolean flag (no blind winsorization)
+soc_0_15cm_g_kg,soilgrids_1km_staging,g/kg,21701,24.67,30.67,40.33,15.66,1.18,63.82,14.57,92.63,0,208,208,0.96,Preserved valid natural/geophysical extreme with boolean flag (no blind winsorization)
+bdod_0_15cm_g_cm3,soilgrids_1km_staging,g/cm3,21701,1.16,1.23,1.28,0.12,0.98,1.46,0.75,1.44,24,0,24,0.11,Preserved valid natural/geophysical extreme with boolean flag (no blind winsorization)
+cec_0_15cm_cmolc_kg,soilgrids_1km_staging,cmolc/kg,21701,18.97,20.1,21.5,2.53,15.175,25.295,14.17,32.77,17,299,316,1.46,Preserved valid natural/geophysical extreme with boolean flag (no blind winsorization)
+nitrogen_0_15cm_g_kg,soilgrids_1km_staging,g/kg,21701,2.03,2.44,3.02,0.99,0.545,4.505,1.28,9.09,0,117,117,0.54,Preserved valid natural/geophysical extreme with boolean flag (no blind winsorization)

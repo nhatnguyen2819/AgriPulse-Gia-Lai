@@ -1,0 +1,199 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+================================================================================
+KHỞI TẠO SPARKSESSION THÀNH CÔNG [2026-12-02 10:09:58]
+Spark Version : 4.2.0
+Spark Master  : local[*]
+HDFS Endpoint : hdfs://localhost:9000
+================================================================================
+
+================================================================================
+KIỂM TRA CÁC TẬP DỮ LIỆU ĐỌC TỪ HDFS VÀO SPARK DATAFRAME:
+================================================================================
+
+1. df_climate : 3,276 dòng, 13 cột
+
+2. df_soil    : 22,160 dòng, 33 cột
+
+3. df_terrain : 22,160 dòng, 13 cột
+4. df_gaez    : 22,160 dòng, 21 cột
+--------------------------------------------------------------------------------
+LƯỢC ĐỒ df_climate (printSchema):
+root
+ |-- climate_cell_id: string (nullable = true)
+ |-- year_month: integer (nullable = true)
+ |-- year: integer (nullable = true)
+ |-- month: integer (nullable = true)
+ |-- source_latitude: double (nullable = true)
+ |-- source_longitude: double (nullable = true)
+ |-- T2M: double (nullable = true)
+ |-- T2M_MAX: double (nullable = true)
+ |-- T2M_MIN: double (nullable = true)
+ |-- PRECTOTCORR: double (nullable = true)
+ |-- RH2M: double (nullable = true)
+ |-- WS10M: double (nullable = true)
+ |-- ALLSKY_SFC_SW_DWN: double (nullable = true)
+
+--------------------------------------------------------------------------------
+3 DÒNG DỮ LIỆU MẪU df_soil (show):
+
++-----------+---------------+---------------+---------------+---------------+------------------------+
+|grid_id    |phh2o_0_15cm_pH|sand_0_15cm_pct|clay_0_15cm_pct|soc_0_15cm_g_kg|usda_texture_0_15cm     |
++-----------+---------------+---------------+---------------+---------------+------------------------+
+|GL1K_004097|5.93           |34.27          |33.9           |31.5           |Thịt pha sét (Clay Loam)|
+|GL1K_004098|5.7            |36.37          |33.33          |34.53          |Thịt pha sét (Clay Loam)|
+|GL1K_004099|5.63           |35.63          |35.0           |39.03          |Thịt pha sét (Clay Loam)|
++-----------+---------------+---------------+---------------+---------------+------------------------+
+only showing top 3 rows
+
+================================================================================
+THỐNG KÊ MÔ TẢ ĐỘ DỐC VÀ ĐỘ CAO ĐỊA HÌNH (describe):
+================================================================================
+
++-------+------------------+------------------+
+|summary|  elevation_mean_m|    slope_mean_deg|
++-------+------------------+------------------+
+|  count|             22139|             22139|
+|   mean|451.18817478007946| 7.010367721503032|
+| stddev|302.79339705450184|6.0987700737267225|
+|    min|-32.55555725097656|               0.0|
+|    max|1672.3333740234375|  32.7789306640625|
++-------+------------------+------------------+
+
+================================================================================
+TƯƠNG QUAN GIỮA CẤP ĐỘ DỐC ĐỊA HÌNH VÀ CÁC THUỘC TÍNH ĐẤT (DataFrame DSL groupBy & agg):
+================================================================================
+
++----------------------+----------+---------------+-------------+------+------------+------------+------------+
+|slope_class_maize_tcvn|cell_count|avg_elevation_m|avg_slope_deg|avg_ph|avg_sand_pct|avg_clay_pct|avg_soc_g_kg|
++----------------------+----------+---------------+-------------+------+------------+------------+------------+
+|NULL                  |21        |NULL           |NULL         |5.68  |22.3        |19.9        |22.74       |
+|S1                    |7710      |296.6          |1.52         |5.97  |33.2        |31.7        |24.77       |
+|S2                    |6534      |509.1          |4.98         |5.79  |35.0        |32.4        |31.68       |
+|S3                    |5041      |534.2          |11.31        |5.72  |34.9        |32.8        |39.08       |
+|N                     |2854      |589.4          |18.9         |5.68  |34.6        |33.1        |44.32       |
++----------------------+----------+---------------+-------------+------+------------+------------+------------+
+
+
+================================================================================
+DANH SÁCH CÁC BẢNG ẢO TEMPVIEWS ĐÃ ĐĂNG KÝ THÀNH CÔNG:
+================================================================================
+
+  Bảng ảo: v_climate       | Loại: Temporary View | Catalog: Spark InMemory
+  Bảng ảo: v_gaez          | Loại: Temporary View | Catalog: Spark InMemory
+  Bảng ảo: v_soil          | Loại: Temporary View | Catalog: Spark InMemory
+  Bảng ảo: v_terrain       | Loại: Temporary View | Catalog: Spark InMemory
+================================================================================
+
+================================================================================
+KẾT QUẢ TRUY VẤN SPARKSQL TÍCH HỢP ĐA NGUỒN (GAEZ + DEM + SoilGrids):
+================================================================================
+
++-----------------+-----------+---------------+---------------+-------------+------+---------------+
+|suitability_class|total_cells|area_percentage|avg_elevation_m|avg_slope_deg|avg_ph|avg_yield_kg_ha|
++-----------------+-----------+---------------+---------------+-------------+------+---------------+
+|S2               |5033       |22.71          |245.3          |2.92         |5.97  |6153.8         |
+|S3               |16852      |76.05          |519.1          |8.25         |5.77  |3872.6         |
+|N                |275        |1.24           |53.9           |6.22         |6.22  |0.0            |
++-----------------+-----------+---------------+---------------+-------------+------+---------------+
+
+
+================================================================================
+PHÂN VÙNG TIỀM NĂNG CƠ GIỚI HÓA VÀ CANH TÁC NGÔ - LẠC (SPARKSQL):
+================================================================================
+
++----------------------------------------------+----------+--------------+-----------------+------------------+
+|zoning_category                               |cell_count|pct_total_area|maize_yield_kg_ha|peanut_yield_kg_ha|
++----------------------------------------------+----------+--------------+-----------------+------------------+
+|Vùng Ưu tiên 1 (Đất bằng, pH tối ưu)          |13505     |60.94         |4833.7           |2062.0            |
+|Vùng Ưu tiên 3 (Đồi lượn sóng, pH tốt)        |4578      |20.66         |3867.9           |1827.1            |
+|Vùng Ưu tiên 2 (Đất bằng, pH hơi chua cần vôi)|739       |3.33          |3382.0           |1853.5            |
+|Vùng Hạn chế (Dốc cao > 15° hoặc đất chua)    |3338      |15.06         |3220.6           |1753.8            |
++----------------------------------------------+----------+--------------+-----------------+------------------+
+
+
+================================================================================
+KẾ HOẠCH TỐI ƯU HÓA TRUY VẤN CATALYST OPTIMIZER (df_sql_result.explain(True)):
+================================================================================
+== Parsed Logical Plan ==
+'Sort ['avg_yield_kg_ha DESC NULLS LAST], true
++- 'Aggregate ['g.mze_fao_class_rainfed], ['g.mze_fao_class_rainfed AS suitability_class#540, 'COUNT('g.grid_id) AS total_cells#541, 'ROUND((('COUNT('g.grid_id) * 100.0) / 22160.0), 2) AS area_percentage#542, 'ROUND('AVG('t.elevation_mean_m), 1) AS avg_elevation_m#543, 'ROUND('AVG('t.slope_mean_deg), 2) AS avg_slope_deg#544, 'ROUND('AVG('s.phh2o_0_15cm_pH), 2) AS avg_ph#545, 'ROUND('AVG('g.mze_yield_rainfed_kgha), 1) AS avg_yield_kg_ha#546]
+   +- 'Join Inner, ('g.grid_id = 's.grid_id)
+      :- 'Join Inner, ('g.grid_id = 't.grid_id)
+      :  :- 'SubqueryAlias g
+      :  :  +- 'UnresolvedRelation [v_gaez], [], false
+      :  +- 'SubqueryAlias t
+      :     +- 'UnresolvedRelation [v_terrain], [], false
+      +- 'SubqueryAlias s
+         +- 'UnresolvedRelation [v_soil], [], false
+
+== Analyzed Logical Plan ==
+suitability_class: string, total_cells: bigint, area_percentage: decimal(28,2), avg_elevation_m: double, avg_slope_deg: double, avg_ph: double, avg_yield_kg_ha: double
+Sort [avg_yield_kg_ha#546 DESC NULLS LAST], true
++- Aggregate [mze_fao_class_rainfed#64], [mze_fao_class_rainfed#64 AS suitability_class#540, count(grid_id#59) AS total_cells#541L, round(((cast(count(grid_id#59) as decimal(20,0)) * 100.0) / 22160.0), 2) AS area_percentage#542, round(avg(elevation_mean_m#47), 1) AS avg_elevation_m#543, round(avg(slope_mean_deg#52), 2) AS avg_slope_deg#544, round(avg(phh2o_0_15cm_pH#32), 2) AS avg_ph#545, round(avg(mze_yield_rainfed_kgha#65), 1) AS avg_yield_kg_ha#546]
+   +- Join Inner, (grid_id#59 = grid_id#13)
+      :- Join Inner, (grid_id#59 = grid_id#46)
+      :  :- SubqueryAlias g
+      :  :  +- SubqueryAlias v_gaez
+      :  :     +- View (`v_gaez`, [grid_id#59, centroid_lon#60, centroid_lat#61, mze_suit_index_rainfed#62, mze_suit_class_rainfed#63, mze_fao_class_rainfed#64, mze_yield_rainfed_kgha#65, mze_suit_index_irrigated#66, mze_suit_class_irrigated#67, mze_fao_class_irrigated#68, mze_yield_irrigated_kgha#69, peanut_suit_index_rainfed#70, peanut_suit_class_rainfed#71, peanut_fao_class_rainfed#72, peanut_yield_rainfed_kgha#73, peanut_suit_index_irrigated#74, peanut_suit_class_irrigated#75, peanut_fao_class_irrigated#76, peanut_yield_irrigated_kgha#77, has_valid_gaez_data#78, is_water_body#79])
+      :  :        +- Relation [grid_id#59,centroid_lon#60,centroid_lat#61,mze_suit_index_rainfed#62,mze_suit_class_rainfed#63,mze_fao_class_rainfed#64,mze_yield_rainfed_kgha#65,mze_suit_index_irrigated#66,mze_suit_class_irrigated#67,mze_fao_class_irrigated#68,mze_yield_irrigated_kgha#69,peanut_suit_index_rainfed#70,peanut_suit_class_rainfed#71,peanut_fao_class_rainfed#72,peanut_yield_rainfed_kgha#73,peanut_suit_index_irrigated#74,peanut_suit_class_irrigated#75,peanut_fao_class_irrigated#76,peanut_yield_irrigated_kgha#77,has_valid_gaez_data#78,is_water_body#79] parquet
+      :  +- SubqueryAlias t
+      :     +- SubqueryAlias v_terrain
+      :        +- View (`v_terrain`, [grid_id#46, elevation_mean_m#47, elevation_median_m#48, elevation_min_m#49, elevation_max_m#50, elevation_std_m#51, slope_mean_deg#52, slope_median_deg#53, slope_min_deg#54, slope_max_deg#55, slope_std_deg#56, slope_class_maize_tcvn#57, slope_class_peanut_tcvn#58])
+      :           +- Relation [grid_id#46,elevation_mean_m#47,elevation_median_m#48,elevation_min_m#49,elevation_max_m#50,elevation_std_m#51,slope_mean_deg#52,slope_median_deg#53,slope_min_deg#54,slope_max_deg#55,slope_std_deg#56,slope_class_maize_tcvn#57,slope_class_peanut_tcvn#58] parquet
+      +- SubqueryAlias s
+         +- SubqueryAlias v_soil
+            +- View (`v_soil`, [grid_id#13, phh2o_0_5cm_pH#14, sand_0_5cm_pct#15, clay_0_5cm_pct#16, silt_0_5cm_pct#17, soc_0_5cm_g_kg#18, bdod_0_5cm_g_cm3#19, cec_0_5cm_cmolc_kg#20, nitrogen_0_5cm_g_kg#21, usda_texture_0_5cm#22, phh2o_5_15cm_pH#23, sand_5_15cm_pct#24, clay_5_15cm_pct#25, silt_5_15cm_pct#26, soc_5_15cm_g_kg#27, bdod_5_15cm_g_cm3#28, cec_5_15cm_cmolc_kg#29, nitrogen_5_15cm_g_kg#30, usda_texture_5_15cm#31, phh2o_0_15cm_pH#32, sand_0_15cm_pct#33, clay_0_15cm_pct#34, silt_0_15cm_pct#35, soc_0_15cm_g_kg#36, bdod_0_15cm_g_cm3#37, ... 8 more fields])
+               +- Relation [grid_id#13,phh2o_0_5cm_pH#14,sand_0_5cm_pct#15,clay_0_5cm_pct#16,silt_0_5cm_pct#17,soc_0_5cm_g_kg#18,bdod_0_5cm_g_cm3#19,cec_0_5cm_cmolc_kg#20,nitrogen_0_5cm_g_kg#21,usda_texture_0_5cm#22,phh2o_5_15cm_pH#23,sand_5_15cm_pct#24,clay_5_15cm_pct#25,silt_5_15cm_pct#26,soc_5_15cm_g_kg#27,bdod_5_15cm_g_cm3#28,cec_5_15cm_cmolc_kg#29,nitrogen_5_15cm_g_kg#30,usda_texture_5_15cm#31,phh2o_0_15cm_pH#32,sand_0_15cm_pct#33,clay_0_15cm_pct#34,silt_0_15cm_pct#35,soc_0_15cm_g_kg#36,bdod_0_15cm_g_cm3#37,... 8 more fields] parquet
+
+== Optimized Logical Plan ==
+Sort [avg_yield_kg_ha#546 DESC NULLS LAST], true
++- Aggregate [mze_fao_class_rainfed#64], [mze_fao_class_rainfed#64 AS suitability_class#540, count(grid_id#59) AS total_cells#541L, round(((cast(count(grid_id#59) as decimal(20,0)) * 100.0) / 22160.0), 2) AS area_percentage#542, round(avg(elevation_mean_m#47), 1) AS avg_elevation_m#543, round(avg(slope_mean_deg#52), 2) AS avg_slope_deg#544, round(avg(phh2o_0_15cm_pH#32), 2) AS avg_ph#545, round(avg(mze_yield_rainfed_kgha#65), 1) AS avg_yield_kg_ha#546]
+   +- Project [grid_id#59, mze_fao_class_rainfed#64, mze_yield_rainfed_kgha#65, elevation_mean_m#47, slope_mean_deg#52, phh2o_0_15cm_pH#32]
+      +- Join Inner, (grid_id#59 = grid_id#13)
+         :- Project [grid_id#59, mze_fao_class_rainfed#64, mze_yield_rainfed_kgha#65, elevation_mean_m#47, slope_mean_deg#52]
+         :  +- Join Inner, (grid_id#59 = grid_id#46)
+         :     :- Project [grid_id#59, mze_fao_class_rainfed#64, mze_yield_rainfed_kgha#65]
+         :     :  +- Filter isnotnull(grid_id#59)
+         :     :     +- Relation [grid_id#59,centroid_lon#60,centroid_lat#61,mze_suit_index_rainfed#62,mze_suit_class_rainfed#63,mze_fao_class_rainfed#64,mze_yield_rainfed_kgha#65,mze_suit_index_irrigated#66,mze_suit_class_irrigated#67,mze_fao_class_irrigated#68,mze_yield_irrigated_kgha#69,peanut_suit_index_rainfed#70,peanut_suit_class_rainfed#71,peanut_fao_class_rainfed#72,peanut_yield_rainfed_kgha#73,peanut_suit_index_irrigated#74,peanut_suit_class_irrigated#75,peanut_fao_class_irrigated#76,peanut_yield_irrigated_kgha#77,has_valid_gaez_data#78,is_water_body#79] parquet
+         :     +- Project [grid_id#46, elevation_mean_m#47, slope_mean_deg#52]
+         :        +- Filter isnotnull(grid_id#46)
+         :           +- Relation [grid_id#46,elevation_mean_m#47,elevation_median_m#48,elevation_min_m#49,elevation_max_m#50,elevation_std_m#51,slope_mean_deg#52,slope_median_deg#53,slope_min_deg#54,slope_max_deg#55,slope_std_deg#56,slope_class_maize_tcvn#57,slope_class_peanut_tcvn#58] parquet
+         +- Project [grid_id#13, phh2o_0_15cm_pH#32]
+            +- Filter isnotnull(grid_id#13)
+               +- Relation [grid_id#13,phh2o_0_5cm_pH#14,sand_0_5cm_pct#15,clay_0_5cm_pct#16,silt_0_5cm_pct#17,soc_0_5cm_g_kg#18,bdod_0_5cm_g_cm3#19,cec_0_5cm_cmolc_kg#20,nitrogen_0_5cm_g_kg#21,usda_texture_0_5cm#22,phh2o_5_15cm_pH#23,sand_5_15cm_pct#24,clay_5_15cm_pct#25,silt_5_15cm_pct#26,soc_5_15cm_g_kg#27,bdod_5_15cm_g_cm3#28,cec_5_15cm_cmolc_kg#29,nitrogen_5_15cm_g_kg#30,usda_texture_5_15cm#31,phh2o_0_15cm_pH#32,sand_0_15cm_pct#33,clay_0_15cm_pct#34,silt_0_15cm_pct#35,soc_0_15cm_g_kg#36,bdod_0_15cm_g_cm3#37,... 8 more fields] parquet
+
+== Physical Plan ==
+AdaptiveSparkPlan isFinalPlan=false
++- Sort [avg_yield_kg_ha#546 DESC NULLS LAST], true, 0
+   +- Exchange rangepartitioning(avg_yield_kg_ha#546 DESC NULLS LAST, 200), ENSURE_REQUIREMENTS, [plan_id=1016]
+      +- HashAggregate(keys=[mze_fao_class_rainfed#64], functions=[count(grid_id#59), avg(elevation_mean_m#47), avg(slope_mean_deg#52), avg(phh2o_0_15cm_pH#32), avg(mze_yield_rainfed_kgha#65)], output=[suitability_class#540, total_cells#541L, area_percentage#542, avg_elevation_m#543, avg_slope_deg#544, avg_ph#545, avg_yield_kg_ha#546])
+         +- Exchange hashpartitioning(mze_fao_class_rainfed#64, 200), ENSURE_REQUIREMENTS, [plan_id=1013]
+            +- HashAggregate(keys=[mze_fao_class_rainfed#64], functions=[partial_count(grid_id#59), partial_avg(elevation_mean_m#47), partial_avg(slope_mean_deg#52), partial_avg(phh2o_0_15cm_pH#32), partial_avg(mze_yield_rainfed_kgha#65)], output=[mze_fao_class_rainfed#64, count#569L, sum#570, count#571L, sum#572, count#573L, sum#574, count#575L, sum#576, count#577L])
+               +- Project [grid_id#59, mze_fao_class_rainfed#64, mze_yield_rainfed_kgha#65, elevation_mean_m#47, slope_mean_deg#52, phh2o_0_15cm_pH#32]
+                  +- BroadcastHashJoin [grid_id#59], [grid_id#13], Inner, BuildRight, false, false
+                     :- Project [grid_id#59, mze_fao_class_rainfed#64, mze_yield_rainfed_kgha#65, elevation_mean_m#47, slope_mean_deg#52]
+                     :  +- BroadcastHashJoin [grid_id#59], [grid_id#46], Inner, BuildLeft, false, false
+                     :     :- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=1004]
+                     :     :  +- Filter isnotnull(grid_id#59)
+                     :     :     +- FileScan parquet [grid_id#59,mze_fao_class_rainfed#64,mze_yield_rainfed_kgha#65] Batched: true, DataFilters: [isnotnull(grid_id#59)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201/staging/ga..., PartitionFilters: [], PushedFilters: [IsNotNull(grid_id)], ReadSchema: struct<grid_id:string,mze_fao_class_rainfed:string,mze_yield_rainfed_kgha:double>
+                     :     +- Filter isnotnull(grid_id#46)
+                     :        +- FileScan parquet [grid_id#46,elevation_mean_m#47,slope_mean_deg#52] Batched: true, DataFilters: [isnotnull(grid_id#46)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201/staging/te..., PartitionFilters: [], PushedFilters: [IsNotNull(grid_id)], ReadSchema: struct<grid_id:string,elevation_mean_m:double,slope_mean_deg:double>
+                     +- BroadcastExchange HashedRelationBroadcastMode(List(input[0, string, false]),false), [plan_id=1008]
+                        +- Filter isnotnull(grid_id#13)
+                           +- FileScan parquet [grid_id#13,phh2o_0_15cm_pH#32] Batched: true, DataFilters: [isnotnull(grid_id#13)], Format: Parquet, Location: InMemoryFileIndex(1 paths)[hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201/staging/so..., PartitionFilters: [], PushedFilters: [IsNotNull(grid_id)], ReadSchema: struct<grid_id:string,phh2o_0_15cm_pH:double>
+
+================================================================================
+
+================================================================================
+BENCHMARK SO SÁNH HIỆU NĂNG: RDD VS DATAFRAME TRÊN HDFS
+================================================================================
+
+Thời gian xử lý Spark DataFrame (Catalyst + Tungsten): 677.4 ms
+Thời gian xử lý Spark RDD (JVM-Python Serialization) : 15121.8 ms
+Mức tăng tốc hiệu năng (Speedup Factor)              : 22.32x lần
+================================================================================

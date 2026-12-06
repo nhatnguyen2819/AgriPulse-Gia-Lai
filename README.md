@@ -90,11 +90,11 @@ npm run dev -- --host 127.0.0.1
 
 Để backend phục vụ bản frontend đã build, chạy `npm run build` trong `application\frontend`, rồi khởi động lại backend. Cấu hình MongoDB bằng `MONGODB_URI` trong biến môi trường hoặc tệp local `deployment\.env`. Chỉ bật bootstrap ADMIN khi chủ sở hữu chủ động cấu hình các biến `AGRIPULSE_BOOTSTRAP_ADMIN_*`; tắt bootstrap sau khi tạo tài khoản. Không ghi URI, mật khẩu, token hoặc dữ liệu tài khoản vào README, notebook, log hay ảnh chụp.
 
-### Dữ liệu và model không được phân phối mặc định
+### Dữ liệu và model được lưu trữ
 
-Repository chỉ giữ `data/data_catalog.csv` làm metadata nguồn. Các tầng `data/raw/`, `data/reference/`, `data/staging/`, `data/cleaned/`, `data/processed/` và `data/serving/` không được commit. Tải/chuẩn bị lại nguồn theo giấy phép tương ứng trong `config/sources.json` và catalog, rồi chạy các notebook theo thứ tự giai đoạn để tái tạo các tầng cần thiết; HDFS local và các tệp nghiên cứu gốc không nằm trong repository.
+Repository lưu các source, notebook và output hiện có, báo cáo, model registry/artifact, cùng các file dữ liệu trong `data/raw/`, `data/reference/`, `data/staging/`, `data/cleaned/`, `data/processed/` và `data/serving/` khi nội dung được phép phân phối. File `data/reference/AgriPulse_Maize_Demo_1km_v2.csv` vượt 100 MiB và được lưu bằng Git LFS; cần Git LFS để tải nội dung đầy đủ. LFS sử dụng hạn mức lưu trữ/băng thông của chủ repository.
 
-Các model pipeline/weights, dự đoán và dữ liệu ML lớn không được phân phối. Repository chỉ giữ registry cùng metadata metrics/feature importance nhỏ; để vận hành, khôi phục artifact từ kho được chủ sở hữu cho phép hoặc chạy lại quy trình ML phù hợp, sau đó đặt chúng đúng vị trí được registry tham chiếu. Không huấn luyện lại model chỉ để checkout dự án. Docker build cũng cần các data/model artifact được Dockerfile tham chiếu.
+Không phân phối credentials, file `.env` thật, dữ liệu cá nhân, runtime/cache hoặc tài liệu chưa có quyền phân phối. Bản chụp HTML/PDF nguồn bên ngoài và tài liệu nguồn không có điều khoản tái phân phối rõ ràng bị loại khỏi Git. Dữ liệu ranh giới/lưới GADM và các file hình học phát sinh trực tiếp bị loại vì giấy phép GADM không cho tái phân phối nếu chưa được cho phép. Tham khảo `config/sources.json` và `data/data_catalog.csv` để biết nguồn; tải lại các thành phần bị loại trực tiếp từ nhà cung cấp và tuân thủ điều khoản hiện hành. Không xóa hay sửa dữ liệu local khi tạo bản sao lưu repository.
 
 `atlas-credentials.env`, `.env` thật, log, cache/runtime, `config/settings.json` chứa đường dẫn máy local và PDFs trong `documents/course_materials/` đều không được đưa lên GitHub. Nếu cần metadata cài đặt, sao chép `config/settings.example.json` thành `config/settings.json` và điều chỉnh trên máy local. Tự lấy tài liệu học phần từ nguồn được cấp phép; repository không phân phối các tài liệu đó.
 

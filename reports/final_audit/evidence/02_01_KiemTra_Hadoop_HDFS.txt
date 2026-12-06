@@ -1,0 +1,121 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+================================================================================
+AGRIPULSE GIA LAI - KIỂM TRA DỊCH VỤ HADOOP HDFS [2026-12-02 10:06:39]
+================================================================================
+Dịch vụ HDFS                     | Host:Port        | Trạng thái   | Vai trò kiến trúc
+--------------------------------------------------------------------------------
+HDFS NameNode RPC Service        | 172.27.81.146:9000 | HOẠT ĐỘNG (OPEN) | Master RPC Endpoint for Spark & Clients
+HDFS NameNode Web UI             | 127.0.0.1:9870   | HOẠT ĐỘNG (OPEN) | Master Management & Metrics Dashboard
+HDFS Secondary NameNode Web UI   | 127.0.0.1:9868   | HOẠT ĐỘNG (OPEN) | Periodic Checkpoint Node (FsImage/EditLog)
+HDFS DataNode Web UI             | 127.0.0.1:9864   | HOẠT ĐỘNG (OPEN) | Worker Node Storage & Health Dashboard
+--------------------------------------------------------------------------------
+
+================================================================================
+BÁO CÁO TELEMETRY QUẢN TRỊ TỪ NAMENODE JMX (FSNamesystem):
+================================================================================
+Trạng thái hệ thống tập tin (FSState) : Operational
+Số nút lưu trữ đang sống (Live Nodes) : 1 nút (Dead Nodes: 0)
+Tổng dung lượng định cấu hình (Capacity) : 1,007.00 GB
+Dung lượng HDFS đã dùng (DFS Used)     : 0.00 GB (0.0000%)
+Dung lượng khả dụng còn lại (Remaining): 944.00 GB
+Tổng số tập tin được quản lý (Files)   : 407 tập tin/thư mục
+Tổng số khối dữ liệu phân tán (Blocks) : 247 blocks
+Số khối bị thiếu (Missing Blocks)      : 0 (Mức độ an toàn: 100% AN TOÀN)
+Số khối bị lỗi (Corrupt Blocks)        : 0
+================================================================================
+
+================================================================================
+KẾT QUẢ THỰC THI LỆNH: hdfs dfsadmin -report
+================================================================================
+Configured Capacity: 1081101176832 (1006.85 GB)
+Present Capacity: 1013548067478 (943.94 GB)
+DFS Remaining: 1013493473280 (943.89 GB)
+DFS Used: 54594198 (52.07 MB)
+DFS Used%: 0.01%
+Replicated Blocks:
+	Under replicated blocks: 0
+	Blocks with corrupt replicas: 0
+	Missing blocks: 0
+	Missing blocks (with replication factor 1): 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+Erasure Coded Block Groups: 
+	Low redundancy block groups: 0
+	Block groups with corrupt internal blocks: 0
+	Missing block groups: 0
+	Low redundancy blocks with highest priority to recover: 0
+	Pending deletion blocks: 0
+
+-------------------------------------------------
+Live datanodes (1):
+
+Name: 127.0.0.1:9866 (localhost)
+Hostname: NhatNguyen.localdomain
+Decommission Status : Normal
+Configured Capacity: 1081101176832 (1006.85 GB)
+DFS Used: 54594198 (52.07 MB)
+Non DFS Used: 12560754026 (11.70 GB)
+DFS Remaining: 1013493473280 (943.89 GB)
+DFS Used%: 0.01%
+DFS Remaining%: 93.75%
+Configured Cache Capacity: 0 (0 B)
+Cache Used: 0 (0 B)
+Cache Remaining: 0 (0 B)
+Cache Used%: 100.00%
+Cache Remaining%: 0.00%
+Xceivers: 0
+Last contact: Wed Dec 02 03:06:43 UTC 2026
+Last Block Report: Wed Dec 02 02:50:28 UTC 2026
+Num of Blocks: 247
+
+
+
+
+================================================================================
+KẾT QUẢ LỆNH: hdfs dfs -df -h /agripulse_notebook_audit_20261201
+================================================================================
+Filesystem                 Size    Used  Available  Use%
+hdfs://localhost:9000  1006.9 G  52.1 M    943.9 G    0%
+
+
+================================================================================
+KẾT QUẢ LỆNH: hdfs dfs -du -h /agripulse_notebook_audit_20261201
+================================================================================
+22      22      /agripulse_notebook_audit_20261201/data
+1.5 M   1.5 M   /agripulse_notebook_audit_20261201/processed
+2.8 M   2.8 M   /agripulse_notebook_audit_20261201/raw
+5.7 M   5.7 M   /agripulse_notebook_audit_20261201/serving
+17.0 M  17.0 M  /agripulse_notebook_audit_20261201/staging
+
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+================================================================================
+LƯỢC ĐỒ BẢNG KIỂM TRA HẠ TẦNG HDFS (printSchema):
+================================================================================
+root
+ |-- component_id: string (nullable = false)
+ |-- component_name: string (nullable = false)
+ |-- service_endpoint: string (nullable = false)
+ |-- port_number: integer (nullable = false)
+ |-- operating_status: string (nullable = false)
+ |-- architecture_role: string (nullable = false)
+ |-- metric_value: string (nullable = false)
+
+================================================================================
+BẢNG TỔNG HỢP KIỂM TRA HẠ TẦNG LƯU TRỮ HADOOP HDFS (show):
+================================================================================
+
++------------+------------------------------+------------------+----------------+-----------------------------------+
+|component_id|component_name                |service_endpoint  |operating_status|metric_value                       |
++------------+------------------------------+------------------+----------------+-----------------------------------+
+|0           |HDFS NameNode RPC Service     |172.27.81.146:9000|HEALTHY         |live_nodes=1; files=407; blocks=247|
+|1           |HDFS NameNode Web UI          |127.0.0.1:9870    |HEALTHY         |live_nodes=1; files=407; blocks=247|
+|2           |HDFS Secondary NameNode Web UI|127.0.0.1:9868    |HEALTHY         |live_nodes=1; files=407; blocks=247|
+|3           |HDFS DataNode Web UI          |127.0.0.1:9864    |HEALTHY         |live_nodes=1; files=407; blocks=247|
++------------+------------------------------+------------------+----------------+-----------------------------------+
+
+
+Tổng số dịch vụ kiểm tra: 4 thành phần. Trạng thái được xác định từ probe và JMX thực tế.

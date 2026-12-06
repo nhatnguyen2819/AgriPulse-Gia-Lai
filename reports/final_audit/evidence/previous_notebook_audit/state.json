@@ -1,0 +1,345 @@
+{
+  "notebooks": {
+    "notebooks\\01_data_collection\\01_00_KiemKeDuLieu.ipynb": {
+      "status": "PASS",
+      "cells": 12,
+      "code_cells": 8,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 12,
+      "seconds": 33.127
+    },
+    "notebooks\\01_data_collection\\01_01_ThuThap_NASA_POWER.ipynb": {
+      "status": "PASS",
+      "cells": 11,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 11,
+      "seconds": 109.944
+    },
+    "notebooks\\01_data_collection\\01_02_ThuThap_OpenMeteo.ipynb": {
+      "status": "PASS",
+      "cells": 10,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 10,
+      "seconds": 93.432
+    },
+    "notebooks\\01_data_collection\\01_03_ThuThap_RanhGioi_GIS.ipynb": {
+      "status": "PASS",
+      "cells": 10,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 10,
+      "seconds": 65.429
+    },
+    "notebooks\\01_data_collection\\01_04_TaoLuoi_KhongGian_1km.ipynb": {
+      "status": "PASS",
+      "cells": 10,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 10,
+      "seconds": 53.777
+    },
+    "notebooks\\01_data_collection\\01_05_ThuThap_DEM.ipynb": {
+      "status": "PASS",
+      "cells": 14,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 14,
+      "seconds": 106.702
+    },
+    "notebooks\\01_data_collection\\01_06_ThuThap_SoilGrids.ipynb": {
+      "status": "PASS",
+      "cells": 15,
+      "code_cells": 10,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 15,
+      "seconds": 104.269
+    },
+    "notebooks\\01_data_collection\\01_07_ThuThap_FAO_GAEZ.ipynb": {
+      "status": "PASS",
+      "cells": 15,
+      "code_cells": 11,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 15,
+      "seconds": 41.991
+    },
+    "notebooks\\01_data_collection\\01_08_ThuThap_NSO.ipynb": {
+      "status": "PASS",
+      "cells": 13,
+      "code_cells": 8,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 13,
+      "seconds": 20.794
+    },
+    "notebooks\\01_data_collection\\01_09_ThuThap_KhuyenNong.ipynb": {
+      "status": "PASS",
+      "cells": 11,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 11,
+      "seconds": 16.894
+    },
+    "notebooks\\01_data_collection\\01_10_ThuThap_GiaNongSan.ipynb": {
+      "status": "PASS",
+      "cells": 12,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 12,
+      "seconds": 18.054
+    },
+    "notebooks\\01_data_collection\\01_11_ThuThap_HaTang_GiaoThong_OSM.ipynb": {
+      "status": "PASS",
+      "cells": 13,
+      "code_cells": 8,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 13,
+      "seconds": 20.682
+    },
+    "notebooks\\02_hadoop_storage\\02_01_KiemTra_Hadoop_HDFS.ipynb": {
+      "status": "PASS",
+      "cells": 12,
+      "code_cells": 5,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 12,
+      "seconds": 39.122
+    },
+    "notebooks\\02_hadoop_storage\\02_02_LuuDuLieuVaoHDFS.ipynb": {
+      "status": "PASS",
+      "cells": 13,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 13,
+      "seconds": 71.703
+    },
+    "notebooks\\02_hadoop_storage\\02_03_DocDuLieu_Spark_RDD.ipynb": {
+      "status": "PASS",
+      "cells": 14,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 14,
+      "seconds": 46.224
+    },
+    "notebooks\\02_hadoop_storage\\02_04_DocDuLieu_Spark_DataFrame.ipynb": {
+      "status": "PASS",
+      "cells": 18,
+      "code_cells": 8,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 18,
+      "seconds": 45.413
+    },
+    "notebooks\\03_data_preparation\\03_01_LamSach_NgoaiLai_IQR.ipynb": {
+      "status": "PASS",
+      "cells": 15,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 15,
+      "seconds": 54.25
+    },
+    "notebooks\\03_data_preparation\\03_02_KhamPha_TuongQuan_PhanPhoi.ipynb": {
+      "status": "PASS",
+      "cells": 14,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 14,
+      "seconds": 116.961
+    },
+    "notebooks\\03_data_preparation\\03_03_ChuanHoa_MinMax_ZScore.ipynb": {
+      "status": "PASS",
+      "cells": 14,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 14,
+      "seconds": 36.33
+    },
+    "notebooks\\03_data_preparation\\03_04_TichHop_MaTran_DacTrung_1km.ipynb": {
+      "status": "PASS",
+      "cells": 15,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 15,
+      "seconds": 40.992
+    },
+    "notebooks\\04_machine_learning\\04_01_PhanCum_KMeans.ipynb": {
+      "status": "RUNNING",
+      "cells": 14,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 2,
+      "seconds": 10.027
+    },
+    "notebooks\\04_machine_learning\\04_02_DanhGia_PhanCum.ipynb": {
+      "status": "FAIL",
+      "cells": 14,
+      "code_cells": 6,
+      "error": "$.getTryWithCallerStacktrace(Utils.scala:1457)\r\n\tat org.apache.spark.util.LazyTry.get(LazyTry.scala:61)\r\n\tat org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:632)\r\n\tat org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:151)\r\n\tat org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$1(Dataset.scala:114)\r\n\tat org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)\r\n\tat org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:112)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:109)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:58)\r\n\tat org.apache.spark.sql.DataFrameReader.parquet(DataFrameReader.scala:457)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:306)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:58)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r\n\tat py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\r\n\tat py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\r\n\tat py4j.Gateway.invoke(Gateway.java:282)\r\n\tat py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\r\n\tat py4j.commands.CallCommand.execute(CallCommand.java:79)\r\n\tat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)\r\n\tat py4j.ClientServerConnection.run(ClientServerConnection.java:108)\r\n\tat java.base/java.lang.Thread.run(Thread.java:840)\r\n\n",
+      "failed_cell": 2,
+      "artifact": true,
+      "current_cell": 2,
+      "seconds": 10.187
+    },
+    "notebooks\\04_machine_learning\\04_03_PhanTich_KhiHau_ThoiVu.ipynb": {
+      "status": "FAIL",
+      "cells": 14,
+      "code_cells": 6,
+      "error": "$.getTryWithCallerStacktrace(Utils.scala:1457)\r\n\tat org.apache.spark.util.LazyTry.get(LazyTry.scala:61)\r\n\tat org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:632)\r\n\tat org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:151)\r\n\tat org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$1(Dataset.scala:114)\r\n\tat org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)\r\n\tat org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:112)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:109)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:58)\r\n\tat org.apache.spark.sql.DataFrameReader.parquet(DataFrameReader.scala:457)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:306)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:58)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r\n\tat py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\r\n\tat py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\r\n\tat py4j.Gateway.invoke(Gateway.java:282)\r\n\tat py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\r\n\tat py4j.commands.CallCommand.execute(CallCommand.java:79)\r\n\tat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)\r\n\tat py4j.ClientServerConnection.run(ClientServerConnection.java:108)\r\n\tat java.base/java.lang.Thread.run(Thread.java:840)\r\n\n",
+      "failed_cell": 2,
+      "artifact": true,
+      "current_cell": 2,
+      "seconds": 10.607
+    },
+    "notebooks\\04_machine_learning\\04_04_HoiQuy_NangSuat.ipynb": {
+      "status": "FAIL",
+      "cells": 15,
+      "code_cells": 6,
+      "error": "dExecuted$1(QueryExecution.scala:224)\r\n\tat org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:632)\r\n\tat org.apache.spark.sql.execution.QueryExecution.commandExecuted(QueryExecution.scala:224)\r\n\tat org.apache.spark.sql.execution.QueryExecution.assertCommandExecuted(QueryExecution.scala:309)\r\n\tat org.apache.spark.sql.classic.DataFrameWriter.runCommand(DataFrameWriter.scala:615)\r\n\tat org.apache.spark.sql.classic.DataFrameWriter.save(DataFrameWriter.scala:115)\r\n\tat org.apache.spark.sql.DataFrameWriter.text(DataFrameWriter.scala:421)\r\n\tat org.apache.spark.ml.util.ReadWriteUtils$.saveText(ReadWrite.scala:1051)\r\n\tat org.apache.spark.ml.util.DefaultParamsWriter$.saveMetadata(ReadWrite.scala:478)\r\n\tat org.apache.spark.ml.util.DefaultParamsWriter$.saveMetadata(ReadWrite.scala:486)\r\n\tat org.apache.spark.ml.tree.EnsembleModelReadWrite$.saveImpl(treeModels.scala:535)\r\n\tat org.apache.spark.ml.regression.RandomForestRegressionModel$RandomForestRegressionModelWriter.saveImpl(RandomForestRegressor.scala:326)\r\n\tat org.apache.spark.ml.util.MLWriter.save(ReadWrite.scala:177)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r\n\tat py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\r\n\tat py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\r\n\tat py4j.Gateway.invoke(Gateway.java:282)\r\n\tat py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\r\n\tat py4j.commands.CallCommand.execute(CallCommand.java:79)\r\n\tat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)\r\n\tat py4j.ClientServerConnection.run(ClientServerConnection.java:108)\r\n\tat java.base/java.lang.Thread.run(Thread.java:840)\r\n\n",
+      "failed_cell": 12,
+      "artifact": true,
+      "current_cell": 12,
+      "seconds": 40.903
+    },
+    "notebooks\\05_decision_support\\05_01_XayDungQuyTac_NongHoc.ipynb": {
+      "status": "FAIL",
+      "cells": 12,
+      "code_cells": 5,
+      "error": "07)\r\n\tat org.apache.spark.util.LazyTry.tryT$lzycompute(LazyTry.scala:46)\r\n\tat org.apache.spark.util.LazyTry.tryT(LazyTry.scala:46)\r\n\tat org.apache.spark.util.LazyTry.get(LazyTry.scala:61)\r\n\tat org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:632)\r\n\tat org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:151)\r\n\tat org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$1(Dataset.scala:114)\r\n\tat org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)\r\n\tat org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:112)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:109)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:58)\r\n\tat org.apache.spark.sql.DataFrameReader.parquet(DataFrameReader.scala:457)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:306)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r\n\tat py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\r\n\tat py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\r\n\tat py4j.Gateway.invoke(Gateway.java:282)\r\n\tat py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\r\n\tat py4j.commands.CallCommand.execute(CallCommand.java:79)\r\n\tat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)\r\n\tat py4j.ClientServerConnection.run(ClientServerConnection.java:108)\r\n\tat java.base/java.lang.Thread.run(Thread.java:840)\r\n\n",
+      "failed_cell": 2,
+      "artifact": true,
+      "current_cell": 2,
+      "seconds": 19.261
+    },
+    "notebooks\\05_decision_support\\05_02_DanhGiaMucPhuHop_Ngo.ipynb": {
+      "status": "FAIL",
+      "cells": 12,
+      "code_cells": 5,
+      "error": "ache.spark.util.LazyTry.tryT(LazyTry.scala:46)\r\n\tat org.apache.spark.util.LazyTry.get(LazyTry.scala:61)\r\n\tat org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:632)\r\n\tat org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:151)\r\n\tat org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$1(Dataset.scala:114)\r\n\tat org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)\r\n\tat org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:112)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:109)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:58)\r\n\tat org.apache.spark.sql.DataFrameReader.parquet(DataFrameReader.scala:457)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:306)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:58)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r\n\tat py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\r\n\tat py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\r\n\tat py4j.Gateway.invoke(Gateway.java:282)\r\n\tat py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\r\n\tat py4j.commands.CallCommand.execute(CallCommand.java:79)\r\n\tat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)\r\n\tat py4j.ClientServerConnection.run(ClientServerConnection.java:108)\r\n\tat java.base/java.lang.Thread.run(Thread.java:840)\r\n\n",
+      "failed_cell": 2,
+      "artifact": true,
+      "current_cell": 2,
+      "seconds": 15.546
+    },
+    "notebooks\\05_decision_support\\05_03_DanhGiaMucPhuHop_Lac.ipynb": {
+      "status": "FAIL",
+      "cells": 12,
+      "code_cells": 5,
+      "error": "07)\r\n\tat org.apache.spark.util.LazyTry.tryT$lzycompute(LazyTry.scala:46)\r\n\tat org.apache.spark.util.LazyTry.tryT(LazyTry.scala:46)\r\n\tat org.apache.spark.util.LazyTry.get(LazyTry.scala:61)\r\n\tat org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:632)\r\n\tat org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:151)\r\n\tat org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$1(Dataset.scala:114)\r\n\tat org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)\r\n\tat org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:112)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:109)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:58)\r\n\tat org.apache.spark.sql.DataFrameReader.parquet(DataFrameReader.scala:457)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:306)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r\n\tat py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\r\n\tat py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\r\n\tat py4j.Gateway.invoke(Gateway.java:282)\r\n\tat py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\r\n\tat py4j.commands.CallCommand.execute(CallCommand.java:79)\r\n\tat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)\r\n\tat py4j.ClientServerConnection.run(ClientServerConnection.java:108)\r\n\tat java.base/java.lang.Thread.run(Thread.java:840)\r\n\n",
+      "failed_cell": 2,
+      "artifact": true,
+      "current_cell": 2,
+      "seconds": 10.164
+    },
+    "notebooks\\05_decision_support\\05_04_XepHang_ThoiVu.ipynb": {
+      "status": "FAIL",
+      "cells": 12,
+      "code_cells": 5,
+      "error": "07)\r\n\tat org.apache.spark.util.LazyTry.tryT$lzycompute(LazyTry.scala:46)\r\n\tat org.apache.spark.util.LazyTry.tryT(LazyTry.scala:46)\r\n\tat org.apache.spark.util.LazyTry.get(LazyTry.scala:61)\r\n\tat org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:632)\r\n\tat org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:151)\r\n\tat org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$1(Dataset.scala:114)\r\n\tat org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)\r\n\tat org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:112)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:109)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:58)\r\n\tat org.apache.spark.sql.DataFrameReader.parquet(DataFrameReader.scala:457)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:306)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r\n\tat py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\r\n\tat py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\r\n\tat py4j.Gateway.invoke(Gateway.java:282)\r\n\tat py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\r\n\tat py4j.commands.CallCommand.execute(CallCommand.java:79)\r\n\tat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)\r\n\tat py4j.ClientServerConnection.run(ClientServerConnection.java:108)\r\n\tat java.base/java.lang.Thread.run(Thread.java:840)\r\n\n",
+      "failed_cell": 2,
+      "artifact": true,
+      "current_cell": 2,
+      "seconds": 9.451
+    },
+    "notebooks\\05_decision_support\\05_05_TongHop_KhuyenNghi.ipynb": {
+      "status": "FAIL",
+      "cells": 12,
+      "code_cells": 5,
+      "error": "ache.spark.util.LazyTry.tryT(LazyTry.scala:46)\r\n\tat org.apache.spark.util.LazyTry.get(LazyTry.scala:61)\r\n\tat org.apache.spark.sql.execution.QueryExecution.$anonfun$analyzed$1(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.withAbortTransactionOnFailure(QueryExecution.scala:632)\r\n\tat org.apache.spark.sql.execution.QueryExecution.analyzed(QueryExecution.scala:212)\r\n\tat org.apache.spark.sql.execution.QueryExecution.assertAnalyzed(QueryExecution.scala:151)\r\n\tat org.apache.spark.sql.classic.Dataset$.$anonfun$ofRows$1(Dataset.scala:114)\r\n\tat org.apache.spark.sql.SparkSession.withActive(SparkSession.scala:810)\r\n\tat org.apache.spark.sql.classic.Dataset$.ofRows(Dataset.scala:112)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:109)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.load(DataFrameReader.scala:58)\r\n\tat org.apache.spark.sql.DataFrameReader.parquet(DataFrameReader.scala:457)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:306)\r\n\tat org.apache.spark.sql.classic.DataFrameReader.parquet(DataFrameReader.scala:58)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke0(Native Method)\r\n\tat java.base/jdk.internal.reflect.NativeMethodAccessorImpl.invoke(NativeMethodAccessorImpl.java:77)\r\n\tat java.base/jdk.internal.reflect.DelegatingMethodAccessorImpl.invoke(DelegatingMethodAccessorImpl.java:43)\r\n\tat java.base/java.lang.reflect.Method.invoke(Method.java:568)\r\n\tat py4j.reflection.MethodInvoker.invoke(MethodInvoker.java:244)\r\n\tat py4j.reflection.ReflectionEngine.invoke(ReflectionEngine.java:374)\r\n\tat py4j.Gateway.invoke(Gateway.java:282)\r\n\tat py4j.commands.AbstractCommand.invokeMethod(AbstractCommand.java:132)\r\n\tat py4j.commands.CallCommand.execute(CallCommand.java:79)\r\n\tat py4j.ClientServerConnection.waitForCommands(ClientServerConnection.java:184)\r\n\tat py4j.ClientServerConnection.run(ClientServerConnection.java:108)\r\n\tat java.base/java.lang.Thread.run(Thread.java:840)\r\n\n",
+      "failed_cell": 2,
+      "artifact": true,
+      "current_cell": 2,
+      "seconds": 10.721
+    },
+    "notebooks\\06_evaluation\\06_01_DanhGiaChatLuongDuLieu.ipynb": {
+      "status": "FAIL",
+      "cells": 8,
+      "code_cells": 5,
+      "error": "T_ROOT / \"notebooks\" / \"**\" / \"*.ipynb\"), recursive=True))\nnb_prior = [p for p in nb_files if \"06_evaluation\" not in p]\n\naudit_nbs = []\nfor p in nb_prior:\n    with open(p, \"r\", encoding=\"utf-8\") as f:\n        nb = json.load(f)\n    code_cells = [c for c in nb.get(\"cells\", []) if c.get(\"cell_type\") == \"code\"]\n    out_cells = [c for c in code_cells if c.get(\"outputs\")]\n    err_cnt = sum(\n        1 for c in code_cells for o in c.get(\"outputs\", [])\n        if o.get(\"output_type\") == \"error\"\n    )\n    audit_nbs.append({\n        \"notebook\": os.path.relpath(p, PROJECT_ROOT),\n        \"code_cells\": len(code_cells),\n        \"executed_cells\": len(out_cells),\n        \"errors\": err_cnt\n    })\n\ndf_nb_audit = pd.DataFrame(audit_nbs)\nprint(f\"Tổng số notebook 5 giai đoạn đầu: {len(df_nb_audit)}\")\nprint(f\"Tổng số Code Cell đã thực thi: {df_nb_audit['executed_cells'].sum()}/{df_nb_audit['code_cells'].sum()}\")\nprint(f\"Tổng số lỗi phát hiện: {df_nb_audit['errors'].sum()}\")\nassert len(df_nb_audit) == 29 and df_nb_audit['errors'].sum() == 0\n------------------\n\n----- stdout -----\nTổng số notebook 5 giai đoạn đầu: 29\nTổng số Code Cell đã thực thi: 120/193\nTổng số lỗi phát hiện: 18\n------------------\n\n\u001b[31m---------------------------------------------------------------------------\u001b[39m\n\u001b[31mAssertionError\u001b[39m                            Traceback (most recent call last)\n\u001b[36mCell\u001b[39m\u001b[36m \u001b[39m\u001b[32mIn[2]\u001b[39m\u001b[32m, line 26\u001b[39m\n\u001b[32m     22\u001b[39m df_nb_audit = pd.DataFrame(audit_nbs)\n\u001b[32m     23\u001b[39m print(f\"Tổng số notebook 5 giai đoạn đầu: {len(df_nb_audit)}\")\n\u001b[32m     24\u001b[39m print(f\"Tổng số Code Cell đã thực thi: {df_nb_audit[\u001b[33m'executed_cells'\u001b[39m].sum()}/{df_nb_audit[\u001b[33m'code_cells'\u001b[39m].sum()}\")\n\u001b[32m     25\u001b[39m print(f\"Tổng số lỗi phát hiện: {df_nb_audit[\u001b[33m'errors'\u001b[39m].sum()}\")\n\u001b[32m---> \u001b[39m\u001b[32m26\u001b[39m \u001b[38;5;28;01massert\u001b[39;00m len(df_nb_audit) == \u001b[32m29\u001b[39m \u001b[38;5;28;01mand\u001b[39;00m df_nb_audit[\u001b[33m'errors'\u001b[39m].sum() == \u001b[32m0\u001b[39m\n\n\u001b[31mAssertionError\u001b[39m: \n",
+      "failed_cell": 3,
+      "artifact": true,
+      "current_cell": 3,
+      "seconds": 8.758
+    },
+    "notebooks\\06_evaluation\\06_02_DanhGiaKetQuaKhuyenNghi.ipynb": {
+      "status": "PASS",
+      "cells": 8,
+      "code_cells": 4,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 7,
+      "seconds": 210.289
+    },
+    "notebooks\\06_evaluation\\06_03_Benchmark_Hadoop_Spark.ipynb": {
+      "status": "PASS",
+      "cells": 7,
+      "code_cells": 4,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 7,
+      "seconds": 89.17
+    },
+    "notebooks\\06_evaluation\\06_04_KiemThu_DSS.ipynb": {
+      "status": "PASS",
+      "cells": 5,
+      "code_cells": 2,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 5,
+      "seconds": 1.67
+    },
+    "notebooks\\06_evaluation\\06_05_XuatDuLieu_Website.ipynb": {
+      "status": "PASS",
+      "cells": 7,
+      "code_cells": 4,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 7,
+      "seconds": 8.976
+    }
+  },
+  "source_integrity": "PASS: raw/reference không thay đổi"
+}

@@ -1,0 +1,401 @@
+{
+  "ias_soy_sinhthai": {
+    "url": "https://iasvn.org/trong-dau-nanh/?slug=9-dieu-kien-sinh-thai",
+    "status": 200,
+    "crop_lines": [
+      "2. NGUÔN GỐC, PHÂN BỐ VÀ LỊCH SỬ PHÁT TRIỂN",
+      "- Nguồn gốc và sự phân bố",
+      "- Tình hình sản xuất, tiêu thụ đậu nành trên thế gới",
+      "- Tình hình sản xuất, tiêu thụ đậu nành tại Việt Nam",
+      "- Tình hình nghiên cứu đậu nành trên thế gới",
+      "- Tình hình nghiên cứu đậu nành tại Việt Nam",
+      "- Đậu nành làm lương thực thực phẩm",
+      "- Đậu nành phục vụ sinh hoạt",
+      "- Đậu nành làm thức ăn chăn nuôi",
+      "- Đậu nành làm nguyên liệu, nhiên liệu sinh học",
+      "- Giải trình tự bộ Gen cây đậu nành",
+      "- Khả năng cố định đạm của cây đậu nành",
+      "- Di truyền phẩm chất hạt",
+      "- Các giống đậu nành phổ biến ở các tỉnh phía Nam",
+      "8. CÁC THỜI KỲ SINH TRƯỞNG VÀ PHÁT TRIỂN",
+      "- Phân bón cho cây đậu nành",
+      "- Nhu cầu dinh dưỡng của đậu nành",
+      "- Phản ứng của đậu nành đối với phân bón",
+      "12. QUẢN LÝ GIỐNG ĐẬU NÀNH BIẾN ĐỔI GEN",
+      "- Giống đậu nành biến đổi Gen"
+    ],
+    "links": [
+      [
+        "- Tình hình sản xuất, tiêu thụ đậu nành trên thế gới",
+        "?slug=tinh-hinh-san-xuat-tieu-thu-dau-nanh-tren-the-goi"
+      ],
+      [
+        "- Tình hình sản xuất, tiêu thụ đậu nành tại Việt Nam",
+        "?slug=tinh-hinh-san-xuat-tieu-thu-dau-nanh-tai-viet-nam"
+      ],
+      [
+        "- Tình hình nghiên cứu đậu nành trên thế gới",
+        "?slug=tinh-hinh-nghien-cuu-dau-nanh-tren-the-goi"
+      ],
+      [
+        "- Tình hình nghiên cứu đậu nành tại Việt Nam",
+        "?slug=tinh-hinh-nghien-cuu-dau-nanh-tai-viet-nam"
+      ],
+      [
+        "4. GIÁ TRỊ CỦA ĐẬU NÀNH",
+        "?slug=4-gia-tri-cua-dau-nanh"
+      ],
+      [
+        "- Đậu nành làm lương thực thực phẩm",
+        "?slug=dau-nanh-lam-luong-thuc-thuc-pham"
+      ],
+      [
+        "- Dầu đậu nành",
+        "?slug=dau-dau-nanh"
+      ],
+      [
+        "- Đậu nành phục vụ sinh hoạt",
+        "?slug=dau-nanh-phuc-vu-sinh-hoat"
+      ],
+      [
+        "- Đậu nành làm thức ăn chăn nuôi",
+        "?slug=dau-nanh-lam-thuc-an-chan-nuoi"
+      ],
+      [
+        "- Đậu nành làm nguyên liệu, nhiên liệu sinh học",
+        "?slug=dau-nanh-lam-nguyen-lieu-nhien-lieu-sinh-hoc"
+      ],
+      [
+        "- Giải trình tự bộ Gen cây đậu nành",
+        "?slug=giai-trinh-tu-bo-gen-cay-dau-nanh"
+      ],
+      [
+        "- Khả năng cố định đạm của cây đậu nành",
+        "?slug=kha-nang-co-dinh-dam-cua-cay-dau-nanh"
+      ]
+    ]
+  },
+  "ias_soy_thoiky": {
+    "url": "https://iasvn.org/trong-dau-nanh/?slug=8-cac-thoi-ky-sinh-truong-va-phat-trien",
+    "status": 200,
+    "crop_lines": [
+      "2. NGUÔN GỐC, PHÂN BỐ VÀ LỊCH SỬ PHÁT TRIỂN",
+      "- Nguồn gốc và sự phân bố",
+      "- Tình hình sản xuất, tiêu thụ đậu nành trên thế gới",
+      "- Tình hình sản xuất, tiêu thụ đậu nành tại Việt Nam",
+      "- Tình hình nghiên cứu đậu nành trên thế gới",
+      "- Tình hình nghiên cứu đậu nành tại Việt Nam",
+      "- Đậu nành làm lương thực thực phẩm",
+      "- Đậu nành phục vụ sinh hoạt",
+      "- Đậu nành làm thức ăn chăn nuôi",
+      "- Đậu nành làm nguyên liệu, nhiên liệu sinh học",
+      "- Giải trình tự bộ Gen cây đậu nành",
+      "- Khả năng cố định đạm của cây đậu nành",
+      "- Di truyền phẩm chất hạt",
+      "- Các giống đậu nành phổ biến ở các tỉnh phía Nam",
+      "8. CÁC THỜI KỲ SINH TRƯỞNG VÀ PHÁT TRIỂN",
+      "- Phân bón cho cây đậu nành",
+      "- Nhu cầu dinh dưỡng của đậu nành",
+      "- Phản ứng của đậu nành đối với phân bón",
+      "12. QUẢN LÝ GIỐNG ĐẬU NÀNH BIẾN ĐỔI GEN",
+      "- Giống đậu nành biến đổi Gen"
+    ],
+    "links": [
+      [
+        "- Tình hình sản xuất, tiêu thụ đậu nành trên thế gới",
+        "?slug=tinh-hinh-san-xuat-tieu-thu-dau-nanh-tren-the-goi"
+      ],
+      [
+        "- Tình hình sản xuất, tiêu thụ đậu nành tại Việt Nam",
+        "?slug=tinh-hinh-san-xuat-tieu-thu-dau-nanh-tai-viet-nam"
+      ],
+      [
+        "- Tình hình nghiên cứu đậu nành trên thế gới",
+        "?slug=tinh-hinh-nghien-cuu-dau-nanh-tren-the-goi"
+      ],
+      [
+        "- Tình hình nghiên cứu đậu nành tại Việt Nam",
+        "?slug=tinh-hinh-nghien-cuu-dau-nanh-tai-viet-nam"
+      ],
+      [
+        "4. GIÁ TRỊ CỦA ĐẬU NÀNH",
+        "?slug=4-gia-tri-cua-dau-nanh"
+      ],
+      [
+        "- Đậu nành làm lương thực thực phẩm",
+        "?slug=dau-nanh-lam-luong-thuc-thuc-pham"
+      ],
+      [
+        "- Dầu đậu nành",
+        "?slug=dau-dau-nanh"
+      ],
+      [
+        "- Đậu nành phục vụ sinh hoạt",
+        "?slug=dau-nanh-phuc-vu-sinh-hoat"
+      ],
+      [
+        "- Đậu nành làm thức ăn chăn nuôi",
+        "?slug=dau-nanh-lam-thuc-an-chan-nuoi"
+      ],
+      [
+        "- Đậu nành làm nguyên liệu, nhiên liệu sinh học",
+        "?slug=dau-nanh-lam-nguyen-lieu-nhien-lieu-sinh-hoc"
+      ],
+      [
+        "- Giải trình tự bộ Gen cây đậu nành",
+        "?slug=giai-trinh-tu-bo-gen-cay-dau-nanh"
+      ],
+      [
+        "- Khả năng cố định đạm của cây đậu nành",
+        "?slug=kha-nang-co-dinh-dam-cua-cay-dau-nanh"
+      ]
+    ]
+  },
+  "ias_soy_giong": {
+    "url": "https://iasvn.org/trong-dau-nanh/?slug=cac-giong-dau-nanh-pho-bien-o-cac-tinh-phia-nam",
+    "status": 200,
+    "crop_lines": [
+      "2. NGUÔN GỐC, PHÂN BỐ VÀ LỊCH SỬ PHÁT TRIỂN",
+      "- Nguồn gốc và sự phân bố",
+      "- Tình hình sản xuất, tiêu thụ đậu nành trên thế gới",
+      "- Tình hình sản xuất, tiêu thụ đậu nành tại Việt Nam",
+      "- Tình hình nghiên cứu đậu nành trên thế gới",
+      "- Tình hình nghiên cứu đậu nành tại Việt Nam",
+      "- Đậu nành làm lương thực thực phẩm",
+      "- Đậu nành phục vụ sinh hoạt",
+      "- Đậu nành làm thức ăn chăn nuôi",
+      "- Đậu nành làm nguyên liệu, nhiên liệu sinh học",
+      "- Giải trình tự bộ Gen cây đậu nành",
+      "- Khả năng cố định đạm của cây đậu nành",
+      "- Di truyền phẩm chất hạt",
+      "- Các giống đậu nành phổ biến ở các tỉnh phía Nam",
+      "8. CÁC THỜI KỲ SINH TRƯỞNG VÀ PHÁT TRIỂN",
+      "- Phân bón cho cây đậu nành",
+      "- Nhu cầu dinh dưỡng của đậu nành",
+      "- Phản ứng của đậu nành đối với phân bón",
+      "12. QUẢN LÝ GIỐNG ĐẬU NÀNH BIẾN ĐỔI GEN",
+      "- Giống đậu nành biến đổi Gen"
+    ],
+    "links": [
+      [
+        "- Tình hình sản xuất, tiêu thụ đậu nành trên thế gới",
+        "?slug=tinh-hinh-san-xuat-tieu-thu-dau-nanh-tren-the-goi"
+      ],
+      [
+        "- Tình hình sản xuất, tiêu thụ đậu nành tại Việt Nam",
+        "?slug=tinh-hinh-san-xuat-tieu-thu-dau-nanh-tai-viet-nam"
+      ],
+      [
+        "- Tình hình nghiên cứu đậu nành trên thế gới",
+        "?slug=tinh-hinh-nghien-cuu-dau-nanh-tren-the-goi"
+      ],
+      [
+        "- Tình hình nghiên cứu đậu nành tại Việt Nam",
+        "?slug=tinh-hinh-nghien-cuu-dau-nanh-tai-viet-nam"
+      ],
+      [
+        "4. GIÁ TRỊ CỦA ĐẬU NÀNH",
+        "?slug=4-gia-tri-cua-dau-nanh"
+      ],
+      [
+        "- Đậu nành làm lương thực thực phẩm",
+        "?slug=dau-nanh-lam-luong-thuc-thuc-pham"
+      ],
+      [
+        "- Dầu đậu nành",
+        "?slug=dau-dau-nanh"
+      ],
+      [
+        "- Đậu nành phục vụ sinh hoạt",
+        "?slug=dau-nanh-phuc-vu-sinh-hoat"
+      ],
+      [
+        "- Đậu nành làm thức ăn chăn nuôi",
+        "?slug=dau-nanh-lam-thuc-an-chan-nuoi"
+      ],
+      [
+        "- Đậu nành làm nguyên liệu, nhiên liệu sinh học",
+        "?slug=dau-nanh-lam-nguyen-lieu-nhien-lieu-sinh-hoc"
+      ],
+      [
+        "- Giải trình tự bộ Gen cây đậu nành",
+        "?slug=giai-trinh-tu-bo-gen-cay-dau-nanh"
+      ],
+      [
+        "- Khả năng cố định đạm của cây đậu nành",
+        "?slug=kha-nang-co-dinh-dam-cua-cay-dau-nanh"
+      ]
+    ]
+  },
+  "asisov_lac_287": {
+    "url": "https://asisov.org.vn/khoa-hoc-cong-nghe/quy-trinh-nhan-giong-lac-vu-thu-dong-287.html",
+    "status": 200,
+    "crop_lines": [
+      "QUY TRÌNH NHÂN GIỐNG LẠC VỤ THU ĐÔNG",
+      "QUY TRÌNH NHÂN GIỐNG LẠC VỤ THU ĐÔNG",
+      "QUY TRÌNH NHÂN GIỐNG LẠC VỤ THU ĐÔNG",
+      "Vùng Duyên hải Nam Trung bộ gồm các tỉnh thành từ Đà Nẵng đến Bình Thuận. Diện tích gieo trồng lạc gần40.000 ha; trong đó gần 80% diện tích này được sản xuất ở vụ Đông xuân. Tuy nhiên, việc không lưu trữ được giống lạc từ vụ Hè thu của năm trước cho đến vụ Đông xuân năm sau, làm mất chủ động về nguồn giống lạc để phục vụ Đông xuân (vụ trồng lạc chính trong năm); cho nên lạc thương phẩm vừa thu hoạch từ vụ 2 của Tây Nguyên được chuyển thành lạc giống cho Vùng Duyên hải Nam trung bộ với giá rất cao (có những thời điểm giá được nâng lên từ 35.000 - 40.000 đồng/kg) và cũng chính vì không chủ động được nguồn giống có tiềm năng năng suất cao, phẩm cấp tốt nên năng suất lạc bình quân của vùng chỉ đạt 20,0 - 25,0 tạ/ha.",
+      "Do đó, nghiên cứu quy trình kỹ thuật trồng lạc vụ Thu đông trên đất gò đồi ở Vùng Duyên hải Nam trung bộ đã được tổng hợp:",
+      "Nghiên cứu xây dựng mô hình thâm canh và quy trình nhân giống lạc L14, LDH01 và L18 năng suất cao trên một số loại đất ở tỉnh Bình Định",
+      "Nghiên cứu xây dựng quy trình nhân giống lạc Hè thu và Thu đông trên đất gò đồi ở Quảng Nam",
+      "Nghiên cứu kỹ thuật sản xuất lạc giống trong vụ Thu đông trên đất gò đồi ở vùng Duyên hải Nam Trung",
+      "III. Quy trình trồng lạc Thu đông",
+      "Đất trồng lạc phải đảm bảo cao ráo, thoát nước nhanh khi có mưa to, thành phần cơ giới của đất trồng lạc tốt nhất là loại đất thịt nhẹ, cát pha, để đất luôn tơi, xốp và có độ pH từ 5,5 -7. Nên trồng lạc khi độ ẩm đất khoảng 75% (ước lượng bằng cách vo viên đất trong lòng bàn tay khi thả ra, khối đất có nhiều vết răn nhưng không bị vỡ) để đảm bảo cho lạc có tỷ lệ mọc mầm tốt nhất.",
+      "Trước khi gieo trồng lạc, đất phải được cày sâu, bừa kỹ để đất tơi xốp, thoáng khí và sạch cỏ dại. Khi trồng phải lên luống để thoát nước; với đất hơi dốc, cần bố trí luống trồng lạc trực tiếp theo đường đồng mức và xẻ rãnh thoát nước (giữa các luống) lệch nhau, như vậy sẽ giữ được độ ẩm và tránh xói mòn đất khi mưa.",
+      "Nên sử dụng kỹ thuật che phủ Nilon trong vụ thu đông để đem lại hiệu quả kinh tế cao hơn, tuy nhiên cần phải có giải pháp thu gom và xử lý màng Nilon sau khi thu hoạch.",
+      "Sử dụng những giống lạc phẩm cấp cao, thích ứng rộng với các vùng sinh thái ở các tỉnh Duyên hải Nam trung bộ và là những giống lạc được cho phép sản xuất như các giống LDH01, L14, L23, … cụ thể:",
+      "- Giống lạc LDH.01 do Viện Khoa học Kỹ thuật Nông nghiệp Duyên hải Nam trung bộ chọn lọc từ quần thể giống lạc Lỳ đang sản xuất đại trà ở vùng Duyên hải Nam trung bộ, giống LDH.01 đã được công nhận ngày 23/9/2009",
+      "- Giống lạc L14 được Trung tâm Nghiên cứu và Phát triển đậu đỗ - Viện Cây lương thực và Cây thực phẩm chọn lọc theo phương pháp chọn lọc quần thể từ dòng lạc QĐ5 ở tập đoàn lạc nhập nội của Trung Quốc. Giống được công nhận chính thức là giống TBKT theo Quyết định số 5310/BNN- KHKT ngày 29 tháng 11 năm 2002.",
+      "- Giống lạc L23 được Trung tâm Nghiên cứu và Phát triển đậu đỗ - Viện Cây lương thực và Cây thực phẩm chọn ra từ nguồn thu thập năm 2001. L23 được công nhận cho sản xuất thử năm 2008 theo Quyết định số 111/QĐ-TT-CCN ngày 03 tháng 6 năm 2008",
+      "Đây là những giống lạc đạt năng suất thực thu cao nhất trong thí nghiệm nghiên cứu tuyển chọn giống lạc triển vọng trong điều kiện thời tiết vụ Thu đông trên đất gò đồi vùng Duyên hải Nam trung bộ.",
+      "Tùy vào thời gian sinh trưởng và mục đích sử dụng, nếu sản phẩm dùng để làm lạc giống cho vụ Đông xuân năm tiếp theo thì cần phải căn cứ vào thời gian sinh trưởng của giống sử dụng, căn cứ vào tình hình thời tiết cụ thể của từng nơi và thời điểm gieo trồng ở vụ Đông xuân để bố trí thời gian trồng của vụ Thu đông cho thích hợp.",
+      "- Sử dụng mật độ và khoảng cách gieo hạt: 30 cm x 10 cm x 2 hạt/hốc và bố trí 4 hàng lạc/luống.",
+      "5. Phân bón và hoạt chất điều hòa sinh trưởng"
+    ],
+    "links": [
+      [
+        "Bộ môn cây Đậu đỗ",
+        "/Pages/bo-mon-cay-dau-do-254.html"
+      ],
+      [
+        "Cây Lương thựcCây Đậu đỗ",
+        "/Documents/cay-luong-thuc-2-111.html"
+      ],
+      [
+        "Cây Đậu đỗ",
+        "/Documents/cay-dau-do-2-112.html"
+      ],
+      [
+        "Quy trình kỹ thuật",
+        "/Documents/quy-trinh-ky-thuat-2-124.html"
+      ],
+      [
+        "Quảng Nam: Mô hình canh tác vừng trên chân đất lúa thiếu nước ở vụ hè thu",
+        "/khoa-hoc-cong-nghe/quang-nam-mo-hinh-canh-tac-vung-tren-chan-dat-lua-thieu-nuoc-o-vu-he-thu-1004.html"
+      ],
+      [
+        "Giống đậu phộng LDH09 và LDH12 năng suất tăng 15%",
+        "/khoa-hoc-cong-nghe/giong-dau-phong-ldh09-va-ldh12-nang-suat-tang-15-977.html"
+      ],
+      [
+        "Nghiên cứu, chuyển giao quy trình trồng dưa lưới trên giá thể",
+        "/khoa-hoc-cong-nghe/nghien-cuu-chuyen-giao-quy-trinh-trong-dua-luoi-tren-gia-the-976.html"
+      ],
+      [
+        "QUY TRÌNH NHÂN GIỐNG LẠC VỤ THU ĐÔNG",
+        "/khoa-hoc-cong-nghe/quy-trinh-nhan-giong-lac-vu-thu-dong-287.html"
+      ],
+      [
+        "KẾT QUẢ CHỌN TẠO GIỐNG LẠC CHỊU MẶN LDH.09 CHO VÙNG DUYÊN HẢI NAM TRUNG BỘ",
+        "/cay-thuc-pham/ket-qua-chon-tao-giong-lac-chiu-man-ldh-09-cho-vung-duyen-hai-nam-trung-bo-400.html"
+      ]
+    ]
+  },
+  "asisov_home": {
+    "url": "https://asisov.org.vn/",
+    "status": 200,
+    "crop_lines": [
+      "NCKN&PT sản xuất các giống lúa gạo màu dinh dưỡng cao theo hướng hữu cơ tại tỉnh Bình Định",
+      "Gia Lai trao 11.100 cây dừa giống, tiếp sức “Xanh hóa Trường Sa”",
+      "NCKN&PT sản xuất các giống lúa gạo màu dinh dưỡng cao theo hướng hữu cơ tại tỉnh Bình Định",
+      "Gia Lai trao 11.100 cây dừa giống, tiếp sức “Xanh hóa Trường Sa”",
+      "Kết quả nghiên cứu phải tạo ra giá trị thực tiễn",
+      "SÔI NỔI HỘI THI “BÁNH XÈO ĐẤT VÕ” CHÀO MỪNG NGÀY PHỤ NỮ VIỆT NAM 20.10",
+      "(GLO)- Ngày 5-11, tại xã Bình Khê (tỉnh Gia Lai), Viện Khoa học Kỹ thuật Nông nghiệp Duyên hải Nam Trung Bộ (ASISOV) phối hợp với chính quyền địa phương tổ chức hội nghị triển khai mô hình canh tác thích ứng với biến đổi khí hậu thuộc Gói thầu số 1, Dự án Làng Hòa Bình Việt Nam - Hàn Quốc.",
+      "Gia Lai trao 11.100 cây dừa giống, tiếp sức “Xanh hóa Trường Sa”",
+      "Kết quả nghiên cứu phải tạo ra giá trị thực tiễn",
+      "Dùng nước thông minh: [Bài 3] Giữ mùa lạc bằng công nghệ tưới tiết kiệm",
+      "ĐỊNH MỨC KINH TẾ - KỸ THUẬT MỘT SỐ CÂY TRỒNG, VẬT NUÔI, THỦY SẢN TRÊN ĐỊA BÀN TỈNH GIA LAI",
+      "1. Định mức kinh tế - kỹ thuật một số cây trồng quy định tại Phụ lục I ban hành kèm theo Quyết định này.",
+      "2. Định mức kinh tế - kỹ thuật một số vật nuôi quy định tại Phụ lục II ban hành kèm theo Quyết định này.",
+      "3. Định mức kinh tế - kỹ thuật một số thủy sản quy định tại Phụ lục III ban hành kèm theo Quyết định này.",
+      "Đề xuất nhiệm vụ về bảo tồn nguồn gen tỉnh Bình Định",
+      "ĐỊNH MỨC KINH TẾ - KỸ THUẬT MỘT SỐ CÂY TRỒNG, VẬT NUÔI, THỦY SẢN TRÊN ĐỊA BÀN TỈNH GIA LAI",
+      "QUY TRÌNH NHÂN GIỐNG LẠC VỤ THU ĐÔNG",
+      "KẾT QUẢ CHỌN TẠO GIỐNG LẠC CHỊU MẶN LDH.09 CHO VÙNG DUYÊN HẢI NAM TRUNG BỘ",
+      "Địa chỉ: đường Tây Sơn, khu phố 6, phường Quy Nhơn Bắc, tỉnh Gia Lai"
+    ],
+    "links": [
+      [
+        "Bộ môn cây Đậu đỗ",
+        "/Pages/bo-mon-cay-dau-do-254.html"
+      ],
+      [
+        "Cây Lương thựcCây Đậu đỗ",
+        "/Documents/cay-luong-thuc-2-111.html"
+      ],
+      [
+        "Cây Đậu đỗ",
+        "/Documents/cay-dau-do-2-112.html"
+      ],
+      [
+        "Quy trình kỹ thuật",
+        "/Documents/quy-trinh-ky-thuat-2-124.html"
+      ],
+      [
+        "Dùng nước thông minh: [Bài 3] Giữ mùa lạc bằng công nghệ tưới tiết kiệm",
+        "/nong-nghiep-trong-nuoc/dung-nuoc-thong-minh-[bai-3]-giu-mua-lac-bang-cong-nghe-tuoi-tiet-kiem-1128.html"
+      ],
+      [
+        "QUY TRÌNH NHÂN GIỐNG LẠC VỤ THU ĐÔNG",
+        "/khoa-hoc-cong-nghe/quy-trinh-nhan-giong-lac-vu-thu-dong-287.html"
+      ],
+      [
+        "KẾT QUẢ CHỌN TẠO GIỐNG LẠC CHỊU MẶN LDH.09 CHO VÙNG DUYÊN HẢI NAM TRUNG BỘ",
+        "/cay-thuc-pham/ket-qua-chon-tao-giong-lac-chiu-man-ldh-09-cho-vung-duyen-hai-nam-trung-bo-400.html"
+      ]
+    ]
+  },
+  "wasi_home": {
+    "url": "https://wasi.org.vn/",
+    "status": 200,
+    "crop_lines": [
+      "Viện Khoa Học Kỹ Thuật Nông Lâm Nghiệp Tây Nguyên -",
+      "Lịch sử hình thành & phát triển",
+      "Trung tâm Nghiên cứu và Chuyển giao công nghệ Cà phê Eakmat",
+      "Trung tâm Nghiên cứu và Phát triển cây Hồ tiêu",
+      "Thư cảm ơn Tổng Công ty Phân bón và Hóa chất Dầu khí – CTCP",
+      "VIỆN KHOA HỌC KỸ THUẬT NÔNG LÂM NGHIỆP TÂY NGUYÊN TỔ CHỨC HỘI NGHỊ TỔNG KẾT CÔNG TÁC THI ĐUA NĂM 2026, TRIỂN KHAI PHƯƠNG HƯỚNG, NHIỆM VỤ NĂM 2027 CỦA KHỐI THI ĐUA VIỆN VÙNG VÀ CHUYÊN ĐỀ",
+      "KIỂM TRA TIẾN ĐỘ ĐỀ TÀI: “NGHIÊN CỨU ĐIỀU KIỆN TRỒNG, SẢN XUẤT VÀ CHẾ BIẾN MỘT SỐ SẢN PHẨM HỖ TRỢ CHỨC NĂNG GAN TỪ CÂY XƯƠNG KHỈ (CLINACANTHUS NUTANS) TẠI ĐẮK LẮK”",
+      "Thư cảm ơn Tổng Công ty Phân bón và Hóa chất Dầu khí – CTCP",
+      "VIỆN KHOA HỌC KỸ THUẬT NÔNG LÂM NGHIỆP TÂY NGUYÊN TỔ CHỨC HỘI NGHỊ TỔNG KẾT CÔNG TÁC THI ĐUA NĂM 2026, TRIỂN KHAI PHƯƠNG HƯỚNG, NHIỆM VỤ NĂM 2027 CỦA KHỐI THI ĐUA VIỆN VÙNG VÀ CHUYÊN ĐỀ",
+      "KIỂM TRA TIẾN ĐỘ ĐỀ TÀI: “NGHIÊN CỨU ĐIỀU KIỆN TRỒNG, SẢN XUẤT VÀ CHẾ BIẾN MỘT SỐ SẢN PHẨM HỖ TRỢ CHỨC NĂNG GAN TỪ CÂY XƯƠNG KHỈ (CLINACANTHUS NUTANS) TẠI ĐẮK LẮK”",
+      "KIỂM TRA TIẾN ĐỘ ĐỀ TÀI: “NGHIÊN CỨU ĐIỀU KIỆN TRỒNG, SẢN XUẤT VÀ CHẾ BIẾN MỘT SỐ SẢN PHẨM HỖ TRỢ CHỨC NĂNG GAN TỪ CÂY XƯƠNG KHỈ (CLINACANTHUS NUTANS) TẠI ĐẮK LẮK”",
+      "CÁC YẾU TỐ QUYẾT ĐỊNH SỰ PHÁT TRIỂN CÀ PHÊ ROBUSTA HỮU CƠ: NGHIÊN CỨU TẠI ĐẮK LẮK, VIỆT NAM",
+      "VIỆN KHOA HỌC KỸ THUẬT NÔNG LÂM NGHIỆP TÂY NGUYÊN",
+      "Lịch sử hình thành & phát triển",
+      "NGHIỆM THU CẤP CƠ SỞ ĐỀ TÀI CẤP BỘ: “NGHIÊN CỨU CHỌN TẠO GIỐNG HỒ TIÊU NĂNG SUẤT CAO, CHẤT LƯỢNG TỐT CHO VÙNG TÂY NGUYÊN”",
+      "CN. Nguyễn Thị Thanh Thúy Phòng Kế hoạch Khoa học và Hợp tác Quốc tế Sáng ngày 22 tháng 10 năm 2026, Viện Khoa học Kỹ thuật Nông Lâm nghiệp...",
+      "Kết quả nghiên cứu về phát thải khí nhà kính (GHG) từ các hệ thống trồng xen canh trên cà phê Robusta tại tỉnh Đắk Lắk",
+      "Hiệu chỉnh lượng phân bón cho cà phê vối kinh doanh: Quy trình áp dụng cho sản xuất tại Đắk Nông, Đắk Lắk, Gia Lai",
+      "GIỚI THIỆU QUY TRÌNH HIỆU CHỈNH LƯỢNG PHÂN BÓN CHO CÀ PHÊ VỐI KINH DOANH CANH TÁC ĐA THÂN",
+      "KẾT QUẢ BƯỚC ĐẦU ĐÁNH GIÁ 04 MÔ HÌNH SẢN XUẤT HỒ TIÊU ỨNG DỤNG CÁC GÓI KỸ THUẬT TIÊN TIẾN ĐỂ ĐẢM BẢO AN TOÀN, KHÔNG DƯ LƯỢNG HÓA CHẤT NÔNG NGHIỆP, GIẢM PHÁT THẢI CO2"
+    ],
+    "links": [
+      [
+        "Tiêu chuẩn – Quy chuẩn Quốc gia – Quy trình – TBKT",
+        "https://wasi.org.vn/danh-muc/hoat-dong-khoa-hoc-ky-thuat/tieu-chuan-do-luong-chat-luong/"
+      ],
+      [
+        "Tiêu chuẩn - Quy chuẩn Quốc gia - Quy trình - TBKT",
+        "https://wasi.org.vn/danh-muc/hoat-dong-khoa-hoc-ky-thuat/tieu-chuan-do-luong-chat-luong/"
+      ],
+      [
+        "Hiệu chỉnh lượng phân bón cho cà phê vối kinh doanh: Quy trình áp dụng cho sản x",
+        "https://wasi.org.vn/hieu-chinh-luong-phan-bon-cho-ca-phe-voi-kinh-doanh-quy-trinh-ap-dung-cho-san-xuat-tai-dak-nong-dak-lak-gia-lai/"
+      ],
+      [
+        "GIỚI THIỆU QUY TRÌNH HIỆU CHỈNH LƯỢNG PHÂN BÓN CHO CÀ PHÊ VỐI KINH DOANH CANH TÁ",
+        "https://wasi.org.vn/gioi-thieu-quy-trinh-hieu-chinh-luong-phan-bon-cho-ca-phe-voi-kinh-doanh-canh-tac-da-than/"
+      ],
+      [
+        "Đánh giá ảnh hưởng của bộ sản phẩm Acttosine lên khả năng ra hoa, đậu quả và chấ",
+        "https://wasi.org.vn/danh-gia-anh-huong-cua-bo-san-pham-acttosine-len-kha-nang-ra-hoa-dau-qua-va-chat-luong-hat-ca-phe-voi-trs1-tai-iagrai-tinh-gia-lai/"
+      ],
+      [
+        "Tiêu chuẩn – Quy chuẩn Quốc gia – Quy trình – TBKT",
+        "https://wasi.org.vn/danh-muc/hoat-dong-khoa-hoc-ky-thuat/tieu-chuan-do-luong-chat-luong/"
+      ]
+    ]
+  }
+}

@@ -1,0 +1,23 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+Đã nạp dữ liệu Serving: 22,160 ô lưới.
+
+GeoJSON cấp huyện: Gốc = 458.1 KB -> Simplified = 160.0 KB (Giảm 65.1%)
+
+Đã xuất recommendations_web.parquet (799.8 KB) và districts_summary_clean.json (28 huyện, tổng 22.160 ô).
+
+[1/6] Đang tối ưu GeoJSON 22.160 ô lưới 1 km từ: gialai_grid_1km_wgs84.geojson
+
+  -> Đã xuất grid_1km_web.geojson.gz: 22,160 ô lưới (0.51 MB gzipped)
+[2/6] Đang đọc Gold Matrix (47 cột) và 531.840 kịch bản Ngô & Lạc từ Spark Parquet...
+
+  -> Đã xuất details_12m.json.gz: 22,160 ô lưới x 12 tháng (1.45 MB gzipped)
+[3/6] Đang xuất bảng tổng hợp theo cây trồng, tháng gieo, khu vực & phân lớp...
+
+  -> Đã xuất suitability_monthly_summary.csv (24 dòng) & suitability_summary_by_region.parquet (2,058 dòng)
+[4/6] Đang tổng hợp tóm tắt 28 huyện từ: recommendations_web.parquet
+  -> Đã xuất districts_summary_clean.json (28 huyện)
+  -> Đã xuất clusters_summary.json (4 cụm sinh thái)
+
+Đã thay thế các tập Serving trên HDFS từ output hiện tại.

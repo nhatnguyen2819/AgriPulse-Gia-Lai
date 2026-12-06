@@ -1,0 +1,345 @@
+{
+  "notebooks": {
+    "notebooks\\01_data_collection\\01_00_KiemKeDuLieu.ipynb": {
+      "status": "PASS",
+      "cells": 12,
+      "code_cells": 8,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 12,
+      "seconds": 25.159
+    },
+    "notebooks\\01_data_collection\\01_01_ThuThap_NASA_POWER.ipynb": {
+      "status": "PASS",
+      "cells": 11,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 11,
+      "seconds": 109.484
+    },
+    "notebooks\\01_data_collection\\01_02_ThuThap_OpenMeteo.ipynb": {
+      "status": "PASS",
+      "cells": 10,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 10,
+      "seconds": 85.534
+    },
+    "notebooks\\01_data_collection\\01_03_ThuThap_RanhGioi_GIS.ipynb": {
+      "status": "PASS",
+      "cells": 10,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 10,
+      "seconds": 70.943
+    },
+    "notebooks\\01_data_collection\\01_04_TaoLuoi_KhongGian_1km.ipynb": {
+      "status": "PASS",
+      "cells": 10,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 10,
+      "seconds": 70.661
+    },
+    "notebooks\\01_data_collection\\01_05_ThuThap_DEM.ipynb": {
+      "status": "PASS",
+      "cells": 14,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 14,
+      "seconds": 148.359
+    },
+    "notebooks\\01_data_collection\\01_06_ThuThap_SoilGrids.ipynb": {
+      "status": "PASS",
+      "cells": 15,
+      "code_cells": 10,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 15,
+      "seconds": 120.358
+    },
+    "notebooks\\01_data_collection\\01_07_ThuThap_FAO_GAEZ.ipynb": {
+      "status": "PASS",
+      "cells": 15,
+      "code_cells": 11,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 15,
+      "seconds": 52.439
+    },
+    "notebooks\\01_data_collection\\01_08_ThuThap_NSO.ipynb": {
+      "status": "PASS",
+      "cells": 13,
+      "code_cells": 8,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 13,
+      "seconds": 20.698
+    },
+    "notebooks\\01_data_collection\\01_09_ThuThap_KhuyenNong.ipynb": {
+      "status": "PASS",
+      "cells": 11,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 11,
+      "seconds": 16.077
+    },
+    "notebooks\\01_data_collection\\01_10_ThuThap_GiaNongSan.ipynb": {
+      "status": "PASS",
+      "cells": 12,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 12,
+      "seconds": 18.116
+    },
+    "notebooks\\01_data_collection\\01_11_ThuThap_HaTang_GiaoThong_OSM.ipynb": {
+      "status": "PASS",
+      "cells": 13,
+      "code_cells": 8,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 13,
+      "seconds": 20.97
+    },
+    "notebooks\\02_hadoop_storage\\02_01_KiemTra_Hadoop_HDFS.ipynb": {
+      "status": "PASS",
+      "cells": 12,
+      "code_cells": 5,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 12,
+      "seconds": 44.116
+    },
+    "notebooks\\02_hadoop_storage\\02_02_LuuDuLieuVaoHDFS.ipynb": {
+      "status": "PASS",
+      "cells": 13,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 13,
+      "seconds": 88.65
+    },
+    "notebooks\\02_hadoop_storage\\02_03_DocDuLieu_Spark_RDD.ipynb": {
+      "status": "PASS",
+      "cells": 14,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 14,
+      "seconds": 52.691
+    },
+    "notebooks\\02_hadoop_storage\\02_04_DocDuLieu_Spark_DataFrame.ipynb": {
+      "status": "PASS",
+      "cells": 18,
+      "code_cells": 8,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 18,
+      "seconds": 56.649
+    },
+    "notebooks\\03_data_preparation\\03_01_LamSach_NgoaiLai_IQR.ipynb": {
+      "status": "PASS",
+      "cells": 15,
+      "code_cells": 7,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 15,
+      "seconds": 65.016
+    },
+    "notebooks\\03_data_preparation\\03_02_KhamPha_TuongQuan_PhanPhoi.ipynb": {
+      "status": "PASS",
+      "cells": 14,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 14,
+      "seconds": 128.777
+    },
+    "notebooks\\03_data_preparation\\03_03_ChuanHoa_MinMax_ZScore.ipynb": {
+      "status": "PASS",
+      "cells": 14,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 14,
+      "seconds": 36.526
+    },
+    "notebooks\\03_data_preparation\\03_04_TichHop_MaTran_DacTrung_1km.ipynb": {
+      "status": "PASS",
+      "cells": 15,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 15,
+      "seconds": 40.395
+    },
+    "notebooks\\04_machine_learning\\04_01_PhanCum_KMeans.ipynb": {
+      "status": "PASS",
+      "cells": 14,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 14,
+      "seconds": 78.229
+    },
+    "notebooks\\04_machine_learning\\04_02_DanhGia_PhanCum.ipynb": {
+      "status": "PASS",
+      "cells": 14,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 14,
+      "seconds": 40.655
+    },
+    "notebooks\\04_machine_learning\\04_03_PhanTich_KhiHau_ThoiVu.ipynb": {
+      "status": "PASS",
+      "cells": 14,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 14,
+      "seconds": 63.563
+    },
+    "notebooks\\04_machine_learning\\04_04_HoiQuy_NangSuat.ipynb": {
+      "status": "PASS",
+      "cells": 15,
+      "code_cells": 6,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 15,
+      "seconds": 68.614
+    },
+    "notebooks\\05_decision_support\\05_01_XayDungQuyTac_NongHoc.ipynb": {
+      "status": "PASS",
+      "cells": 12,
+      "code_cells": 5,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 12,
+      "seconds": 39.427
+    },
+    "notebooks\\05_decision_support\\05_02_DanhGiaMucPhuHop_Ngo.ipynb": {
+      "status": "PASS",
+      "cells": 12,
+      "code_cells": 5,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 12,
+      "seconds": 30.627
+    },
+    "notebooks\\05_decision_support\\05_03_DanhGiaMucPhuHop_Lac.ipynb": {
+      "status": "PASS",
+      "cells": 12,
+      "code_cells": 5,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 12,
+      "seconds": 30.401
+    },
+    "notebooks\\05_decision_support\\05_04_XepHang_ThoiVu.ipynb": {
+      "status": "PASS",
+      "cells": 12,
+      "code_cells": 5,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 12,
+      "seconds": 37.336
+    },
+    "notebooks\\05_decision_support\\05_05_TongHop_KhuyenNghi.ipynb": {
+      "status": "PASS",
+      "cells": 12,
+      "code_cells": 5,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 12,
+      "seconds": 44.068
+    },
+    "notebooks\\06_evaluation\\06_01_DanhGiaChatLuongDuLieu.ipynb": {
+      "status": "PASS",
+      "cells": 8,
+      "code_cells": 5,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 8,
+      "seconds": 29.614
+    },
+    "notebooks\\06_evaluation\\06_02_DanhGiaKetQuaKhuyenNghi.ipynb": {
+      "status": "PASS",
+      "cells": 8,
+      "code_cells": 4,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 8,
+      "seconds": 157.848
+    },
+    "notebooks\\06_evaluation\\06_03_Benchmark_Hadoop_Spark.ipynb": {
+      "status": "PASS",
+      "cells": 7,
+      "code_cells": 4,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 7,
+      "seconds": 231.177
+    },
+    "notebooks\\06_evaluation\\06_04_KiemThu_DSS.ipynb": {
+      "status": "PASS",
+      "cells": 5,
+      "code_cells": 2,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 5,
+      "seconds": 1.582
+    },
+    "notebooks\\06_evaluation\\06_05_XuatDuLieu_Website.ipynb": {
+      "status": "PASS",
+      "cells": 7,
+      "code_cells": 4,
+      "error": "",
+      "failed_cell": null,
+      "artifact": true,
+      "current_cell": 7,
+      "seconds": 54.445
+    }
+  },
+  "source_integrity": "PASS: raw/reference không thay đổi"
+}

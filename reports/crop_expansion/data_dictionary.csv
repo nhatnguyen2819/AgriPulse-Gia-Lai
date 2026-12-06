@@ -1,0 +1,98 @@
+﻿dataset,column_name,arrow_type,nullable,role_or_unit,description
+data/staging/gaez_multicrop_1km_staging.parquet,grid_id,string,False,Primary key (spatial),Ma dinh danh o luoi 1 km (GL1K_000001..GL1K_022160)
+data/staging/gaez_multicrop_1km_staging.parquet,crop_id,string,False,Primary key (crop),"Ma cay trong FAO GAEZ (MZE, GRD, GRM, SES, SPO, SOY)"
+data/staging/gaez_multicrop_1km_staging.parquet,crop_name,string,False,Attribute,"Ten tieng Anh chuan hoa (Maize, Groundnut, Mung bean, Sesame, Sweet potato, Soybean)"
+data/staging/gaez_multicrop_1km_staging.parquet,water_regime,string,False,Primary key (water),Che do nuoc (rainfed / irrigated)
+data/staging/gaez_multicrop_1km_staging.parquet,suitability_index,double,True,Scalar (0-10000),"Chi so thich nghi SXX (0-10000), NULL neu NoData/Nuoc"
+data/staging/gaez_multicrop_1km_staging.parquet,suitability_class,int32,True,Integer class,"Cap thich nghi GAEZ SIX (1-8), NULL neu 9/NoData"
+data/staging/gaez_multicrop_1km_staging.parquet,fao_class_4level,string,True,Categorical,"Phan hang FAO 4 cap (S1, S2, S3, N), NULL neu Nuoc/NoData"
+data/staging/gaez_multicrop_1km_staging.parquet,attainable_yield,double,True,kg DW/ha,"Nang suat tiem nang YXX (kg DW/ha), NULL neu NoData/Nuoc"
+data/staging/gaez_multicrop_1km_staging.parquet,yield_unit,string,False,Unit,Don vi nang suat chuan hoa tu metadata Module II/V (kg_dw_per_ha)
+data/staging/gaez_multicrop_1km_staging.parquet,climate_period,string,False,Metadata,Thoi ky khi hau lich su (HP0120: 2001-2020)
+data/staging/gaez_multicrop_1km_staging.parquet,climate_model,string,False,Metadata,Nguon khi hau (AGERA5_HIST)
+data/staging/gaez_multicrop_1km_staging.parquet,input_level,string,False,Metadata,Muc dau tu canh tac (HIGH)
+data/staging/gaez_multicrop_1km_staging.parquet,source_version,string,False,Metadata,Phien ban mo hinh (GAEZ_v5)
+data/staging/gaez_multicrop_1km_staging.parquet,source_pixel_id,string,True,Lineage,Toa do hang_cot pixel GAEZ 5-arcmin goc (rRRRR_cCCCC)
+data/staging/gaez_multicrop_1km_staging.parquet,source_resolution,string,False,Metadata,Do phan giai goc (5_arcmin)
+data/staging/gaez_multicrop_1km_staging.parquet,source_file,string,False,Lineage,Ten 3 tep GeoTIFF nguon (SXX | SIX | YXX)
+data/staging/gaez_multicrop_1km_staging.parquet,is_nodata,bool,False,Quality flag,Co bao thieu/mat nuoc (True neu SIX=9 hoac SXX/YXX < 0)
+data/staging/gaez_multicrop_1km_staging.parquet,is_water_body,bool,False,Quality flag,Co mat nuoc noi dia (SIX=9)
+data/staging/crop_requirements_multicrop.parquet,crop_id,string,False,Key,"Ma cay trong (MZE, GRD, GRM, SES, SPO, SOY)"
+data/staging/crop_requirements_multicrop.parquet,legacy_crop_id,string,False,Crosswalk,"Ma cu trong he thong (maize, peanut, ...)"
+data/staging/crop_requirements_multicrop.parquet,crop_name_vi,string,False,Attribute,Ten tieng Viet
+data/staging/crop_requirements_multicrop.parquet,crop_name_en,string,False,Attribute,Ten tieng Anh
+data/staging/crop_requirements_multicrop.parquet,scientific_name,string,False,Taxonomy,Ten khoa hoc (binomial)
+data/staging/crop_requirements_multicrop.parquet,parameter_group,string,False,Key,Nhom tham so sinh thai
+data/staging/crop_requirements_multicrop.parquet,parameter_name,string,False,Attribute,Ten chi tiet tham so
+data/staging/crop_requirements_multicrop.parquet,unit,string,False,Unit,Don vi do
+data/staging/crop_requirements_multicrop.parquet,s1_optimal_min,double,True,Threshold,Nguong toi uu S1 can duoi (NULL neu dinh tinh)
+data/staging/crop_requirements_multicrop.parquet,s1_optimal_max,double,True,Threshold,Nguong toi uu S1 can tren
+data/staging/crop_requirements_multicrop.parquet,s2_moderate_min,double,True,Threshold,Nguong thich nghi trung binh S2 can duoi
+data/staging/crop_requirements_multicrop.parquet,s2_moderate_max,double,True,Threshold,Nguong thich nghi trung binh S2 can tren
+data/staging/crop_requirements_multicrop.parquet,s3_marginal_min,double,True,Threshold,Nguong it thich nghi S3 can duoi
+data/staging/crop_requirements_multicrop.parquet,s3_marginal_max,double,True,Threshold,Nguong it thich nghi S3 can tren
+data/staging/crop_requirements_multicrop.parquet,categorical_rule,string,True,Rule,Quy tac mo ta dinh tinh hoac pha sinh truong
+data/staging/crop_requirements_multicrop.parquet,n_unsuitable_rule,string,True,Rule,Quy tac khong thich nghi (N)
+data/staging/crop_requirements_multicrop.parquet,critical_growth_phase,string,True,Agronomy,Giai doan sinh truong nhay cam nhat
+data/staging/crop_requirements_multicrop.parquet,document_title,string,False,Citation,Ten tai lieu nguon trich dan
+data/staging/crop_requirements_multicrop.parquet,issuing_org,string,False,Citation,To chuc ban hanh
+data/staging/crop_requirements_multicrop.parquet,pub_year,string,False,Citation,Nam cong bo
+data/staging/crop_requirements_multicrop.parquet,page_or_section,string,False,Citation,Trang hoac muc trong tai lieu
+data/staging/crop_requirements_multicrop.parquet,source_url,string,False,Citation,URL chinh thuc da kiem chung
+data/staging/crop_requirements_multicrop.parquet,applicable_scope,string,False,Scope,Pham vi ap dung
+data/staging/crop_requirements_multicrop.parquet,verification_status,string,False,Governance,Trang thai xac minh nguon
+data/staging/crop_calendar_multicrop.parquet,region_id,string,True,Key,Ma tieu vung (gialai_highland / binhdinh_coastal)
+data/staging/crop_calendar_multicrop.parquet,region_name,string,True,Attribute,Ten tieu vung sinh thai
+data/staging/crop_calendar_multicrop.parquet,province_legacy,string,True,Scope,Dia ban tinh cu tuong ung
+data/staging/crop_calendar_multicrop.parquet,crop_id,string,True,Key,Ma cay trong (MZE..SOY)
+data/staging/crop_calendar_multicrop.parquet,legacy_crop_id,string,True,Crosswalk,Ma cu
+data/staging/crop_calendar_multicrop.parquet,crop_name_vi,string,True,Attribute,Ten tieng Viet
+data/staging/crop_calendar_multicrop.parquet,crop_name_en,string,True,Attribute,Ten tieng Anh
+data/staging/crop_calendar_multicrop.parquet,season_id,string,True,Key,"Ma vu (dong_xuan, he_thu, thu_dong)"
+data/staging/crop_calendar_multicrop.parquet,season_name,string,True,Attribute,Ten vu mua
+data/staging/crop_calendar_multicrop.parquet,sowing_start_month,int64,True,Month,Thang bat dau gieo (1-12)
+data/staging/crop_calendar_multicrop.parquet,sowing_end_month,int64,True,Month,Thang ket thuc gieo (1-12)
+data/staging/crop_calendar_multicrop.parquet,peak_sowing_month,int64,True,Month,Thang gieo chinh (1-12)
+data/staging/crop_calendar_multicrop.parquet,critical_flowering_month,int64,True,Month,Thang tro hoa nhay cam (1-12)
+data/staging/crop_calendar_multicrop.parquet,harvest_start_month,int64,True,Month,Thang bat dau thu hoach (1-12)
+data/staging/crop_calendar_multicrop.parquet,harvest_end_month,int64,True,Month,Thang ket thuc thu hoach (1-12)
+data/staging/crop_calendar_multicrop.parquet,water_regime,string,True,Attribute,Che do nuoc/tuoi dac thu
+data/staging/crop_calendar_multicrop.parquet,typical_varieties,string,True,Attribute,Giong pho bien
+data/staging/crop_calendar_multicrop.parquet,agronomy_notes,string,True,Attribute,Luu y ky thuat
+data/staging/crop_calendar_multicrop.parquet,document_title,string,True,Citation,Ten tai lieu nguon
+data/staging/crop_calendar_multicrop.parquet,issuing_org,string,True,Citation,Co quan ban hanh
+data/staging/crop_calendar_multicrop.parquet,pub_year,string,True,Citation,Nam cong bo
+data/staging/crop_calendar_multicrop.parquet,source_url,string,True,Citation,URL nguon
+data/staging/crop_calendar_multicrop.parquet,applicable_scope,string,True,Scope,Pham vi ap dung
+data/staging/crop_calendar_multicrop.parquet,verification_status,string,True,Governance,VERIFIED_LOCAL hoac PROPOSED_RESEARCH
+data/staging/crop_rotation_rules.parquet,rule_id,string,True,Primary key,Ma mo hinh luan canh (ROT_01..ROT_07)
+data/staging/crop_rotation_rules.parquet,rotation_name,string,True,Attribute,Ten mo hinh luan canh
+data/staging/crop_rotation_rules.parquet,crop_seq_ids,string,True,Sequence,Chuoi ma cay luan canh
+data/staging/crop_rotation_rules.parquet,crop_seq_names_vi,string,True,Sequence,Chuoi ten cay tieng Viet
+data/staging/crop_rotation_rules.parquet,botanical_families,string,True,Botany,Ho thuc vat tham gia
+data/staging/crop_rotation_rules.parquet,cycles_per_year,int64,True,Integer,So vu trong nam
+data/staging/crop_rotation_rules.parquet,region_scope,string,True,Scope,Vung ap dung
+data/staging/crop_rotation_rules.parquet,soil_nitrogen_benefit,string,True,Agronomy,Co che co dinh dam & cai tao dat
+data/staging/crop_rotation_rules.parquet,pest_disease_break,string,True,Agronomy,Hieu qua cat dut sau benh / tuyen trung
+data/staging/crop_rotation_rules.parquet,incompatible_or_warning,string,True,Constraint,Canh bao ky khong trong lien tiep
+data/staging/crop_rotation_rules.parquet,document_title,string,True,Citation,Tai lieu tham khao
+data/staging/crop_rotation_rules.parquet,issuing_org,string,True,Citation,To chuc / Vien nghien cuu
+data/staging/crop_rotation_rules.parquet,pub_year,string,True,Citation,Nam
+data/staging/crop_rotation_rules.parquet,source_url,string,True,Citation,URL nguon
+data/staging/crop_rotation_rules.parquet,verification_status,string,True,Governance,VERIFIED_LOCAL hoac PROPOSED_RESEARCH
+data/staging/nso_statistics_official_multicrop.parquet,year,int32,False,Key,Nam thong ke (2015-2026)
+data/staging/nso_statistics_official_multicrop.parquet,admin_level,string,False,Key,Cap hanh chinh (NATIONAL / PROVINCIAL / PROVINCIAL_MERGED)
+data/staging/nso_statistics_official_multicrop.parquet,region_name,string,False,Attribute,Vung / Dia ban
+data/staging/nso_statistics_official_multicrop.parquet,province_name,string,False,Key,Tinh hoac Ca nuoc
+data/staging/nso_statistics_official_multicrop.parquet,district_id,string,True,NULL policy,Ma huyen (luon NULL do NSO khong cong bo tach huyen trong NGTK TQ)
+data/staging/nso_statistics_official_multicrop.parquet,district_name,string,True,NULL policy,Ten huyen (luon NULL)
+data/staging/nso_statistics_official_multicrop.parquet,crop_id,string,False,Key,Ma cay hoac AGGREGATE_PULSES
+data/staging/nso_statistics_official_multicrop.parquet,crop_name_vi,string,False,Attribute,Ten cay / nhom cay
+data/staging/nso_statistics_official_multicrop.parquet,planted_area_ha,double,True,ha,"Dien tich gieo trong (ha), NULL neu khong cong bo"
+data/staging/nso_statistics_official_multicrop.parquet,yield_quintal_ha,double,True,ta/ha,"Nang suat (ta/ha), NULL neu khong cong bo"
+data/staging/nso_statistics_official_multicrop.parquet,production_ton,double,True,tan,"San luong (tan), NULL neu khong cong bo"
+data/staging/nso_statistics_official_multicrop.parquet,data_status,string,False,Governance,FINAL / PRELIMINARY / ESTIMATE_11M_2026 / MISSING_OFFICIAL_PUBLICATION
+data/staging/nso_statistics_official_multicrop.parquet,granularity_note,string,True,Governance,Ghi chu muc do chi tiet & nhom gop
+data/staging/nso_statistics_official_multicrop.parquet,source_document,string,False,Citation,Ten Nien giam / Bao cao NSO
+data/staging/nso_statistics_official_multicrop.parquet,source_page_or_section,string,False,Citation,So trang trong PDF hoac muc trong bao cao
+data/staging/nso_statistics_official_multicrop.parquet,source_url,string,False,Citation,URL chinh thuc NSO

@@ -1,0 +1,51 @@
+Interpreter: C:\Users\DELL\AppData\Local\Programs\Python\Python313\python.exe
+Project root: D:\BigData\AgriPulse_GiaLai\.runtime\notebook_audit_workspace | HDFS: hdfs://172.27.81.146:9000/agripulse_notebook_audit_20261201
+
+C:\Users\DELL\AppData\Local\Programs\Python\Python313\Lib\site-packages\pyspark\testing\utils.py:127: FutureWarning: PySpark does not yet fully support pandas >= 3.0.0. Some features may not work correctly. It is recommended to use pandas < 3.0.0 for now.
+  require_minimum_pandas_version()
+
+Spark 4.2.0 | Master: local[*] | Shuffle partitions: 8
+
+Đã nạp và cache tập Benchmark: 531,840 bản ghi.
+
+=== KẾT QUẢ BENCHMARK 5 LẦN CHẠY TRÊN 531.840 KỊCH BẢN (BÁO CÁO TRUNG VỊ) ===
+
++-------------------+----------+--------+-------+-------+-------+
+|engine             |median_sec|mean_sec|min_sec|max_sec|std_sec|
++-------------------+----------+--------+-------+-------+-------+
+|Spark_RDD          |28.9775   |29.1342 |28.7811|29.5823|0.393  |
+|Spark_DataFrame_DSL|0.252     |0.2625  |0.2187 |0.3299 |0.0409 |
+|Spark_SQL          |0.2502    |0.2592  |0.2153 |0.3584 |0.0578 |
++-------------------+----------+--------+-------+-------+-------+
+
+
+=== BENCHMARK ĐỌC PARQUET HDFS vs LOCAL ===
+[
+  {
+    "source": "HDFS_Parquet_Read_Agg",
+    "runs_sec": [
+      10.9445,
+      0.2713,
+      0.3053,
+      0.2645,
+      0.3155
+    ],
+    "median_sec": 0.3053,
+    "min_sec": 0.2645,
+    "max_sec": 10.9445
+  },
+  {
+    "source": "Local_Parquet_Read_Agg",
+    "runs_sec": [
+      0.2938,
+      0.1996,
+      0.2044,
+      0.2551,
+      0.1902
+    ],
+    "median_sec": 0.2044,
+    "min_sec": 0.1902,
+    "max_sec": 0.2938
+  }
+]
+Đã xuất benchmark_results.json thành công.
