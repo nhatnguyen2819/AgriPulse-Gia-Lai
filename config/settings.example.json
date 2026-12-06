@@ -1,0 +1,32 @@
+{
+  "project_name": "AgriPulse Gia Lai",
+  "environment": {
+    "python_executable": "python",
+    "java_home": "${JAVA_HOME}",
+    "spark_master": "local[*]",
+    "spark_app_name": "AgriPulse Gia Lai",
+    "spark_conf": {
+      "spark.driver.memory": "4g",
+      "spark.executor.memory": "4g",
+      "spark.sql.shuffle.partitions": "8",
+      "spark.sql.execution.arrow.pyspark.enabled": "true",
+      "spark.hadoop.fs.defaultFS": "file:///"
+    }
+  },
+  "gis": {
+    "geographic_crs": "EPSG:4326",
+    "projected_crs": "EPSG:32649",
+    "grid_resolution_m": 1000,
+    "grid_id_prefix": "GL1K_"
+  },
+  "paths": {
+    "reference": "data/reference",
+    "raw": "data/raw",
+    "staging": "data/staging",
+    "cleaned": "data/cleaned",
+    "processed": "data/processed",
+    "serving": "data/serving",
+    "logs": "logs",
+    "reports": "reports"
+  }
+}

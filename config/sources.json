@@ -1,0 +1,278 @@
+{
+  "project": "AgriPulse Gia Lai",
+  "version": "1.0.0",
+  "data_sources": {
+    "nasa_power": {
+      "id": "SRC_01",
+      "name": "NASA Prediction Of Worldwide Energy Resources (POWER)",
+      "url": "https://power.larc.nasa.gov/api/temporal/monthly/point",
+      "community": "AG",
+      "model": "MERRA-2",
+      "spatial_resolution": "0.5 x 0.625 degree",
+      "temporal_coverage": "2005-2025",
+      "temporal_resolution": "monthly",
+      "parameters": [
+        {
+          "name": "T2M",
+          "description": "Temperature at 2 Meters",
+          "units": "C"
+        },
+        {
+          "name": "T2M_MAX",
+          "description": "Maximum Temperature at 2 Meters",
+          "units": "C"
+        },
+        {
+          "name": "T2M_MIN",
+          "description": "Minimum Temperature at 2 Meters",
+          "units": "C"
+        },
+        {
+          "name": "PRECTOTCORR",
+          "description": "Precipitation Corrected",
+          "units": "mm/day"
+        },
+        {
+          "name": "RH2M",
+          "description": "Relative Humidity at 2 Meters",
+          "units": "%"
+        },
+        {
+          "name": "WS10M",
+          "description": "Wind Speed at 10 Meters",
+          "units": "m/s"
+        },
+        {
+          "name": "ALLSKY_SFC_SW_DWN",
+          "description": "All Sky Surface Shortwave Downward Irradiance",
+          "units": "MJ/m^2/day"
+        }
+      ],
+      "missing_value_code": -999.0,
+      "points_count": 13,
+      "format": "JSON/CSV",
+      "license": "NASA Open Data Policy (Public Domain)"
+    },
+    "open_meteo": {
+      "id": "SRC_02",
+      "name": "Open-Meteo Weather API",
+      "url": "https://api.open-meteo.com/v1/forecast",
+      "archive_url": "https://archive-api.open-meteo.com/v1/archive",
+      "spatial_resolution": "1 km - 11 km (ECMWF IFS / DWD ICON)",
+      "temporal_resolution": "hourly / daily forecast (7-16 days)",
+      "parameters": [
+        "temperature_2m_max",
+        "temperature_2m_min",
+        "precipitation_sum",
+        "relative_humidity_2m_mean",
+        "wind_speed_10m_max"
+      ],
+      "format": "JSON",
+      "license": "Non-commercial free tier / CC BY 4.0 attribution"
+    },
+    "boundaries_gis": {
+      "id": "SRC_03",
+      "name": "Ranh giới hành chính & Ô lưới GIS 1km",
+      "source": "GADM 4.1 & Cục Đo đạc Bản đồ",
+      "scope": "Tỉnh Gia Lai hiện nay (kể cả địa bàn Gia Lai và Bình Định trước sáp nhập)",
+      "target_crs": "EPSG:32649 (WGS 84 / UTM Zone 49N)",
+      "geographic_crs": "EPSG:4326 (WGS 84)",
+      "resolution": "1 km x 1 km grid",
+      "grid_count_reference": 22160,
+      "format": "GeoPackage (.gpkg), GeoJSON (.geojson)",
+      "license": "GADM academic/open non-commercial license"
+    },
+    "dem_terrain": {
+      "id": "SRC_04",
+      "name": "Digital Elevation Model (DEM) & Địa hình",
+      "source": "SRTM 30m / Copernicus DEM GLO-30",
+      "spatial_resolution": "30m resampled to 1km grid",
+      "parameters": [
+        "elevation_mean_m",
+        "slope_mean_deg",
+        "aspect"
+      ],
+      "format": "GeoTIFF raster / Tabular features",
+      "license": "Open Data (Public Domain / Copernicus Open Access)"
+    },
+    "soilgrids": {
+      "id": "SRC_05",
+      "name": "ISRIC SoilGrids 250m v2.0",
+      "url": "https://docs.isric.org/globaldata/soilgrids/",
+      "access_method": "WCS / WebDAV / REST",
+      "depths": [
+        "0-5cm",
+        "5-15cm"
+      ],
+      "parameters": [
+        {
+          "name": "phh2o",
+          "description": "Soil pH in H2O",
+          "conversion_factor": 0.1,
+          "units": "pH"
+        },
+        {
+          "name": "soc",
+          "description": "Soil organic carbon",
+          "conversion_factor": 0.1,
+          "units": "g/kg"
+        },
+        {
+          "name": "nitrogen",
+          "description": "Total nitrogen",
+          "conversion_factor": 0.01,
+          "units": "g/kg"
+        },
+        {
+          "name": "sand",
+          "description": "Sand fractions",
+          "conversion_factor": 0.1,
+          "units": "%"
+        },
+        {
+          "name": "silt",
+          "description": "Silt fractions",
+          "conversion_factor": 0.1,
+          "units": "%"
+        },
+        {
+          "name": "clay",
+          "description": "Clay fractions",
+          "conversion_factor": 0.1,
+          "units": "%"
+        },
+        {
+          "name": "cec",
+          "description": "Cation Exchange Capacity at pH 7",
+          "conversion_factor": 0.1,
+          "units": "cmol(+)/kg"
+        }
+      ],
+      "format": "Cloud Optimized GeoTIFF (COG) / WCS",
+      "license": "CC BY 4.0"
+    },
+    "fao_gaez": {
+      "id": "SRC_06",
+      "name": "FAO/IIASA Global Agro-Ecological Zones (GAEZ v5 - AgERA5 Historical Baseline)",
+      "url": "https://gaez.fao.org/",
+      "actual_dataset_version": "GAEZ v5 (RES05-SXX/SIX/YXX HP0120 AGERA5 HIST)",
+      "audit_note": "Mo rong tu 12 len 36 raster GAEZ v5 (RES05-SXX/SIX/YXX x HRLM/HILM x HP0120 AGERA5 HIST) cho 6 cay trong; GRM (nhom Gram trong Module V) da doi chieu Appendix 4-2/4-3/4-6 xac nhan la Green gram (Vigna radiata); giu nguyen gaez_1km_staging.parquet cu.",
+      "spatial_resolution": "5 arc-minute (~9 km)",
+      "crops": [
+        "Maize (MZE: HRLM/HILM)",
+        "Groundnut (GRD: HRLM/HILM)",
+        "Mung bean / Green gram (GRM: HRLM/HILM)",
+        "Sesame (SES: HRLM/HILM)",
+        "Sweet potato (SPO: HRLM/HILM)",
+        "Soybean (SOY: HRLM/HILM)"
+      ],
+      "purpose": "Tham chiếu mức độ phù hợp sinh thái nông học toàn cầu (không dùng làm dự báo năng suất thực tế tại nông hộ)",
+      "format": "GeoTIFF",
+      "license": "FAO Open Access / Creative Commons",
+      "raster_count": 36,
+      "multicrop_staging": "data/staging/gaez_multicrop_1km_staging.parquet"
+    },
+    "nso_gialai_stats": {
+      "id": "SRC_07",
+      "name": "Niên giám Thống kê NSO & Cục Thống kê Gia Lai",
+      "url": "https://www.nso.gov.vn/",
+      "parameters": [
+        "Diện tích gieo trồng (nghìn ha)",
+        "Năng suất (tạ/ha)",
+        "Sản lượng (nghìn tấn)"
+      ],
+      "years": "2015-2026",
+      "format": "XLSX / CSV",
+      "note": "Phan tach minh bach giua so lieu chinh thuc NSO/Gia Lai 2015-2026 (cap quoc gia va cap tinh, NULL cho chi tieu chua cong bo/huyen) va tep cu GiaLai_BinhDinh_Agri_Statistics_2015_2023.csv (UNVERIFIED_LEGACY_SYNTHETIC).",
+      "official_sources": [
+        "https://www.nso.gov.vn/wp-content/uploads/2026/07/NG-TOAN-QUOC-2025-1.pdf",
+        "https://www.nso.gov.vn/wp-content/uploads/2025/06/NGTK-Cuc-TK-2024_BQ.pdf",
+        "https://www.nso.gov.vn/wp-content/uploads/2024/06/NIEN-GIAM-THONG-KE-2023_Ban-quyen-1.pdf",
+        "https://www.nso.gov.vn/wp-content/uploads/2020/09/Nien-giam-thong-ke-day-du-2019.pdf",
+        "https://thongkegialai.nso.gov.vn/tinh-hinh-kinh-te-xa-hoi/25"
+      ],
+      "official_staging": "data/staging/nso_statistics_official_multicrop.parquet"
+    },
+    "extension_agronomy": {
+      "id": "SRC_08",
+      "name": "Tài liệu kỹ thuật Khuyến nông & Nông học Gia Lai",
+      "sources": [
+        "Viện KHKT Nông nghiệp Miền Nam (IAS) - https://iasvn.org/trong-dau-nanh/?slug=9-dieu-kien-sinh-thai",
+        "Viện KHKT Nông nghiệp Duyên hải Nam Trung Bộ (ASISOV) - https://asisov.org.vn/khoa-hoc-cong-nghe/quy-trinh-nhan-giong-lac-vu-thu-dong-287.html",
+        "Viện KHKT Nông nghiệp Duyên hải Nam Trung Bộ (ASISOV) - https://asisov.org.vn/khoa-hoc-cong-nghe/quang-nam-mo-hinh-canh-tac-vung-tren-chan-dat-lua-thieu-nuoc-o-vu-he-thu-1004.html",
+        "Viện KHKT Nông Lâm nghiệp Tây Nguyên (WASI) - https://wasi.org.vn/",
+        "Trung tâm Khuyến nông Quốc gia (https://khuyennongvn.gov.vn/) & Khuyến nông Bình Định / Gia Lai (https://khuyennonggialai.vn/)"
+      ],
+      "parameters": [
+        "Nhiệt độ thích hợp",
+        "Lượng mưa yêu cầu",
+        "Độ dốc giới hạn",
+        "Tầng dày và thành phần cơ giới đất",
+        "Lịch thời vụ khuyến cáo"
+      ],
+      "crops": [
+        "Ngô (Zea mays - MZE)",
+        "Lạc (Arachis hypogaea - GRD)",
+        "Đậu xanh (Vigna radiata - GRM)",
+        "Mè / Vừng (Sesamum indicum - SES)",
+        "Khoai lang (Ipomoea batatas - SPO)",
+        "Đậu tương (Glycine max - SOY)"
+      ]
+    },
+    "agro_gov": {
+      "id": "SRC_09",
+      "name": "Trung tâm Tin học và Thống kê Nông nghiệp (Agro.gov.vn)",
+      "url": "https://agro.gov.vn/",
+      "parameters": [
+        "Giá nông sản thương phẩm (Ngô hạt, Lạc củ khô)",
+        "Biến động thị trường"
+      ],
+      "purpose": "Thông tin giá tham khảo bổ trợ quyết định kinh tế",
+      "format": "Web scraping / RSS / Báo cáo tuần"
+    },
+    "osm_geofabrik": {
+      "id": "SRC_10",
+      "name": "OpenStreetMap Vietnam (Geofabrik)",
+      "url": "https://download.geofabrik.de/asia/vietnam.html",
+      "layers": [
+        "Sông suối thủy văn chính",
+        "Mạng lưới đường giao thông huyết mạch",
+        "Điểm dân cư & thị trấn"
+      ],
+      "purpose": "Bản đồ nền không gian và định vị địa lý",
+      "format": "OSM PBF / Shapefile",
+      "license": "ODbL (Open Database License)"
+    },
+    "fao_ecocrop": {
+      "id": "SRC_11",
+      "name": "FAO EcoCrop Crop Ecological Requirements Database",
+      "url": "https://ecocrop.apps.fao.org/",
+      "datasheet_ids": {
+        "MZE": 2175,
+        "GRD": 2199,
+        "GRM": 2150,
+        "SES": 1937,
+        "SPO": 1265,
+        "SOY": 1150
+      },
+      "raw_snapshot": "data/raw/agronomy/sources/EcoCrop_DB.csv",
+      "format": "CSV / HTML Datasheets",
+      "license": "FAO Open Data"
+    },
+    "esa_worldcover_10m": {
+      "id": "SRC_12",
+      "name": "ESA WorldCover 10m 2021 v200",
+      "url": "https://esa-worldcover.s3.eu-central-1.amazonaws.com/v200/2021/map/",
+      "tiles": [
+        "ESA_WorldCover_10m_2021_v200_N12E105_Map.tif",
+        "ESA_WorldCover_10m_2021_v200_N12E108_Map.tif"
+      ],
+      "raw_manifest": "data/raw/landcover/worldcover_manifest.json",
+      "reference_year": 2021,
+      "resolution": "10m (~8.33e-5 deg)",
+      "format": "Cloud-Optimized GeoTIFF",
+      "license": "CC BY 4.0",
+      "caveat": "Biophysical satellite land cover only; NOT legal land-use rights, forestry zoning, or cadastral permission."
+    }
+  }
+}

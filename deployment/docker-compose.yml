@@ -1,0 +1,60 @@
+services:
+  agripulse-web:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    container_name: agripulse-web
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    volumes:
+      - ../data/raw/open_meteo:/app/data/raw/open_meteo
+      - ../logs:/app/logs
+    expose:
+      - "8000"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8000/api/health')"]
+      interval: 30s
+      timeout: 5s
+      retries: 3
+
+  weather-updater:
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile
+    container_name: agripulse-weather-updater
+    restart: unless-stopped
+    env_file:
+      - path: .env
+        required: false
+    command: >
+      sh -c "while true; do
+        python /app/scripts/update_open_meteo_forecast.py || true;
+        sleep 21600;
+      done"
+    volumes:
+      - ../data/raw/open_meteo:/app/data/raw/open_meteo
+      - ../logs:/app/logs
+    depends_on:
+      - agripulse-web
+
+  caddy:
+    image: caddy:2.8-alpine
+    container_name: agripulse-caddy
+    restart: unless-stopped
+    ports:
+      - "80:80"
+      - "443:443"
+    environment:
+      - DOMAIN_NAME=${DOMAIN_NAME:-localhost}
+    volumes:
+      - ./Caddyfile:/etc/caddy/Caddyfile:ro
+      - caddy_data:/data
+      - caddy_config:/config
+    depends_on:
+      - agripulse-web
+
+volumes:
+  caddy_data:
+  caddy_config:
