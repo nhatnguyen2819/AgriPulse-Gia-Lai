@@ -54,6 +54,120 @@ HOURLY_VARS = [
     "soil_temperature_0_to_7cm",
 ]
 
+HOME_WEATHER_URL = "https://api.open-meteo.com/v1/forecast"
+
+
+def get_home_weather(latitude: float, longitude: float) -> Dict[str, Any]:
+    """Fetch current weather and a seven-day forecast for the requested location."""
+    params = {
+        "latitude": latitude,
+        "longitude": longitude,
+        "current": "temperature_2m,relative_humidity_2m,wind_speed_10m,weather_code,is_day",
+        "daily": "weather_code,temperature_2m_max,temperature_2m_min,precipitation_sum",
+        "timezone": "Asia/Ho_Chi_Minh",
+        "forecast_days": 7,
+    }
+    try:
+        response = requests.get(HOME_WEATHER_URL, params=params, timeout=10)
+        response.raise_for_status()
+    except requests.RequestException:
+        logger.warning("Không lấy được thời tiết hiện tại từ Open-Meteo.")
+        raise RuntimeError("OPEN_METEO_UNAVAILABLE") from None
+
+    try:
+        payload = response.json()
+    except ValueError:
+        raise RuntimeError("OPEN_METEO_INVALID_RESPONSE") from None
+
+    current = payload.get("current") if isinstance(payload, dict) else None
+    daily = payload.get("daily") if isinstance(payload, dict) else None
+    if not isinstance(current, dict) or not isinstance(daily, dict):
+        raise RuntimeError("OPEN_METEO_INVALID_RESPONSE")
+
+    dates = daily.get("time")
+    codes = daily.get("weather_code")
+    max_temps = daily.get("temperature_2m_max")
+    min_temps = daily.get("temperature_2m_min")
+    precipitation = daily.get("precipitation_sum")
+    daily_values = (dates, codes, max_temps, min_temps, precipitation)
+    if not all(isinstance(values, list) for values in daily_values):
+        raise RuntimeError("OPEN_METEO_INVALID_RESPONSE")
+    if not all(len(values) == len(dates) for values in daily_values[1:]):
+        raise RuntimeError("OPEN_METEO_INVALID_RESPONSE")
+
+    current_fields = (
+        "time",
+        "temperature_2m",
+        "relative_humidity_2m",
+        "wind_speed_10m",
+        "weather_code",
+        "is_day",
+    )
+    if any(field not in current for field in current_fields):
+        raise RuntimeError("OPEN_METEO_INVALID_RESPONSE")
+
+    return {
+        "available": True,
+        "updated_at": datetime.now(timezone.utc).isoformat(),
+        "current": {
+            "time": current["time"],
+            "temperature_c": current["temperature_2m"],
+            "humidity_pct": current["relative_humidity_2m"],
+            "wind_kmh": current["wind_speed_10m"],
+            "weather_code": current["weather_code"],
+            "is_day": current["is_day"],
+        },
+        "daily": [
+            {
+                "date": dates[index],
+                "weather_code": codes[index],
+                "max_c": max_temps[index],
+                "min_c": min_temps[index],
+                "precip_mm": precipitation[index],
+            }
+            for index in range(len(dates))
+        ],
+    }
+
+
+def get_home_weather_status() -> Dict[str, Any]:
+    """Return whether the saved forecast update is fresh, stale, or unavailable."""
+    try:
+        with STATUS_FILE.open("r", encoding="utf-8") as file:
+            status = json.load(file)
+    except FileNotFoundError:
+        return {"state": "UNAVAILABLE", "updated_at": None}
+    except (OSError, json.JSONDecodeError) as exc:
+        logger.warning("Không đọc được trạng thái Open-Meteo (%s).", type(exc).__name__)
+        return {"state": "UNAVAILABLE", "updated_at": None}
+
+    if not isinstance(status, dict):
+        return {"state": "UNAVAILABLE", "updated_at": None}
+
+    updated_at = status.get("last_successful_update_utc")
+    if not isinstance(updated_at, str):
+        return {"state": "UNAVAILABLE", "updated_at": None}
+    try:
+        updated = datetime.fromisoformat(updated_at.replace("Z", "+00:00"))
+        if updated.tzinfo is None:
+            updated = updated.replace(tzinfo=timezone.utc)
+    except ValueError:
+        return {"state": "UNAVAILABLE", "updated_at": None}
+
+    try:
+        expire_hours = max(0.0, float(os.getenv("FORECAST_EXPIRE_HOURS", "24.0")))
+    except ValueError:
+        logger.warning("FORECAST_EXPIRE_HOURS không hợp lệ; dùng ngưỡng 24 giờ.")
+        expire_hours = 24.0
+    age_hours = (datetime.now(timezone.utc) - updated.astimezone(timezone.utc)).total_seconds() / 3600
+    if status.get("overall_status") == "FRESH" and 0 <= age_hours <= expire_hours:
+        state = "FRESH"
+    elif status.get("overall_status") in ("FRESH", "PARTIAL_STALE", "STALE_FALLBACK"):
+        state = "STALE"
+    else:
+        state = "UNAVAILABLE"
+    return {"state": state, "updated_at": updated_at}
+
 
 def discover_stations() -> List[Dict[str, Any]]:
     """Đọc danh sách 28 trạm hiện có từ các tệp forecast_*.json chuẩn hóa."""
