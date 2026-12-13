@@ -16,7 +16,7 @@
     }
   ],
   "rewrites": [
-    { "source": "/api/:path*", "destination": "https://agripulse-render.example.invalid/api/:path*" },
+    { "source": "/api/:path*", "destination": "https://agripulse-gia-lai.onrender.com/api/:path*" },
     { "source": "/((?!api(?:/|$)|assets/).*)", "destination": "/index.html" }
   ]
 }
