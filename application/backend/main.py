@@ -8,6 +8,7 @@ Khí tượng, Phân tích Big Data/ML và Quản trị hệ thống.
 from __future__ import annotations
 
 import sys
+import os
 import threading
 from datetime import datetime, timezone
 from typing import Any, Dict, List, Literal, Optional
@@ -16,6 +17,7 @@ from fastapi import Depends, FastAPI, HTTPException, Path, Query, Request, Respo
 from fastapi.exceptions import RequestValidationError
 from fastapi.responses import JSONResponse
 from fastapi.middleware.cors import CORSMiddleware
+from starlette.middleware.trustedhost import TrustedHostMiddleware
 from fastapi.staticfiles import StaticFiles
 
 from .config import (
@@ -26,12 +28,16 @@ from .config import (
     CORS_ORIGINS,
     LOGS_DIR,
     PROJECT_ROOT,
+    ENVIRONMENT,
+    ALLOWED_HOSTS,
+    PUBLIC_MODE,
 )
 from .auth import authenticate, bootstrap_admin, require_admin, router as auth_router
 from .mongodb import PyMongoError, close_database, get_database, initialize_database
-from .multicrop import CROPS, WATER, NOTICE, get_multicrop_store as get_store, json_safe
+from .multicrop import CROPS, PUBLIC_CROP_CODES, WATER, NOTICE, get_multicrop_store as get_store, json_safe
 from .geocoding import router as geocoding_router
 from .business import router as business_router
+from .cultivation import router as cultivation_router
 from .news import router as news_router, news_service
 from .schemas import (
     AdminLoginRequest,
@@ -50,7 +56,7 @@ from .schemas import (
 if str(PROJECT_ROOT) not in sys.path:
     sys.path.insert(0, str(PROJECT_ROOT))
 
-from scripts.update_open_meteo_forecast import update_forecasts  # noqa: E402
+from scripts.update_open_meteo_forecast import update_forecasts, get_home_weather  # noqa: E402
 
 app = FastAPI(
     title=API_TITLE,
@@ -60,6 +66,10 @@ app = FastAPI(
     redoc_url="/api/redoc",
     openapi_url="/api/openapi.json",
 )
+from .monitoring import MonitoringMiddleware
+app.add_middleware(MonitoringMiddleware)
+if ENVIRONMENT!='development':
+    app.add_middleware(TrustedHostMiddleware,allowed_hosts=ALLOWED_HOSTS)
 
 app.add_middleware(
     CORSMiddleware,
@@ -74,8 +84,15 @@ app.add_middleware(
 _verify_admin_token = require_admin
 app.include_router(auth_router)
 app.include_router(business_router)
+app.include_router(cultivation_router)
 app.include_router(news_router)
 app.include_router(geocoding_router)
+
+
+@app.get('/api/weather', tags=['Climate'])
+def homepage_weather(latitude: float = Query(13.9833, ge=-90, le=90),
+                     longitude: float = Query(108.0, ge=-180, le=180)):
+    return get_home_weather(latitude, longitude)
 
 
 @app.middleware("http")
@@ -89,13 +106,14 @@ async def redact_geocoding_query_from_access_log(request: Request, call_next):
         if request.scope.get("path") == "/api/geocoding/search":
             request.scope["query_string"] = b""
 
-CropCode = Literal["MZE", "GRD", "GRM", "SES", "SPO", "SOY"]
+CropCode = Literal["MZE", "GRD"]
 WaterRegime = Literal["rainfed", "irrigated"]
 _WEATHER_LOCK = threading.Lock()
 
 
 @app.exception_handler(PyMongoError)
 def handle_database_error(request: Request, error: PyMongoError):
+    request.state.monitor_exception=type(error).__name__
     return JSONResponse(status_code=503, content={"detail": "Dịch vụ dữ liệu tạm thời không khả dụng."},
         headers={"Cache-Control": "no-store"})
 
@@ -115,6 +133,12 @@ class ApiRequestBoundary:
     async def __call__(self, scope, receive, send):
         if scope["type"] != "http":
             return await self.app(scope, receive, send)
+        if PUBLIC_MODE and scope['path'].startswith('/api/'):
+            from .public_policy import public_route_allowed
+            if not public_route_allowed(scope['path']):
+                return await JSONResponse(status_code=403,
+                    content={'detail': 'Chức năng này chưa được công bố trong phiên bản công khai.'},
+                    headers={'Cache-Control': 'no-store'})(scope, receive, send)
         private = scope["path"].startswith(("/api/auth/", "/api/admin/", "/api/farm-areas",
             "/api/analysis-history", "/api/cultivation-plans", "/api/feedbacks"))
         async def safe_send(message):
@@ -171,9 +195,13 @@ def get_environment(lat: float = Query(..., ge=-90, le=90), lon: float = Query(.
 
 @app.on_event("startup")
 def on_startup() -> None:
+    if ENVIRONMENT!='development' and os.getenv('AGRIPULSE_BOOTSTRAP_ADMIN','').lower()=='true':
+        raise RuntimeError('SERVER_ADMIN_BOOTSTRAP_FORBIDDEN')
     initialize_database()
-    bootstrap_admin()
-    get_store()
+    if ENVIRONMENT=='development':
+        bootstrap_admin()
+    if not PUBLIC_MODE:
+        get_store()
     news_service.start()
 
 
@@ -185,6 +213,10 @@ def on_shutdown() -> None:
 
 @app.get("/api/health", response_model=HealthResponse, tags=["System"])
 def get_health() -> HealthResponse:
+    if PUBLIC_MODE:
+        get_database().command('ping')
+        return HealthResponse(status='ok', service='AgriPulse Gia Lai Backend', version=API_VERSION,
+            mode='PUBLIC', serving_cells_loaded=0, forecast_status='LIVE_WEATHER_SEPARATE', data_version=None)
     store = get_store()
     meta = store.get_forecast_status_meta()
     return HealthResponse(status="ok", service="AgriPulse Gia Lai Backend", version=API_VERSION,
@@ -195,9 +227,16 @@ def get_health() -> HealthResponse:
 
 @app.get("/api/summary", tags=["Overview"])
 def get_summary() -> Dict[str, Any]:
+    if PUBLIC_MODE:
+        return {'scope': 'public_independent_features',
+            'supported_crops': {code: CROPS[code] for code in PUBLIC_CROP_CODES},
+            'water_regimes': WATER, 'spatial_analysis_available': False,
+            'seasonal_recommendations_available': False}
     store = get_store()
-    return {"scope": "multicrop_6crops", "supported_crops": CROPS, "water_regimes": WATER,
-        "total_grid_cells": len(store.final), "total_suitability_scenarios": len(store.suitability),
+    public_crops = {code: CROPS[code] for code in PUBLIC_CROP_CODES}
+    public_suitability = store.suitability[store.suitability.crop_id.isin(PUBLIC_CROP_CODES)]
+    return {"scope": "two_crop_dss", "supported_crops": public_crops, "water_regimes": WATER,
+        "total_grid_cells": len(store.final), "total_suitability_scenarios": len(public_suitability),
         "decision_distribution": store.final.dss_decision_status.value_counts().to_dict(),
         "data_version": store.version, "notice": NOTICE, "profit_forecast_included": False}
 
@@ -206,7 +245,7 @@ def get_summary() -> Dict[str, Any]:
 def get_regions() -> Dict[str, Any]:
     store = get_store()
     return {"geojson": store.districts_geojson, "districts": json_safe(store.final.groupby(
-        ["district_id", "district_name", "province_name"]).size().reset_index(name="grid_count").to_dict("records")),
+        ["district_id", "district_name", "province_name"], observed=True).size().reset_index(name="grid_count").to_dict("records")),
         "data_version": store.version}
 
 
@@ -230,8 +269,9 @@ def get_map_details_json(crop_code: CropCode = "MZE", water_regime: WaterRegime 
 @app.get("/api/map/monthly-summary", tags=["GIS"])
 def get_map_monthly_summary() -> Dict[str, Any]:
     store = get_store()
-    return {"scope": "multicrop_6crops", "rows": json_safe(store.calendar.groupby(
-        ["crop_id", "water_regime", "sowing_month", "calendar_evidence_status"], as_index=False)
+    calendar = store.calendar[store.calendar.crop_id.isin(PUBLIC_CROP_CODES)]
+    return {"scope": "two_crop_dss", "rows": json_safe(calendar.groupby(
+        ["crop_id", "water_regime", "sowing_month", "calendar_evidence_status"], as_index=False, observed=True)
         .agg(mean_climate_score=("seasonal_climate_score", "mean")).to_dict("records")),
         "data_version": store.version}
 
@@ -296,7 +336,7 @@ def get_clusters() -> Dict[str, Any]:
     clusters = store.final[store.final.cluster_id >= 0]
     excluded = store.final[store.final.cluster_id < 0]
     return {"scope": "multicrop_6crops", "clusters": json_safe(clusters.groupby(
-        ["cluster_id", "cluster_name_vi"]).size().reset_index(name="grid_count").to_dict("records")),
+        ["cluster_id", "cluster_name_vi"], observed=True).size().reset_index(name="grid_count").to_dict("records")),
         "excluded_bucket": {"grid_count": len(excluded), "meaning": "Not assigned to a KMeans cluster"},
         "ml": metrics, "data_version": store.version}
 

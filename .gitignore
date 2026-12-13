@@ -78,3 +78,11 @@ derby.log
 *~
 Thumbs.db
 .DS_Store
+
+# Private exports and deployment credentials, including local QA handoffs.
+**/*credentials*.csv
+**/*credentials*.json
+**/*test_accounts*.csv
+**/agripulse*accounts*.csv
+**/.vercel/
+deployment/*.env

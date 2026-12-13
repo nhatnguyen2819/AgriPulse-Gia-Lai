@@ -11,6 +11,7 @@ from datetime import datetime, timezone, timedelta
 
 import numpy as np
 import pandas as pd
+import pyarrow as pa
 import pyarrow.parquet as pq
 from fastapi import HTTPException
 from pyproj import Transformer
@@ -19,11 +20,12 @@ from shapely.geometry import Point, shape, mapping
 from shapely.strtree import STRtree
 from shapely.errors import ShapelyError
 
-from .config import PROJECT_ROOT, SERVING_DIR, RAW_DIR, FORECAST_EXPIRE_HOURS
+from .config import PROJECT_ROOT, SERVING_DIR, RAW_DIR, FORECAST_EXPIRE_HOURS, PUBLIC_MODE
 from .data_loader import AgriPulseDataStore
 from .schemas import MapResponse
 
 CROPS = {"MZE": "Ngô", "GRD": "Lạc", "GRM": "Đậu xanh", "SES": "Mè", "SPO": "Khoai lang", "SOY": "Đậu tương"}
+PUBLIC_CROP_CODES = ("MZE", "GRD")
 WATER = ("rainfed", "irrigated")
 STATES = ("RECOMMENDED_WITH_EVIDENCE", "RESTRICTED_VERIFY_LANDUSE_NO_EXPANSION",
     "EXCLUDED_NO_CROPPING_DATA_OR_SLOPE", "NO_SUITABLE_CROP_BELOW_THRESHOLD")
@@ -70,6 +72,16 @@ def polygon_geometry(geometry):
 
 
 class MulticropStore(AgriPulseDataStore):
+    @staticmethod
+    def _read_serving_table(path):
+        # Dictionary-encode repeated strings before materializing pandas; keep all
+        # scientific columns and their numeric precision unchanged.
+        schema = pq.ParquetDataset(path).schema
+        strings = [field.name for field in schema
+            if pa.types.is_string(field.type) or pa.types.is_large_string(field.type)]
+        return pq.read_table(path, read_dictionary=strings, use_threads=False).to_pandas(
+            strings_to_categorical=True, use_threads=False, split_blocks=True)
+
     def _load_static_layers(self):
         base = SERVING_DIR / "multicrop"
         digests = {}
@@ -82,7 +94,7 @@ class MulticropStore(AgriPulseDataStore):
                 digest.update(file.name.encode())
                 digest.update(hashlib.sha256(file.read_bytes()).digest())
             digests[name] = digest.hexdigest()
-            setattr(self, attribute, pq.read_table(path).to_pandas())
+            setattr(self, attribute, self._read_serving_table(path))
         for attribute, keys in {
             "suitability": ["grid_id", "crop_id", "water_regime"],
             "final": ["grid_id"],
@@ -123,9 +135,9 @@ class MulticropStore(AgriPulseDataStore):
         self.grid_by_id = {row["grid_id"]: row for row in json_safe(self.final.to_dict("records"))}
         self.environment = self.suitability[(self.suitability.crop_id == "MZE") &
             (self.suitability.water_regime == "rainfed")].set_index("grid_id")
-        self.suit_index = self.suitability.groupby(["grid_id", "water_regime"]).indices
-        self.calendar_index = self.calendar.groupby(["district_id", "water_regime"]).indices
-        self.rotation_index = self.rotations.groupby("grid_id").indices
+        self.suit_index = self.suitability.groupby(["grid_id", "water_regime"], observed=True).indices
+        self.calendar_index = self.calendar.groupby(["district_id", "water_regime"], observed=True).indices
+        self.rotation_index = self.rotations.groupby("grid_id", observed=True).indices
         self.spatial_ids, self.spatial_wgs, self.spatial_utm = [], [], []
         self.project = Transformer.from_crs("EPSG:4326", "EPSG:32649", always_xy=True)
         def project_coordinates(coords):
@@ -195,6 +207,8 @@ class MulticropStore(AgriPulseDataStore):
         rows = self.calendar.iloc[self.calendar_index.get(key, [])]
         if crop and crop != "all":
             rows = rows[rows.crop_id == crop]
+        else:
+            rows = rows[rows.crop_id.isin(PUBLIC_CROP_CODES)]
         records = json_safe(rows.sort_values(["crop_id", "sowing_rank", "sowing_month"]).to_dict("records"))
         for record in records:
             record["calendar_scope"] = "DISTRICT_REPRESENTATIVE"
@@ -211,7 +225,8 @@ class MulticropStore(AgriPulseDataStore):
     def _rotation_json(self, grid_id, water):
         rows = self.rotations.iloc[self.rotation_index.get(grid_id, [])]
         scenario = "rainfed_full_year" if water == "rainfed" else "irrigated_dry_season_needed"
-        rows = rows[(rows.rotation_water_scenario == scenario) & (rows.rule_id != "ROT_07")]
+        rows = rows[(rows.rotation_water_scenario == scenario) & (rows.rule_id != "ROT_07") &
+            rows.crop_1.isin(PUBLIC_CROP_CODES) & rows.crop_2.isin(PUBLIC_CROP_CODES)]
         accepted = []
         for row in json_safe(rows.sort_values("rotation_rank").to_dict("records")):
             if row["rotation_status"] != "FEASIBLE_VERIFIED_2SEASON_RULE":
@@ -237,18 +252,38 @@ class MulticropStore(AgriPulseDataStore):
         source = self.grid_by_id[gid]
         result = {**source, "data_version": self.version, "water_regime": request.water_regime,
             "notice": NOTICE, "score_is_probability": False, "ml_affects_dss_ranking": False}
+        for key in tuple(result):
+            if key.startswith(("top1_", "top2_")):
+                del result[key]
         rows = self.crop_rows(gid, request.water_regime)
         result["environment"] = {key: rows[0].get(key) for key in ENV_FIELDS}
-        result["comparison"] = [r for r in rows if request.crop_code == "all" or r["crop_id"] == request.crop_code]
-        result["confidence_tier"] = source.get("top1_conf_" + request.water_regime) or rows[0]["confidence_tier"]
+        visible_crop_codes = PUBLIC_CROP_CODES if request.crop_code == "all" else (request.crop_code,)
+        result["comparison"] = [r for r in rows if r["crop_id"] in visible_crop_codes]
+        official_top1 = source.get("top1_crop_" + request.water_regime)
+        confidence = source.get("top1_conf_" + request.water_regime) if official_top1 in visible_crop_codes else None
+        if not isinstance(confidence, str) or not confidence:
+            tiers = {row["confidence_tier"] for row in result["comparison"]
+                if isinstance(row.get("confidence_tier"), str) and row["confidence_tier"]}
+            # Preserve the actual public crops' assessment without borrowing a hidden crop's tier.
+            confidence = next(iter(tiers)) if len(tiers) == 1 else (
+                "MIXED_CROP_CONFIDENCE" if tiers else "INSUFFICIENT_OR_EXCLUDED")
+        result["confidence_tier"] = confidence
         if request.land_use_type in ("forest", "water", "protected", "urban") and result["dss_decision_status"] != STATES[2]:
             result["dss_decision_status"] = STATES[1]
             result["decision_origin"] = "ADDITIONAL_USER_DECLARED_RESTRICTION"
+        eligible_crops = [row for row in result["comparison"] if row["dss_actionable_score"] is not None
+            and row["dss_actionable_score"] >= 45 and not row["is_crop_hard_n"] and row["gaez_class_raw"] != 8]
+        if result["dss_decision_status"] == STATES[0] and not eligible_crops:
+            result["dss_decision_status"] = STATES[3]
         allowed = result["dss_decision_status"] == STATES[0]
         result["recommendation"] = None
-        if allowed and source.get("top1_crop_" + request.water_regime):
-            result["recommendation"] = {k.removesuffix("_" + request.water_regime): v for k, v in source.items()
+        if allowed and official_top1:
+            recommendation = {k.removesuffix("_" + request.water_regime): v for k, v in source.items()
                 if k.startswith(("top1_", "top2_")) and k.endswith("_" + request.water_regime)}
+            if recommendation.get("top1_crop") in visible_crop_codes:
+                result["recommendation"] = {key: value for key, value in recommendation.items()
+                    if key.startswith("top1_") or (
+                        key.startswith("top2_") and recommendation.get("top2_crop") in visible_crop_codes)}
         result["calendar"] = self.calendar_rows(gid, request.water_regime, request.crop_code)
         if request.sowing_month:
             result["calendar"] = [r for r in result["calendar"] if r["sowing_month"] == request.sowing_month]
@@ -272,7 +307,8 @@ class MulticropStore(AgriPulseDataStore):
 
     def _polygon_intersections(self, projected, area, water, crop):
         groups = {state: 0.0 for state in STATES}
-        totals = {code: {"supported_area_km2": 0.0, "weighted_score_sum": 0.0, "supported_cells": 0} for code in CROPS}
+        totals = {code: {"supported_area_km2": 0.0, "weighted_score_sum": 0.0, "supported_cells": 0}
+            for code in PUBLIC_CROP_CODES}
         cells = []
         for index in self.polygon_tree.query(projected, predicate="intersects"):
             index = int(index)
@@ -287,6 +323,8 @@ class MulticropStore(AgriPulseDataStore):
                 "coastal_ml_risk_flag": final["coastal_ml_risk_flag"]})
             if final["dss_decision_status"] == STATES[0]:
                 for row in self.crop_rows(gid, water):
+                    if row["crop_id"] not in totals:
+                        continue
                     if row["dss_actionable_score"] is not None and row["dss_actionable_score"] >= 45 and not row["is_crop_hard_n"] and row["gaez_class_raw"] != 8:
                         totals[row["crop_id"]]["supported_cells"] += 1
                         totals[row["crop_id"]]["supported_area_km2"] += intersection
@@ -330,7 +368,7 @@ class MulticropStore(AgriPulseDataStore):
                 tiers.add(tier)
             guidance.add(source["water_regime_guidance"])
         occupied_states = [key for key, value in groups.items() if value > 0]
-        return json_safe({"scope": "multicrop_6crops", "water_regime": water, "polygon_area_km2": area,
+        return json_safe({"scope": "two_crop_dss", "water_regime": water, "polygon_area_km2": area,
             "dss_decision_status": occupied_states[0] if len(occupied_states) == 1 else None,
             "mixed_decisions": len(occupied_states) > 1, "confidence_tier": sorted(tiers),
             "water_regime_guidance": sorted(guidance), "calendar": planning_calendar,
@@ -443,6 +481,8 @@ _LOCK = threading.Lock()
 
 def get_multicrop_store():
     global _INSTANCE
+    if PUBLIC_MODE:
+        raise HTTPException(status_code=403, detail='Phân tích nghiên cứu chưa được công bố trong phiên bản này.')
     if _INSTANCE is None:
         with _LOCK:
             if _INSTANCE is None:

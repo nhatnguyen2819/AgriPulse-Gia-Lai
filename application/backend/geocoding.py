@@ -10,6 +10,7 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from urllib.parse import urlsplit
 from concurrent.futures import Future, TimeoutError as FutureTimeout
+from functools import lru_cache
 
 import requests
 from fastapi import APIRouter, HTTPException, Query
@@ -43,6 +44,7 @@ class SearchResponse(BaseModel):
     attribution: str = "© OpenStreetMap contributors, ODbL"
     provider: str = "Nominatim"
     cached: bool
+    fallback_available: bool = True
 
 
 def configuration():
@@ -61,6 +63,45 @@ def configuration():
 def study_geometry():
     from .multicrop import get_multicrop_store
     return [shape(feature["geometry"]) for feature in get_multicrop_store().districts_geojson["features"]]
+
+
+def normalized_name(value):
+    value = unicodedata.normalize('NFD', str(value).lower().replace('đ', 'd'))
+    value = ''.join(c for c in value if not unicodedata.combining(c))
+    # Orthographic variant in GADM: "Qui Nhơn" vs common "Quy Nhơn".
+    # This does not equate a new ward's geometry with the former city's boundary.
+    return re.sub(r'\bquy\b', 'qui', ' '.join(re.findall(r'[a-z0-9]+', value)))
+
+
+@lru_cache(maxsize=1)
+def local_places():
+    """Only names/aliases supplied by the project's actual boundary dataset."""
+    from .multicrop import get_multicrop_store
+    rows = []
+    for feature in get_multicrop_store().districts_geojson['features']:
+        p = feature['properties']
+        name = p.get('NAME_2') or p.get('district_name')
+        if not name:
+            continue
+        province = p.get('NAME_1') or p.get('province_name') or ''
+        geometry = shape(feature['geometry'])
+        center = geometry.representative_point()
+        label = ', '.join(filter(None, [name, province]))
+        aliases = [name, label, f"{p.get('TYPE_2', '')} {label}"]
+        for field in ['VARNAME_2', 'NL_NAME_2', 'NAME_3', 'VARNAME_3']:
+            aliases.extend(str(p.get(field) or '').split('|'))
+        rows.append((Place(id='local:' + str(p.get('GID_2') or label), label=label,
+            lat=center.y, lon=center.x, in_study_area=True, kind='administrative',
+            bbox=[geometry.bounds[1], geometry.bounds[3], geometry.bounds[0], geometry.bounds[2]]),
+            [normalized_name(a) for a in aliases if a], geometry))
+    return rows
+
+
+@router.get('/locate')
+def locate_local(latitude: float = Query(..., ge=-90, le=90), longitude: float = Query(..., ge=-180, le=180)):
+    # Local polygon lookup only: private device coordinates never go to a geocoder.
+    hits = [place for place, _, geometry in local_places() if geometry.covers(Point(longitude, latitude))]
+    return {'in_study_area': bool(hits), 'labels': [place.label for place in hits]}
 
 
 def fetch_places(query, endpoint, agent):
@@ -142,7 +183,22 @@ def search(q: str = Query(..., min_length=2, max_length=160), public_place_only:
     query = unicodedata.normalize("NFC", q).strip()
     if not public_place_only or len(query) < 2 or re.search(r"[@:/\\]|\d{4,}|\d+[.,]\d+|^\d+\s", query) or any(ord(c) < 32 for c in query):
         raise HTTPException(422, "PUBLIC_PLACE_NAME_ONLY")
-    endpoint, agent = configuration()
+    name_key = normalized_name(query)
+    # Match all supplied tokens against the full local label, not just NAME_2.
+    # Administrative prefixes are optional; province names are retained.
+    tokens = [token for token in name_key.split() if token not in {'thanh', 'pho', 'thi', 'xa', 'huyen', 'tinh', 'phuong', 'tp', 'tx'}]
+    local = [place for place, aliases, _ in local_places()
+             if tokens and any(all(token in alias.split() for token in tokens) for alias in aliases)]
+    if local:
+        return SearchResponse(results=local[:10], provider='AgriPulse boundary catalogue',
+            attribution='Ranh giới nghiên cứu AgriPulse · GADM', cached=True)
+    try:
+        endpoint, agent = configuration()
+    except HTTPException as error:
+        if error.detail != 'GEOCODING_NOT_CONFIGURED':
+            raise
+        return SearchResponse(results=[], provider='AgriPulse boundary catalogue',
+            attribution='Ranh giới nghiên cứu AgriPulse · GADM', cached=True, fallback_available=False)
     key = (endpoint, query.casefold())
     now = time.monotonic()
     with _LOCK:

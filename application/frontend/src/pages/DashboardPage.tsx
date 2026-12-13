@@ -1,59 +1,95 @@
 import React, { useEffect, useState } from 'react'
-import { Link } from 'react-router-dom'
-import { ArrowUpRight, Grid2X2, Sprout, Droplets, Database, Map, CalendarDays } from 'lucide-react'
-import { api, Health, Summary, NewsStatus } from '../api/client'
+import { Link, useNavigate } from 'react-router-dom'
+import { ArrowRight, CloudRain, Map, MapPin, Search, Sprout, Thermometer, Droplets, Sun, Moon, CloudSun, Cloud, CloudFog, CloudLightning, Snowflake, Wind } from 'lucide-react'
+import { api, NewsPage, request } from '../api/client'
+import { LocationSearch, useSelectedPosition } from '../components/LocationSearch'
 
-type Resource<T> = { data?: T; error?: string; loading: boolean }
-const pending = { loading: true }
-const labels: Record<string, string> = {
-  RECOMMENDED_WITH_EVIDENCE: 'Có bằng chứng khuyến nghị',
-  RESTRICTED_VERIFY_LANDUSE_NO_EXPANSION: 'Cần xác minh sử dụng đất',
-  EXCLUDED_NO_CROPPING_DATA_OR_SLOPE: 'Loại trừ theo dữ liệu canh tác / độ dốc',
-  NO_SUITABLE_CROP_BELOW_THRESHOLD: 'Chưa có cây vượt ngưỡng phù hợp',
+
+type Weather = { available: boolean; updated_at?: string; current?: { time: string; temperature_c: number; humidity_pct: number; wind_kmh: number; weather_code: number; is_day: number }; daily?: { date: string; weather_code: number; max_c: number; min_c: number; precip_mm: number }[] }
+const pendingWeather = new globalThis.Map<string, Promise<Weather>>()
+const loadWeather = (lat: number, lon: number) => {
+  const url = `/weather?latitude=${lat}&longitude=${lon}`
+  if (!pendingWeather.has(url)) pendingWeather.set(url, request<Weather>(url).finally(() => pendingWeather.delete(url)))
+  return pendingWeather.get(url)!
 }
-const number = (value: number | null | undefined) => value == null ? 'Chưa có dữ liệu' : value.toLocaleString('vi-VN')
-const time = (value?: string | null) => value ? new Date(value).toLocaleString('vi-VN') : 'Chưa có dữ liệu'
+const weatherCondition = (code: number, isDay = 1) => {
+  if (code === 0) return { Icon: isDay ? Sun : Moon, label: isDay ? 'Trời quang' : 'Đêm quang' }
+  if (code <= 2) return { Icon: CloudSun, label: 'Ít mây' }
+  if (code === 3) return { Icon: Cloud, label: 'Nhiều mây' }
+  if (code === 45 || code === 48) return { Icon: CloudFog, label: 'Sương mù' }
+  if (code >= 95) return { Icon: CloudLightning, label: 'Mưa dông' }
+  if ((code >= 71 && code <= 77) || code === 85 || code === 86) return { Icon: Snowflake, label: 'Tuyết' }
+  return { Icon: CloudRain, label: 'Mưa' }
+}
+const vietnamDate = (value: Date | string, withTime = false) => new Intl.DateTimeFormat('vi-VN', { timeZone: 'Asia/Ho_Chi_Minh', day: '2-digit', month: '2-digit', year: 'numeric', ...(withTime ? { hour: '2-digit', minute: '2-digit' } as const : {}) }).format(typeof value === 'string' ? new Date(value) : value)
+const format = (value: number | null, unit: string) => value == null ? 'Chưa có dữ liệu' : `${value.toLocaleString('vi-VN', { maximumFractionDigits: 1 })} ${unit}`
+const published = (value: string | null) => value && !Number.isNaN(Date.parse(value)) ? new Date(value).toLocaleDateString('vi-VN') : 'Chưa có ngày đăng'
 
 export default function DashboardPage() {
-  const [health, setHealth] = useState<Resource<Health>>(pending)
-  const [summary, setSummary] = useState<Resource<Summary>>(pending)
-  const [news, setNews] = useState<Resource<NewsStatus>>(pending)
-  const [attempt, setAttempt] = useState(0)
+  const navigate = useNavigate()
+  const [selectedPosition, setPosition] = useSelectedPosition()
+  const position = selectedPosition || { lat: 13.9833, lon: 108.0, label: 'Pleiku, Gia Lai', source: 'manual' }
+  const [weather, setWeather] = useState<Weather | null>(null)
+  const [now, setNow] = useState(new Date())
+  const [news, setNews] = useState<NewsPage | null>(null)
+  const [newsError, setNewsError] = useState(false)
+  const [category, setCategory] = useState('')
   useEffect(() => {
     const controller = new AbortController()
-    const load = <T,>(call: (signal: AbortSignal) => Promise<T>, set: React.Dispatch<React.SetStateAction<Resource<T>>>) => {
-      set({ loading: true })
-      call(controller.signal).then(data => { if (!controller.signal.aborted) set({ data, loading: false }) })
-        .catch(error => { if (!controller.signal.aborted) set({ error: error.message, loading: false }) })
-    }
-    load(api.getHealth, setHealth)
-    load(api.getSummary, setSummary)
-    load(api.getNewsStatus, setNews)
+    api.getNews({ limit: 6, category }, controller.signal).then(data => { if (!controller.signal.aborted) setNews(data) })
+      .catch(() => { if (!controller.signal.aborted) setNewsError(true) })
     return () => controller.abort()
-  }, [attempt])
-  const data = summary.data
-  return (
-    <div className="page-stack">
-      <section className="page-heading"><div><p className="eyebrow">DỮ LIỆU · CANH TÁC · QUYẾT ĐỊNH</p><h1>Tổng quan vùng nghiên cứu</h1><p>Theo dõi dữ liệu và truy cập các công cụ hỗ trợ canh tác từ một không gian làm việc.</p></div><button className="button secondary" onClick={() => setAttempt(value => value + 1)} disabled={health.loading || summary.loading || news.loading}>Kiểm tra lại</button></section>
-      {summary.loading ? <div className="panel" role="status" aria-busy="true">Đang tải thống kê từ Backend…</div> : summary.error ? <div className="notice error" role="alert">{summary.error}</div> : data && <>
-        <div className="stat-grid">{[
-          { label: 'Ô lưới nghiên cứu', value: number(data.total_grid_cells), note: 'Đơn vị không gian trong Serving', icon: Grid2X2 },
-          { label: 'Cây trồng được hỗ trợ', value: number(Object.keys(data.supported_crops).length), note: 'Theo danh mục Backend', icon: Sprout },
-          { label: 'Chế độ nước', value: number(data.water_regimes.length), note: data.water_regimes.map(item => item === 'rainfed' ? 'Nhờ mưa' : item === 'irrigated' ? 'Có tưới' : item).join(' · '), icon: Droplets },
-          { label: 'Kịch bản phù hợp', value: number(data.total_suitability_scenarios), note: 'Số dòng kịch bản, không phải số mô hình', icon: Database },
-        ].map(item => <article className="panel stat-card" key={item.label}><div><span>{item.label}</span><item.icon size={20} /></div><strong>{item.value}</strong><small>{item.note}</small></article>)}</div>
-        <div className="dashboard-grid">
-          <section className="panel"><div className="section-heading"><h2>Cây trồng trong hệ DSS</h2><Sprout size={20} /></div><p className="muted">Đọc từ danh mục sáu cây; không suy ra số cây từ số pipeline hoặc file mô hình.</p><div className="crop-list">{Object.entries(data.supported_crops).map(([code, name]) => <div key={code}><LeafMark /><strong>{name}</strong><span>{code}</span></div>)}</div><Link className="text-link" to="/comparison">Không gian so sánh <ArrowUpRight size={16} /></Link></section>
-          <section className="panel"><h2>Phân bố trạng thái quyết định</h2>{Object.keys(data.decision_distribution).length ? <div className="table-scroll"><table><caption className="sr-only">Số ô theo trạng thái DSS từ Backend</caption><thead><tr><th>Trạng thái</th><th>Số ô</th></tr></thead><tbody>{Object.entries(data.decision_distribution).map(([key, count]) => <tr key={key}><td>{labels[key] || key}</td><td>{number(count)}</td></tr>)}</tbody></table></div> : <p>Chưa có phân bố trạng thái.</p>}</section>
-        </div>
-        <p className="notice">{data.notice}</p>
-      </>}
-      <div className="dashboard-grid">
-        <section className="panel"><h2>Trạng thái dữ liệu</h2>{health.loading ? <p role="status">Đang kiểm tra dịch vụ…</p> : health.error ? <p className="error-text" role="alert">{health.error}</p> : health.data && <dl className="details"><div><dt>Backend</dt><dd>{health.data.status === 'ok' ? 'Đang phục vụ' : health.data.status}</dd></div><div><dt>Ô Serving đã nạp</dt><dd>{number(health.data.serving_cells_loaded)}</dd></div><div><dt>Dự báo thời tiết</dt><dd>{health.data.forecast_status === 'EXPIRED' ? 'Đã quá hạn — cần thận trọng' : health.data.forecast_status}</dd></div><div><dt>Cập nhật dự báo</dt><dd>{time(health.data.forecast_last_updated_utc)}</dd></div></dl>}<p className="muted">Trạng thái API không xác nhận HDFS, HA hoặc toàn bộ nguồn dữ liệu đang sẵn sàng.</p></section>
-        <section className="panel"><h2>Nguồn tin trồng trọt</h2>{news.loading ? <p role="status">Đang kiểm tra nguồn tin…</p> : news.error ? <p className="error-text" role="alert">{news.error}</p> : news.data && <dl className="details"><div><dt>Nguồn</dt><dd>{news.data.source_name}</dd></div><div><dt>Trạng thái</dt><dd>{({ FRESH: 'Cache đã cập nhật', STALE: 'Dữ liệu cũ', UNAVAILABLE: 'Chưa có dữ liệu nguồn', UPDATING: 'Đang cập nhật' } as Record<string, string>)[news.data.source_status] || news.data.source_status}</dd></div><div><dt>Bài trong RAM</dt><dd>{number(news.data.article_count)}</dd></div><div><dt>Cập nhật thành công</dt><dd>{time(news.data.last_success_at)}</dd></div><div><dt>Dự kiến tiếp theo</dt><dd>{time(news.data.next_attempt_at)}</dd></div></dl>}<p className="muted">Chỉ hiển thị trạng thái nguồn trong 05A. Không lưu bài viết vào MongoDB.</p></section>
+  }, [category])
+  useEffect(() => {
+    let cancelled = false, busy = false
+    setWeather(null)
+    const refresh = async () => {
+      if (busy || document.visibilityState === 'hidden') return
+      busy = true
+      try {
+        const data = await loadWeather(position.source === 'gps' ? Number(position.lat.toFixed(2)) : position.lat, position.source === 'gps' ? Number(position.lon.toFixed(2)) : position.lon)
+        if (!cancelled) { setWeather(data); setNow(new Date()) }
+      } catch { if (!cancelled) { setWeather(null); setNow(new Date()) } }
+      finally { busy = false }
+    }
+    void refresh()
+    const timer = window.setInterval(() => { void refresh() }, 15 * 60 * 1000)
+    const visible = () => { if (document.visibilityState === 'visible') void refresh() }
+    document.addEventListener('visibilitychange', visible)
+    return () => { cancelled = true; clearInterval(timer); document.removeEventListener('visibilitychange', visible) }
+  }, [position.lat, position.lon])
+  const current = weather?.available ? weather.current : null
+  const daily = weather?.available ? weather.daily || [] : []
+  const condition = current ? weatherCondition(current.weather_code, current.is_day) : null
+  return <div className="page-stack home-page">
+    <section className="dashboard-hero home-hero" aria-label="Tra cứu canh tác và khí hậu">
+      <div className="hero-copy">
+        <h1>Chọn đúng cây trồng.<br /><em>Đúng nơi, đúng thời vụ.</em></h1>
+        <LocationSearch onSelect={setPosition} onMap={() => { if (!selectedPosition) setPosition({ ...position, source: 'manual' }); navigate('/map') }} />
+
       </div>
-      <section className="quick-grid"><Link className="panel quick-link" to="/map"><Map /><div><h2>Bản đồ & phân tích DSS</h2><p>Mở bản đồ, chọn ô lưới và phân tích DSS theo điểm hoặc polygon.</p></div><ArrowUpRight /></Link><Link className="panel quick-link" to="/calendar"><CalendarDays /><div><h2>Lịch & kế hoạch canh tác</h2><p>Route đã chuẩn bị; chưa triển khai giao diện nghiệp vụ.</p></div><ArrowUpRight /></Link></section>
-    </div>
-  )
+      <div className="home-climate">
+        <div className="section-heading"><div><h2>Thời tiết hôm nay</h2><p className="home-weather-location">{position.label}</p><time>{vietnamDate(now)}</time></div>{condition && <condition.Icon size={36} aria-label={condition.label} />}</div>
+        {current ? <>
+          <div className="home-weather-current"><strong>{format(current.temperature_c, '°C')}</strong><span>{condition?.label}</span><small>Cao nhất {format(daily[0]?.max_c ?? null, '°C')} · Thấp nhất {format(daily[0]?.min_c ?? null, '°C')}</small></div>
+          <div className="home-climate-metrics">
+            <div><Droplets size={20} /><strong>{format(current.humidity_pct, '%')}</strong><span>Độ ẩm</span></div>
+            <div><CloudRain size={20} /><strong>{format(daily[0]?.precip_mm ?? null, 'mm')}</strong><span>Lượng mưa trong ngày</span></div>
+            <div><Wind size={20} /><strong>{format(current.wind_kmh, 'km/h')}</strong><span>Tốc độ gió</span></div>
+          </div>
+          <div className="home-forecast"><h3>Dự báo thời tiết 7 ngày</h3><div className="home-forecast-days">{daily.map(row => { const { Icon, label } = weatherCondition(row.weather_code); return <div key={row.date}><time dateTime={row.date}>{vietnamDate(row.date + 'T00:00:00+07:00').slice(0, 5)}</time><Icon size={20} aria-label={label} /><span>{format(row.max_c, '°')} / {format(row.min_c, '°')}</span><small>{format(row.precip_mm, 'mm')}</small></div> })}</div></div>
+          <p className="home-climate-source">Cập nhật {weather?.updated_at && vietnamDate(weather.updated_at, true)}</p>
+        </> : <p className="home-weather-empty" role="status">Chưa có thông tin thời tiết</p>}
+        <a className="home-climate-source" href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Nguồn: Open-Meteo</a>
+      </div>
+    </section>
+    <section className="home-news" aria-labelledby="home-news-heading">
+      <div className="section-heading"><h2 id="home-news-heading">Tin tức nông nghiệp</h2><Link className="text-link" to="/news">Xem tất cả<ArrowRight size={16} /></Link></div>
+      {(news?.categories.length || 0) > 1 && <div className="home-news-filters" aria-label="Lọc tin tức">{['', ...(news?.categories || [])].map(item => <button type="button" className={'button ' + (category === item ? '' : 'secondary')} key={item} aria-pressed={category === item} onClick={() => { setNewsError(false); setCategory(item) }}>{item || 'Tất cả'}</button>)}</div>}
+      {newsError ? <p role="status">Chưa tải được tin tức. Vui lòng quay lại sau.</p> : !news ? <p role="status">Đang tải tin tức…</p> : news.articles.length ? <div className="home-news-grid">{news.articles.map(article => <article className="panel home-news-card" key={article.id}>
+        <div className="home-news-art" aria-hidden="true">{article.image_url && <img key={article.image_url} src={article.image_url} alt="" loading="lazy" decoding="async" width={640} height={360} referrerPolicy="no-referrer" onError={event => { event.currentTarget.style.display = 'none' }} />}<Sprout size={58} strokeWidth={1.3} /></div>
+        <div className="home-news-copy"><div className="section-heading"><span className="badge">{article.category}</span><time dateTime={article.published_at || undefined}>{published(article.published_at)}</time></div><h3>{article.title}</h3>{article.summary && <p>{article.summary}</p>}<div className="home-news-footer"><small>{article.source_name}</small><a className="text-link" href={article.source_url} target="_blank" rel="noopener noreferrer">Đọc tiếp<ArrowRight size={15} /></a></div></div>
+      </article>)}</div> : <p>Chưa có tin tức mới.</p>}
+    </section>
+  </div>
 }
-function LeafMark() { return <Sprout size={20} aria-hidden="true" /> }

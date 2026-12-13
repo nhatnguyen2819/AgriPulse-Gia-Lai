@@ -7,13 +7,14 @@ from pydantic import BaseModel, ConfigDict, Field
 
 
 class HealthResponse(BaseModel):
+    mode: Literal['RESEARCH', 'PUBLIC'] = 'RESEARCH'
     status: str
     service: str
     version: str
     serving_cells_loaded: int
     forecast_status: str
     forecast_last_updated_utc: Optional[str] = None
-    data_version: int
+    data_version: Optional[int] = None
     spark_per_request: bool = False
     dss_data_version: Optional[str] = None
     forecast_data_version: Optional[int] = None
@@ -38,7 +39,7 @@ class RecommendationRequest(BaseModel):
     grid_id: Optional[str] = Field(None, pattern=r"^GL1K_[0-9]{6}$")
     lat: Optional[float] = Field(None, ge=-90, le=90)
     lon: Optional[float] = Field(None, ge=-180, le=180)
-    crop_code: Literal["MZE", "GRD", "GRM", "SES", "SPO", "SOY", "all"] = "all"
+    crop_code: Literal["MZE", "GRD", "all"] = "all"
     water_regime: Literal["rainfed", "irrigated"] = "rainfed"
     sowing_month: Optional[int] = Field(None, ge=1, le=12)
     land_use_type: Literal["unknown", "agricultural", "forest", "water", "protected", "urban"] = "unknown"
@@ -47,7 +48,7 @@ class RecommendationRequest(BaseModel):
 class PolygonAnalysisRequest(BaseModel):
     model_config = ConfigDict(extra="forbid", allow_inf_nan=False)
     geometry: Dict[str, Any]
-    crop_code: Literal["MZE", "GRD", "GRM", "SES", "SPO", "SOY", "all"] = "all"
+    crop_code: Literal["MZE", "GRD", "all"] = "all"
     water_regime: Literal["rainfed", "irrigated"] = "rainfed"
 
 
@@ -81,7 +82,7 @@ class PolygonResponse(BaseModel):
 
 class BusinessRecord(BaseModel):
     model_config = ConfigDict(extra="allow", populate_by_name=True)
-    id: str = Field(..., alias="_id")
+    id: str = Field(..., validation_alias="_id")
     user_id: Optional[str] = None
 
 
@@ -95,15 +96,15 @@ class BusinessPage(BaseModel):
 
 class PublicUser(BaseModel):
     id: str
-    email: str
+    email: Optional[str] = None
     username: str
     role: Literal["USER", "ADMIN"]
     profile: Dict[str, Any]
 
 
 class AuthenticationResponse(BaseModel):
-    access_token: str = Field(..., repr=False)
-    token_type: Literal["bearer"]
+    access_token: Optional[str] = Field(None, repr=False)
+    token_type: Literal["bearer", "cookie"]
     username: str
     expires_in_sec: int
     user: PublicUser
@@ -112,7 +113,7 @@ class AuthenticationResponse(BaseModel):
 class SessionResponse(BaseModel):
     id: str
     created_at: datetime
-    expires_at: datetime
+    expires_at: Optional[datetime] = None
     current: bool
 
 
@@ -128,13 +129,25 @@ class AccountStatusResponse(BaseModel):
 
 class AdminOverviewResponse(BaseModel):
     counts: Dict[str, int]
-    active_users: int
-    active_sessions: int
-    mongodb_ping: float
+    active_users: Optional[int] = None
+    active_sessions: Optional[int] = None
+    mongodb_ping: Optional[float] = None
     hdfs_status: str
-    serving_loaded: int
+    serving_loaded: Optional[int] = None
     data_version: Dict[str, Any]
     quality: Dict[str, int]
+    period: Dict[str, Any]
+    accounts: Optional[Dict[str, Any]] = None
+    activity: Optional[Dict[str, Any]] = None
+    diary: Optional[Dict[str, Any]] = None
+    contribution: Optional[Dict[str, Any]] = None
+    feedback: Optional[Dict[str, Any]] = None
+    research: Optional[Dict[str, Any]] = None
+    system: List[Dict[str, Any]]
+    issues: List[Dict[str, Any]]
+    sources_checked: bool
+    checked_at: datetime
+    supported_crops: Dict[str, str]
 
 
 class RotationResponse(BaseModel):
@@ -162,7 +175,7 @@ class GridPageResponse(BaseModel):
 
 class MapResponse(BaseModel):
     type: Literal["FeatureCollection"]
-    crop_code: Literal["MZE", "GRD", "GRM", "SES", "SPO", "SOY"]
+    crop_code: Literal["MZE", "GRD"]
     water_regime: Literal["rainfed", "irrigated"]
     features: List[Dict[str, Any]]
     data_version: Dict[str, Any]

@@ -1,0 +1,7 @@
+# Local academic demonstration only; public use awaits the map-data rights gate.
+# First build deployment/Dockerfile as agripulse-backend:v1-memory.
+ARG BACKEND_IMAGE=agripulse-backend:v1-memory
+FROM ${BACKEND_IMAGE}
+COPY --chown=app:app application/frontend/dist /app/application/frontend/dist
+ENV PORT=8080
+EXPOSE 8080

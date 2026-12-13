@@ -10,17 +10,35 @@ from dotenv import dotenv_values, load_dotenv
 BACKEND_DIR = Path(__file__).resolve().parent
 APP_DIR = BACKEND_DIR.parent
 PROJECT_ROOT = Path(os.getenv("AGRIPULSE_ROOT", str(APP_DIR.parent))).resolve()
+ENVIRONMENT = os.getenv('AGRIPULSE_ENV', 'development').lower()
+if ENVIRONMENT not in ('development','preview','production'):
+    raise RuntimeError('AGRIPULSE_ENV_INVALID')
 
 # Nạp .env nếu có (tìm ở root hoặc deployment/)
-for env_candidate in [PROJECT_ROOT / ".env", PROJECT_ROOT / "deployment" / ".env"]:
+for env_candidate in ([PROJECT_ROOT / ".env", PROJECT_ROOT / "deployment" / ".env"] if ENVIRONMENT=='development' else []):
     if env_candidate.exists():
         load_dotenv(env_candidate)
         break
+if os.getenv('AGRIPULSE_ENV',ENVIRONMENT).lower()!=ENVIRONMENT:
+    raise RuntimeError('SET_AGRIPULSE_ENV_IN_PROCESS_BEFORE_STARTUP')
 
 # Tệp credentials chỉ đọc cục bộ; không đưa URI vào phản hồi hoặc log.
 _credentials_path = PROJECT_ROOT / "atlas-credentials.env"
-_credentials = dotenv_values(_credentials_path) if _credentials_path.exists() else {}
+_credentials = dotenv_values(_credentials_path) if ENVIRONMENT=='development' and _credentials_path.exists() else {}
 MONGODB_URI = os.getenv("MONGODB_URI", _credentials.get("MONGODB_URI", ""))
+MONGODB_DATABASE = os.getenv('MONGODB_DATABASE', 'agripulse' if ENVIRONMENT=='development' else '')
+if not MONGODB_DATABASE or any(c in MONGODB_DATABASE for c in '/\\. "$*<>:|?'):
+    raise RuntimeError('MONGODB_DATABASE_INVALID')
+if ENVIRONMENT!='development' and (not MONGODB_URI or MONGODB_DATABASE=='agripulse'):
+    raise RuntimeError('EXPLICIT_ISOLATED_MONGODB_REQUIRED')
+if ENVIRONMENT!='production' and MONGODB_DATABASE=='agripulse_prod':
+    raise RuntimeError('NONPRODUCTION_CANNOT_USE_PRODUCTION_DATABASE')
+APPLICATION_MODE = os.getenv('AGRIPULSE_MODE', 'RESEARCH').upper()
+if APPLICATION_MODE not in ('RESEARCH', 'PUBLIC'):
+    raise RuntimeError('AGRIPULSE_MODE_INVALID')
+PUBLIC_MODE = APPLICATION_MODE == 'PUBLIC'
+if PUBLIC_MODE and not (MONGODB_DATABASE == 'agripulse_public' or MONGODB_DATABASE.startswith('agripulse_public_')):
+    raise RuntimeError('PUBLIC_REQUIRES_ISOLATED_DATABASE')
 
 API_TITLE = "AgriPulse Gia Lai DSS API"
 API_VERSION = "1.0.0"
@@ -45,6 +63,12 @@ CORS_ORIGINS = [
         "http://localhost:5173,http://127.0.0.1:5173,http://localhost:3000,http://localhost:8000"
     ).split(",") if o.strip()
 ]
+ALLOWED_HOSTS = [v.strip() for v in os.getenv('AGRIPULSE_ALLOWED_HOSTS','localhost,127.0.0.1,testserver').split(',') if v.strip()]
+if ENVIRONMENT!='development':
+    if not os.getenv('CORS_ORIGINS') or not CORS_ORIGINS or any(not origin.startswith('https://') or '*' in origin for origin in CORS_ORIGINS):
+        raise RuntimeError('EXPLICIT_HTTPS_ORIGINS_REQUIRED')
+    if not os.getenv('AGRIPULSE_ALLOWED_HOSTS') or not ALLOWED_HOSTS or any('*' in host or '/' in host for host in ALLOWED_HOSTS):
+        raise RuntimeError('EXPLICIT_ALLOWED_HOSTS_REQUIRED')
 
 # Thông tin xác thực quản trị đọc từ biến môi trường (nếu chưa cấu hình, vô hiệu hóa đăng nhập mặc định hoặc dùng secret dev cục bộ)
 # ADMIN bootstrap được cấu hình bằng AGRIPULSE_BOOTSTRAP_ADMIN_* khi cần.

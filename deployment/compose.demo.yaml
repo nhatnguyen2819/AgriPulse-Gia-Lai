@@ -1,0 +1,63 @@
+name: agripulse-demo
+services:
+  mongo:
+    image: mongo:7
+    entrypoint:
+      - bash
+      - -ec
+      - install -o mongodb -g mongodb -m 400 /run/secrets/mongo-key /tmp/agripulse-mongo-key; exec /usr/local/bin/docker-entrypoint.sh mongod --bind_ip_all --replSet demo-rs --keyFile /tmp/agripulse-mongo-key
+    environment:
+      MONGO_INITDB_ROOT_USERNAME: ${DEMO_MONGO_ROOT_USERNAME:?Private demo environment required}
+      MONGO_INITDB_ROOT_PASSWORD: ${DEMO_MONGO_ROOT_PASSWORD:?Private demo environment required}
+      MONGO_INITDB_DATABASE: agripulse_demo
+      DEMO_MONGO_USERNAME: ${DEMO_MONGO_USERNAME:?Private demo environment required}
+      DEMO_MONGO_PASSWORD: ${DEMO_MONGO_PASSWORD:?Private demo environment required}
+    volumes:
+      - demo-mongo:/data/db
+      - ./init-demo-mongo.js:/docker-entrypoint-initdb.d/10-demo.js:ro
+    networks: [demo-data]
+    secrets: [mongo-key]
+    restart: unless-stopped
+  mongo-init:
+    image: mongo:7
+    environment:
+      DEMO_MONGO_ROOT_USERNAME: ${DEMO_MONGO_ROOT_USERNAME:?Private demo environment required}
+      DEMO_MONGO_ROOT_PASSWORD: ${DEMO_MONGO_ROOT_PASSWORD:?Private demo environment required}
+    entrypoint: ['mongosh', '--nodb', '--quiet', '/opt/init-demo-replica.js']
+    volumes:
+      - ./init-demo-replica.js:/opt/init-demo-replica.js:ro
+    networks: [demo-data]
+    depends_on: [mongo]
+    restart: 'no'
+  web:
+    image: agripulse-demo:v1-local
+    build:
+      context: ..
+      dockerfile: deployment/Dockerfile.demo
+    environment:
+      AGRIPULSE_ENV: production
+      AGRIPULSE_BOOTSTRAP_ADMIN: 'false'
+      AGRIPULSE_COOKIE_SECURE: 'true'
+      AGRIPULSE_SESSION_COOKIE: agripulse_demo_session
+      MONGODB_URI: ${DEMO_MONGODB_URI:?Private demo environment required}
+      MONGODB_DATABASE: agripulse_demo
+      AGRIPULSE_ALLOWED_HOSTS: ${DEMO_ALLOWED_HOSTS:?Explicit hosts required}
+      CORS_ORIGINS: ${DEMO_TRUSTED_ORIGINS:?Explicit HTTPS origins required}
+      PORT: '8080'
+    ports: ['127.0.0.1:8080:8080']
+    networks: [demo-data, demo-egress]
+    depends_on:
+      mongo-init:
+        condition: service_completed_successfully
+    mem_limit: 2g
+    memswap_limit: 2g
+    restart: 'no'
+volumes:
+  demo-mongo:
+networks:
+  demo-data:
+    internal: true
+  demo-egress: {}
+secrets:
+  mongo-key:
+    file: ${DEMO_MONGO_KEYFILE:?Private replica key required}

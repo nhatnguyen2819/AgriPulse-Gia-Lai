@@ -13,7 +13,7 @@ from email.utils import parsedate_to_datetime
 from html import unescape
 from html.parser import HTMLParser
 from typing import List, Optional
-from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit
+from urllib.parse import parse_qsl, urlencode, urlsplit, urlunsplit, urljoin
 
 import requests
 from fastapi import APIRouter, Body, Depends, HTTPException, Query
@@ -138,6 +138,54 @@ def article_url(value):
         return None
 
 
+def rss_image_url(value, base_url):
+    """Only publisher/CDN thumbnails supplied in RSS, not arbitrary remote images."""
+    try:
+        value = unescape((value or '').strip())
+        if not value or '\\' in value or any(ord(c) < 32 for c in value):
+            return None
+        url = urlsplit(urljoin(base_url, value))
+        if url.scheme not in ('http', 'https') or url.username or url.password or url.port not in (None, 80, 443):
+            return None
+        own_host = url.hostname in ('nongnghiepmoitruong.vn', 'www.nongnghiepmoitruong.vn')
+        own_cdn = url.hostname == 't.ex-cdn.com' and url.path.startswith('/nongnghiepmoitruong.vn/')
+        if not (own_host or own_cdn) or not re.search(r'\.(?:jpe?g|png|webp|gif|avif)$', url.path, re.I):
+            return None
+        return urlunsplit(('https', url.netloc, url.path, url.query, ''))
+    except ValueError:
+        return None
+
+
+class RssImages(HTMLParser):
+    def __init__(self):
+        super().__init__(convert_charrefs=True)
+        self.urls = []
+
+    def handle_starttag(self, tag, attrs):
+        if tag == 'img':
+            attributes = dict(attrs)
+            for key in ('src', 'data-src'):
+                if attributes.get(key):
+                    self.urls.append(attributes[key])
+
+
+def rss_image(item, base_url):
+    media = '{http://search.yahoo.com/mrss/}'
+    candidates = []
+    for tag in ('content', 'thumbnail'):
+        for node in item.iter(media + tag):
+            if node.get('medium', 'image') == 'image' and node.get('type', 'image/').startswith('image/'):
+                candidates.append(node.get('url'))
+    for node in item.findall('enclosure'):
+        if node.get('type', '').startswith('image/'):
+            candidates.append(node.get('url'))
+    parser = RssImages()
+    for text in (item.findtext('{http://purl.org/rss/1.0/modules/content/}encoded'), item.findtext('description')):
+        parser.feed(unescape(text or ''))
+    candidates.extend(parser.urls)
+    return next((url for value in candidates if (url := rss_image_url(value, base_url))), None)
+
+
 def parse_feed(payload):
     if len(payload) > MAX_FEED_BYTES:
         raise FeedFailure("INVALID_FEED")
@@ -166,7 +214,7 @@ def parse_feed(payload):
                     pass
             record = {"id": hashlib.sha256(url.encode("utf-8")).hexdigest(), "title": title,
                 "summary": plain_text(item.findtext("description"), 400), "source_name": SOURCE_NAME,
-                "source_url": url, "image_url": None, "category": CATEGORY, "published_at": published}
+                "source_url": url, "image_url": rss_image(item, url), "category": CATEGORY, "published_at": published}
             if url not in records or (published or "") > (records[url]["published_at"] or ""):
                 records[url] = record
         if not records:
@@ -330,6 +378,9 @@ news_service = NewsFeedService()
 def get_news(q: str = Query("", max_length=120), category: Optional[str] = Query(None, max_length=120),
         page: int = Query(1, ge=1, le=10000), limit: int = Query(15, ge=1, le=15)):
     result = news_service.page(q, category, page, limit)
+    from .config import PUBLIC_MODE
+    if PUBLIC_MODE:
+        result = {**result, 'articles': [{**article, 'image_url': None} for article in result['articles']]}
     if result["status"]["source_status"] in ("UNAVAILABLE", "UPDATING"):
         return JSONResponse(status_code=503, content=json.loads(NewsPage.model_validate(result).model_dump_json()),
             headers={"Retry-After": "60"})

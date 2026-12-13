@@ -6,10 +6,14 @@ import { AuthProvider, ProtectedRoute } from './auth'
 const DashboardPage = lazy(() => import('./pages/DashboardPage'))
 const MapPage = lazy(() => import('./pages/MapWorkspacePage').then(module => ({ default: module.MapWorkspacePage })))
 const AccountPage = lazy(() => import('./pages/AccountPage'))
-
-function PendingPage({ title }: { title: string }) {
-  return <section className="panel page-stack"><span className="badge">Chưa triển khai giao diện nghiệp vụ</span><h1>{title}</h1><p>Tổng quan, xác thực và bản đồ GIS/DSS đã được tích hợp. Màn hình này đã có vị trí điều hướng để tích hợp API trong giai đoạn tiếp theo.</p><p>Không có kết quả hoặc dữ liệu mẫu được hiển thị.</p><Link className="text-link" to="/">Về tổng quan</Link></section>
-}
+const CalendarPage = lazy(() => import('./pages/CalendarPage'))
+const NewsPage = lazy(() => import('./pages/NewsPage'))
+const BigDataPage = lazy(() => import('./pages/BigDataOverviewPage'))
+const HistoryPage = lazy(() => import('./pages/AnalysisHistoryPage'))
+const FeedbackPage = lazy(() => import('./pages/FeedbackPage'))
+const AdminPage = lazy(() => import('./pages/AdminOverviewPage'))
+const AdminUsersPage = lazy(() => import('./pages/AdminUsersPage'))
+const PrivacyPage = lazy(() => import('./pages/PrivacyPage'))
 
 export default function App() {
   return (
@@ -21,16 +25,20 @@ export default function App() {
               <Route path="/" element={<DashboardPage />} />
               <Route path="/account" element={<AccountPage />} />
               <Route path="/map" element={<MapPage />} />
-              <Route path="/comparison" element={<PendingPage title="So sánh cây trồng" />} />
-              <Route path="/calendar" element={<PendingPage title="Lịch & kế hoạch canh tác" />} />
-              <Route path="/news" element={<PendingPage title="Tin tức" />} />
-              <Route path="/farm-areas" element={<ProtectedRoute><PendingPage title="Vùng canh tác" /></ProtectedRoute>} />
-              <Route path="/history" element={<ProtectedRoute><PendingPage title="Lịch sử phân tích" /></ProtectedRoute>} />
-              <Route path="/admin" element={<ProtectedRoute admin><PendingPage title="Quản trị" /></ProtectedRoute>} />
+              <Route path="/comparison" element={<Navigate to="/map" replace />} />
+              <Route path="/calendar" element={<CalendarPage />} />
+              <Route path="/news" element={<NewsPage />} />
+              <Route path="/farm-areas" element={<Navigate to="/account" replace />} />
+              <Route path="/history" element={<ProtectedRoute><HistoryPage /></ProtectedRoute>} />
+              <Route path="/plans" element={<Navigate to="/account" replace />} />
+              <Route path="/feedback" element={<ProtectedRoute><FeedbackPage /></ProtectedRoute>} />
+              <Route path="/admin" element={<ProtectedRoute admin><AdminPage /></ProtectedRoute>} />
+              <Route path="/admin/users" element={<ProtectedRoute admin><AdminUsersPage /></ProtectedRoute>} />
+              <Route path="/bigdata" element={<BigDataPage />} />
+              <Route path="/privacy" element={<PrivacyPage />} />
               <Route path="/calendar-climate" element={<Navigate to="/calendar" replace />} />
               <Route path="/decision" element={<Navigate to="/map" replace />} />
               <Route path="/climate" element={<Navigate to="/calendar" replace />} />
-              <Route path="/bigdata" element={<PendingPage title="Phân tích dữ liệu — chưa tích hợp giao diện sáu cây" />} />
               <Route path="/analytics" element={<Navigate to="/bigdata" replace />} />
               <Route path="/data-center" element={<Navigate to="/bigdata" replace />} />
               <Route path="*" element={<section className="panel"><h1>Không tìm thấy trang</h1><Link to="/">Về tổng quan</Link></section>} />
